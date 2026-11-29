@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-11-28",
-  "editionLabel": "Sat, 28 Nov, 2026, 11:50 pm IST",
+  "editionDate": "2026-11-30",
+  "editionLabel": "Mon, 30 Nov, 2026, 03:21 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-11-28T18:20:48.000Z",
+  "generatedAtUtc": "2026-11-29T21:51:38.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,78 +12,79 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 15,
-    "suppressedNoise": 5,
-    "timeSavedMinutes": 3,
-    "skippedHttpFetches": 5
+    "keptSignals": 19,
+    "suppressedNoise": 3,
+    "timeSavedMinutes": 2,
+    "skippedHttpFetches": 3
   },
   "stats": {
-    "totalItems": 15,
-    "suppressedCount": 5,
-    "estimatedReadMinutes": 5,
+    "totalItems": 19,
+    "suppressedCount": 3,
+    "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
     "highPriorityCount": 2,
-    "rbiCount": 5,
-    "ratesCount": 3,
+    "rbiCount": 6,
+    "ratesCount": 6,
     "hdfcCount": 2,
-    "insuranceCount": 0,
+    "insuranceCount": 1,
     "pendingDraftsCount": 3
   },
   "topFive": [
     {
-      "text": "RBI's new ATM rules: ₹23 fee cap, free transaction limits and cash withdrawal rules explained",
-      "takeaway": "Under the new directions, banks can charge customers a maximum of ₹23 per transaction, plus applicable taxes.",
+      "text": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar",
+      "takeaway": "Banks are also closed pan India today, on 29 November, on account of the Sunday weekend holiday.",
       "effectiveTag": null,
-      "section": "bank_policies",
-      "source": "CNBC-TV18 — Personal Finance & Insurance",
-      "url": "https://www.cnbctv18.com/personal-finance/rbi-new-atm-rules-rs-23-fee-cap-free-transaction-limits-and-cash-withdrawal-rules-explained-20043441.htm",
+      "section": "rbi_regulatory",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-branch-will-be-closed-three-days-30-nov-6-dec-itanagar-kohima-panaji-check-rbi-calendar-11795916600203.html",
+      "bankCategories": [
+        "HDFC",
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income",
+      "takeaway": "Compare returns on ₹30 lakh and understand the investment differences.",
+      "effectiveTag": null,
+      "section": "interest_rates",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/scss-vs-bank-fd-compare-8-2-returns-with-hdfc-icici-and-axis-bank-senior-citizen-fd-rates-for-retirement-income-11795945585212.html",
+      "bankCategories": [
+        "HDFC",
+        "Private",
+        "Semi-Govt"
+      ]
+    },
+    {
+      "text": "Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover",
+      "takeaway": "It offers a single private air-conditioned room, a ₹2 lakh no-claim bonus (NCB) and unlimited restoration of the sum insured.",
+      "effectiveTag": null,
+      "section": "insurance",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/health-insurance-premiums-what-icici-lombard-tata-aig-star-health-niva-bupa-charge-for-10-lakh-cover-11795975816912.html",
+      "bankCategories": [
+        "Private"
+      ]
+    },
+    {
+      "text": "India Q2 GDP Preview: Growth Seen At 7.6-7.7% As Manufacturing, Capex May Offset Farm Drag",
+      "takeaway": "The government is set to release GDP growth data for July-September on November 30.",
+      "effectiveTag": null,
+      "section": "finance_macro",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/economy/india-q2-gdp-preview-growth-seen-at-7-6-7-7-as-manufacturing-capex-may-offset-farm-drag-12393569#publisher=newsstand",
       "bankCategories": [
         "PSU/Govt"
       ]
     },
     {
-      "text": "What is PF Near You? How EPFO's Nidhi Aapke Nikat programme helps employees, pensioners; details here",
-      "takeaway": "Known as 'Nidhi Aapke Nikat 2.0', the initiative is a district-level public outreach and grievance redressal programme organised by EPFO under the Union Ministry of…",
+      "text": "December 2026: 6 money changes to track, from credit card charges and digital KYC to RBI policy and pensions",
+      "takeaway": "The month of December 2026 will bring several financial and regulatory changes that could affect household expenses, investment activity and pension payments.",
       "effectiveTag": null,
       "section": "rbi_regulatory",
       "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/what-is-pf-near-you-how-epfos-nidhi-aapke-nikat-programme-helps-employees-pensioners-details-here-11795865641887.html",
-      "bankCategories": [
-        "Semi-Govt"
-      ]
-    },
-    {
-      "text": "₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest?",
-      "takeaway": "Let us now compare the three different cases of home loans at 8%, 9% and 10%.",
-      "effectiveTag": null,
-      "section": "interest_rates",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/50-lakh-hdfc-bank-home-loan-for-20-years-how-much-emi-will-you-pay-at-8-9-and-10-interest-11795841308102.html",
-      "bankCategories": [
-        "HDFC"
-      ]
-    },
-    {
-      "text": "Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks",
-      "takeaway": "Senior citizens can earn up to 8.5% interest on five-year fixed deposits, with Suryoday Small Finance Bank offering the highest rate.",
-      "effectiveTag": null,
-      "section": "finance_macro",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-suryoday-bank-offers-8-5-on-five-year-fds-compare-sbi-hdfc-and-other-banks-11795869150154.html",
-      "bankCategories": [
-        "HDFC",
-        "PSU/Govt",
-        "Semi-Govt"
-      ]
-    },
-    {
-      "text": "Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks",
-      "takeaway": "The RBI has stepped up scrutiny of India's ₹23 lakh crore gold loan market as falling bullion prices weaken collateral cover.",
-      "effectiveTag": null,
-      "section": "rbi_regulatory",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/gold-loan-stress-rises-as-prices-fall-rbi-steps-up-monitoring-of-banks-and-nbfcs-amid-collateral-risks-11795865178399.html",
+      "url": "https://www.livemint.com/money/personal-finance/december-2026-6-money-changes-to-track-from-credit-card-charges-and-digital-kyc-to-rbi-policy-and-pensions-11795940785993.html",
       "bankCategories": [
         "PSU/Govt"
       ]
@@ -91,38 +92,38 @@
   ],
   "morningHuddle": {
     "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
-    "salesHook": "Rate Pitch: \"₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest?\" (Livemint — Money & Personal Finance) — Let us now compare the three different cases of home loans at 8%, 9% and 10%.",
-    "competitorCounter": "Peer Counter: \"RBI's new ATM rules: ₹23 fee cap, free transaction limits and cash withdrawal rules explained\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
-    "opsAlert": "Compliance Check: \"What is PF Near You? How EPFO's Nidhi Aapke Nikat programme helps employees, pensioners; details here\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
-    "tppFocus": "Wealth & NRI Talking Point: \"Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks\" — equip RMs for HNI, treasury, and NRI client conversations."
+    "salesHook": "Rate Pitch: \"SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income\" (Livemint — Money & Personal Finance) — Compare returns on ₹30 lakh and understand the investment differences.",
+    "competitorCounter": "If clients cite peer rates (\"SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.",
+    "opsAlert": "Compliance Check: \"Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
+    "tppFocus": "Insurance Desk (Health): \"Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover\" — It offers a single private air-conditioned room, a ₹2 lakh no-claim bonus (NCB) and unlimited restoration of the sum insured."
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-11-28_1b4a87",
+      "id": "huddle_2026-11-30_52e507",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Sat, 28 Nov, 2026, 11:50 pm IST",
+      "updatedLabel": "Mon, 30 Nov, 2026, 03:21 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 28 Nov, 2026, 11:50 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 28 Nov, 2026, 11:50 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest?\" (Livemint — Money & Personal Finance) — Let us now compare the three different cases of home loans at 8%, 9% and 10%.\n\n2) *Competitor Counter:* Peer Counter: \"RBI's new ATM rules: ₹23 fee cap, free transaction limits and cash withdrawal rules explained\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"What is PF Near You? How EPFO's Nidhi Aapke Nikat programme helps employees, pensioners; details here\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Wealth & NRI Talking Point: \"Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks\" — equip RMs for HNI, treasury, and NRI client conversations.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Mon, 30 Nov, 2026, 03:21 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Mon, 30 Nov, 2026, 03:21 am IST\n\n1) *Sales Hook:* Rate Pitch: \"SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income\" (Livemint — Money & Personal Finance) — Compare returns on ₹30 lakh and understand the investment differences.\n\n2) *Competitor Counter:* If clients cite peer rates (\"SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover\" — It offers a single private air-conditioned room, a ₹2 lakh no-claim bonus (NCB) and unlimited restoration of the sum insured.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
-      "id": "hdfc_note_2026-11-28_f4d9ea",
+      "id": "hdfc_note_2026-11-30_572a8f",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Sat, 28 Nov, 2026, 11:50 pm IST",
-      "title": "Desk Note: ₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay…",
-      "reason": "Direct HDFC Bank update auto-synced (Sat, 28 Nov, 2026, 11:50 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
-      "body": "*Team Desk Note — HDFC Bank Update (2026-11-28)*\nTopic: ₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest?\n\n• Let us now compare the three different cases of home loans at 8%, 9% and 10%.\n• At an annual interest rate of 8%, the monthly EMI works out to ₹ 41,822.\n\n*Action at Counters:* Update RM pitch decks immediately and proactively call maturing FD / pipeline loan clients.\nSource: Livemint — Money & Personal Finance"
+      "updatedLabel": "Mon, 30 Nov, 2026, 03:21 am IST",
+      "title": "Desk Note: Bank holidays next week: SBI, HDFC branches will be closed these thr…",
+      "reason": "Direct HDFC Bank update auto-synced (Mon, 30 Nov, 2026, 03:21 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-11-30)*\nTopic: Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar\n\n• Banks are also closed pan India today, on 29 November, on account of the Sunday weekend holiday.\n• According to Reserve Bank of India's rules, all scheduled and non-scheduled banks observe listed holidays and mandatory closure on second and fourth Saturdays and ev…\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
-      "id": "rbi_alert_2026-11-28_3986ce",
+      "id": "rbi_alert_2026-11-30_572a8f",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Sat, 28 Nov, 2026, 11:50 pm IST",
-      "title": "Compliance Alert: What is PF Near You? How EPFO's Nidhi Aapke Nikat programme he…",
-      "reason": "Official RBI / regulatory directive auto-synced (Sat, 28 Nov, 2026, 11:50 pm IST) — review & approve to brief branch operations staff.",
-      "body": "*RBI Regulatory Watch (2026-11-28)*\nWhat is PF Near You? How EPFO's Nidhi Aapke Nikat programme helps employees, pensioners; details here\n\n• Known as 'Nidhi Aapke Nikat 2.0', the initiative is a district-level public outreach and grievance redressal programme organised by EPFO under the Union Ministry of…\n• It aims to bring provident fund services closer to subscribers by allowing them to interact directly with officials and seek solutions to their problems.\n\n*Branch Ops Check:* Brief Personal Bankers & Tellers in morning huddle; verify Re-KYC and documentation completeness before closure.\nOfficial Link: https://www.livemint.com/money/personal-finance/what-is-pf-near-you-how-epfos-nidhi-aapke-nikat-programme-helps-employees-pensioners-details-here-11795865641887.html"
+      "updatedLabel": "Mon, 30 Nov, 2026, 03:21 am IST",
+      "title": "Compliance Alert: Bank holidays next week: SBI, HDFC branches will be closed the…",
+      "reason": "Official RBI / regulatory directive auto-synced (Mon, 30 Nov, 2026, 03:21 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-11-30)*\nBank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar\n\n• Banks are also closed pan India today, on 29 November, on account of the Sunday weekend holiday.\n• According to Reserve Bank of India's rules, all scheduled and non-scheduled banks observe listed holidays and mandatory closure on second and fourth Saturdays and ev…\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-branch-will-be-closed-three-days-30-nov-6-dec-itanagar-kohima-panaji-check-rbi-calendar-11795916600203.html"
     }
   ],
   "sections": [
@@ -134,50 +135,51 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_10",
-          "headline": "What is PF Near You? How EPFO's Nidhi Aapke Nikat programme helps employees, pensioners; details here",
+          "id": "mint_money_21",
+          "headline": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar",
           "keyPoints": [
-            "Known as 'Nidhi Aapke Nikat 2.0', the initiative is a district-level public outreach and grievance redressal programme organised by EPFO under the Union Ministry of…",
-            "It aims to bring provident fund services closer to subscribers by allowing them to interact directly with officials and seek solutions to their problems."
+            "Banks are also closed pan India today, on 29 November, on account of the Sunday weekend holiday.",
+            "According to Reserve Bank of India's rules, all scheduled and non-scheduled banks observe listed holidays and mandatory closure on second and fourth Saturdays and ev…"
           ],
-          "summary": "Known as 'Nidhi Aapke Nikat 2.0', the initiative is a district-level public outreach and grievance redressal programme organised by EPFO under the Union Ministry of…",
-          "branchImpact": "Brief Personal Bankers & Tellers in morning huddle; verify Re-KYC and documentation completeness before closure.",
+          "summary": "Banks are also closed pan India today, on 29 November, on account of the Sunday weekend holiday.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
           "section": "rbi_regulatory",
           "bankCategories": [
-            "Semi-Govt"
+            "HDFC",
+            "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "MEDIUM",
+          "priority": "HIGH",
           "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/what-is-pf-near-you-how-epfos-nidhi-aapke-nikat-programme-helps-employees-pensioners-details-here-11795865641887.html",
-          "publishedAt": "2026-11-28T12:10:00.000Z",
-          "publishedIst": "28 Nov, 05:40 pm",
+          "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-branch-will-be-closed-three-days-30-nov-6-dec-itanagar-kohima-panaji-check-rbi-calendar-11795916600203.html",
+          "publishedAt": "2026-11-29T02:09:15.000Z",
+          "publishedIst": "29 Nov, 07:39 am",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_11",
-          "headline": "Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks",
+          "id": "mint_money_17",
+          "headline": "December 2026: 6 money changes to track, from credit card charges and digital KYC to RBI policy and pensions",
           "keyPoints": [
-            "The RBI has stepped up scrutiny of India's ₹23 lakh crore gold loan market as falling bullion prices weaken collateral cover.",
-            "Rising repayment stress at lenders such as IIFL Finance and Bajaj Finance has added to concerns over asset quality."
+            "The month of December 2026 will bring several financial and regulatory changes that could affect household expenses, investment activity and pension payments.",
+            "The critical updates and impending changes cover several important aspects such as additional charges on select SBI credit card transactions."
           ],
-          "summary": "The RBI has stepped up scrutiny of India's ₹23 lakh crore gold loan market as falling bullion prices weaken collateral cover.",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "summary": "The month of December 2026 will bring several financial and regulatory changes that could affect household expenses, investment activity and pension payments.",
+          "branchImpact": "Brief Personal Bankers & Tellers in morning huddle; verify Re-KYC and documentation completeness before closure.",
           "section": "rbi_regulatory",
           "bankCategories": [
             "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "STANDARD",
+          "priority": "MEDIUM",
           "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/gold-loan-stress-rises-as-prices-fall-rbi-steps-up-monitoring-of-banks-and-nbfcs-amid-collateral-risks-11795865178399.html",
-          "publishedAt": "2026-11-28T11:31:45.000Z",
-          "publishedIst": "28 Nov, 05:01 pm",
+          "url": "https://www.livemint.com/money/personal-finance/december-2026-6-money-changes-to-track-from-credit-card-charges-and-digital-kyc-to-rbi-policy-and-pensions-11795940785993.html",
+          "publishedAt": "2026-11-29T09:00:15.000Z",
+          "publishedIst": "29 Nov, 02:30 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -185,13 +187,63 @@
         },
         {
           "id": "mint_money_18",
-          "headline": "Gold loan borrowers face higher LTV risk as prices fall: Why lenders may seek additional gold or part-payment",
+          "headline": "Axis Bank told to pay ₹15,000 compensation after mistakenly linking another person's credit card to customer's account",
           "keyPoints": [
-            "Gold prices have fallen nearly 30% from their January peak, raising LTV risks for existing gold loan borrowers.",
-            "The price of 24K gold has declined substantially since its peak of about ₹ 1.80 lakh per 10 grams in January this year."
+            "In a recent consumer dispute case, a Ghaziabad district consumer commission has held Axis Bank accountable for freezing the savings account of one of its customers o…",
+            "Furthermore, the lender has been instructed to pay ₹ 15,000 in compensation and litigation expenses."
           ],
-          "summary": "Gold prices have fallen nearly 30% from their January peak, raising LTV risks for existing gold loan borrowers.",
+          "summary": "In a recent consumer dispute case, a Ghaziabad district consumer commission has held Axis Bank accountable for freezing the savings account of one of its customers o…",
+          "branchImpact": "Audit branch loan-closure title deed release TAT (RBI mandates 30-day return); zero tolerance for misplaced collateral documents.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "Private"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/axis-bank-told-to-pay-15-000-compensation-after-mistakenly-linking-another-persons-credit-card-to-customers-account-11795936937317.html",
+          "publishedAt": "2026-11-29T07:35:20.000Z",
+          "publishedIst": "29 Nov, 01:05 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_25",
+          "headline": "Only RBI should set regulated UPI MDR ceiling, says IIT-Bombay study",
+          "keyPoints": [
+            "NPCI role limited to inter-participant fees; surcharging allowed on high-cost credit cards.",
+            "MDR is a fee charged to eligible merchants for accepting payments through UPI."
+          ],
+          "summary": "NPCI role limited to inter-participant fees; surcharging allowed on high-cost credit cards.",
           "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/only-rbi-should-set-regulated-upi-mdr-ceiling-says-iit-bombay-study/article71757716.ece",
+          "publishedAt": "2026-11-29T14:33:31.000Z",
+          "publishedIst": "29 Nov, 08:03 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_14",
+          "headline": "Bank of Baroda deducts ₹1.2 crore from retiree’s FDs; Bombay HC steps in get him ₹1.5 crore- Here’s what happened",
+          "keyPoints": [
+            "The petitioner had initially approached the Reserve Bank of India's Ombudsman against the deductions.",
+            "The Bombay High Court has come to the aid of an 80-year-old retired Bank of Baroda (BoB) employee who spent nearly three years fighting to recover around ₹1.20 crore…"
+          ],
+          "summary": "The petitioner had initially approached the Reserve Bank of India's Ombudsman against the deductions.",
+          "branchImpact": "Audit branch loan-closure title deed release TAT (RBI mandates 30-day return); zero tolerance for misplaced collateral documents.",
           "section": "rbi_regulatory",
           "bankCategories": [
             "PSU/Govt"
@@ -200,22 +252,22 @@
           "priority": "STANDARD",
           "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-face-higher-ltv-risk-as-prices-fall-why-lenders-may-seek-additional-gold-or-partpayment-11795852828525.html",
-          "publishedAt": "2026-11-28T08:20:48.000Z",
-          "publishedIst": "28 Nov, 01:50 pm",
+          "url": "https://www.livemint.com/money/bank-of-baroda-deducts-1-2-crore-from-retiree-s-fds-bombay-hc-steps-in-get-him-1-5-crore-here-s-what-happened-11795951298954.html",
+          "publishedAt": "2026-11-29T11:43:34.000Z",
+          "publishedIst": "29 Nov, 05:13 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_2",
-          "headline": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+          "id": "mint_economy_4",
+          "headline": "The food-fuel nexus: How war, El Niño and state price gaps complicate RBI’s rate call",
           "keyPoints": [
-            "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing go…",
-            "By Siddhi Nayak India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collater…"
+            "In the first week of December, a government panel that decides India’s monetary policy will meet for the last time in 2026 to signal whether you stand to earn more o…",
+            "The war in West Asia has pushed up fuel prices, while deficit rainfall due to the El Niño effect has raised food prices."
           ],
-          "summary": "The central bank is reviewing asset quality, borrower stress and loan-to-value ratios as a 30 per cent fall in gold prices raises concerns over collateral backing go…",
+          "summary": "In the first week of December, a government panel that decides India’s monetary policy will meet for the last time in 2026 to signal whether you stand to earn more o…",
           "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
           "section": "rbi_regulatory",
           "bankCategories": [
@@ -223,39 +275,14 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "Business Standard — Finance",
+          "source": "Livemint — Economy & Policy",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
-          "publishedAt": "2026-11-28T08:09:19.000Z",
-          "publishedIst": "28 Nov, 01:39 pm",
+          "url": "https://www.livemint.com/economy/rbi-mpc-inflation-regional-price-gaps-interest-rates-11795942098148.html",
+          "publishedAt": "2026-11-29T11:30:41.000Z",
+          "publishedIst": "29 Nov, 05:00 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bs_finance_3",
-          "headline": "RBI allows banks to place debit holds on highly suspicious transactions",
-          "keyPoints": [
-            "The central bank has prescribed a uniform, time-bound procedure for identifying highly suspicious transactions and accounts while protecting genuine customers from i…",
-            "The directions will come into effect no later than July 1, 2027."
-          ],
-          "summary": "The central bank has prescribed a uniform, time-bound procedure for identifying highly suspicious transactions and accounts while protecting genuine customers from i…",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Business Standard — Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/news/rbi-allows-banks-to-place-debit-holds-on-highly-suspicious-transactions-126112701414_1.html",
-          "publishedAt": "2026-11-27T16:43:03.000Z",
-          "publishedIst": "27 Nov, 10:13 pm",
-          "withinStrict24h": false,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         }
       ],
@@ -269,75 +296,152 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "mint_money_20",
-          "headline": "₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest?",
+          "id": "mint_money_15",
+          "headline": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income",
           "keyPoints": [
-            "Let us now compare the three different cases of home loans at 8%, 9% and 10%.",
-            "At an annual interest rate of 8%, the monthly EMI works out to ₹ 41,822."
+            "Compare returns on ₹30 lakh and understand the investment differences.",
+            "With these basics in mind, it is important to note that the government-backed Senior Citizens’ Savings Scheme (SCSS) currently offers aspiring investors an annual in…"
           ],
-          "summary": "Let us now compare the three different cases of home loans at 8%, 9% and 10%.",
+          "summary": "Compare returns on ₹30 lakh and understand the investment differences.",
           "branchImpact": "Update RM pitch decks immediately and proactively call maturing FD / pipeline loan clients.",
           "section": "interest_rates",
           "bankCategories": [
-            "HDFC"
+            "HDFC",
+            "Private",
+            "Semi-Govt"
           ],
           "insuranceType": null,
           "priority": "HIGH",
           "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/50-lakh-hdfc-bank-home-loan-for-20-years-how-much-emi-will-you-pay-at-8-9-and-10-interest-11795841308102.html",
-          "publishedAt": "2026-11-28T06:56:45.000Z",
-          "publishedIst": "28 Nov, 12:26 pm",
+          "url": "https://www.livemint.com/money/personal-finance/scss-vs-bank-fd-compare-8-2-returns-with-hdfc-icici-and-axis-bank-senior-citizen-fd-rates-for-retirement-income-11795945585212.html",
+          "publishedAt": "2026-11-29T10:07:33.000Z",
+          "publishedIst": "29 Nov, 03:37 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_15",
-          "headline": "Gold prices near $3,650: US jobs data and inflation may decide whether bullion’s rebound can last through early December",
+          "id": "ndtv_profit_27",
+          "headline": "A 25 Bps Hike Now An Outlier: Why SBI Research Sees RBI MPC Lifting Repo Rate To 6%",
           "keyPoints": [
-            "Gold prices are approaching $3,650, but $3,500 remains a crucial support level.",
-            "This is because the Personal Consumption Expenditures (PCE) price index, the Federal Reserve's preferred inflation gauge, rose 3.8% year-on-year in October."
+            "SBI Research sees a 50 bps rate hike in December taking the repo rate to 6%, followed by an extended pause as inflation gradually eases towards the RBI's 4% target."
           ],
-          "summary": "Gold prices are approaching $3,650, but $3,500 remains a crucial support level.",
-          "branchImpact": "Global central bank moves impact forex & FCNR/NRE deposit conversations with Tricity NRI families.",
+          "summary": "SBI Research sees a 50 bps rate hike in December taking the repo rate to 6%, followed by an extended pause as inflation gradually eases towards the RBI's 4% target.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
           "section": "interest_rates",
           "bankCategories": [
-            "International"
+            "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
+          "priority": "MEDIUM",
+          "source": "NDTV Profit — Markets & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/gold-prices-near-3-650-us-jobs-data-and-inflation-may-decide-whether-bullion-s-rebound-can-last-through-early-december-11795858042985.html",
-          "publishedAt": "2026-11-28T09:42:25.000Z",
-          "publishedIst": "28 Nov, 03:12 pm",
+          "url": "https://www.ndtvprofit.com/economy/a-25-bps-hike-now-an-outlier-why-sbi-research-sees-rbi-mpc-lifting-repo-rate-to-6-12393678#publisher=newsstand",
+          "publishedAt": "2026-11-29T20:33:22.000Z",
+          "publishedIst": "30 Nov, 02:03 am",
           "withinStrict24h": true,
           "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
+          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_17",
-          "headline": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+          "id": "bl_money_24",
+          "headline": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
           "keyPoints": [
-            "On the Multi Commodity Exchange (MCX), gold futures for December delivery settled at ₹1,25,350 per 10 grams, up 0.12%.",
-            "Silver futures gained 4.80% to ₹1,52,843 per kg on Friday, 27 November."
+            "A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75%.",
+            "With inflation breaching the Reserve Bank of India’s (RBI) tolerance band, an overwhelming majority of economists expect the Monetary Policy Committee (MPC) to raise…"
           ],
-          "summary": "On the Multi Commodity Exchange (MCX), gold futures for December delivery settled at ₹1,25,350 per 10 grams, up 0.12%.",
-          "branchImpact": "Global tightening bias persists—key context for Tricity NRI clients evaluating FCNR(B)/NRE deposit lock-ins.",
+          "summary": "A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75%.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
           "section": "interest_rates",
           "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece",
+          "publishedAt": "2026-11-29T15:27:54.000Z",
+          "publishedIst": "29 Nov, 08:57 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "Target Mar 2027",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_10",
+          "headline": "Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know",
+          "keyPoints": [
+            "Bank of India has raised its overnight and one-month MCLR rates from 1 December, 2026.",
+            "Borrowers with loans linked to these rates may face higher interest costs when their loans are reset."
+          ],
+          "summary": "Bank of India has raised its overnight and one-month MCLR rates from 1 December, 2026.",
+          "branchImpact": "Peer MCLR moving higher—pitch HDFC home/MSME balance transfers (BT) to rate-sensitive Tricity borrowers.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/bank-of-india-raises-two-mclr-rates-from-december-1-will-your-loan-emi-increase-what-borrowers-should-know-11795962398737.html",
+          "publishedAt": "2026-11-29T14:41:05.000Z",
+          "publishedIst": "29 Nov, 08:11 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 1",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_23",
+          "headline": "RBI may raise repo rate for second time in a row in December as retail inflation breaches 6%: PTI poll",
+          "keyPoints": [
+            "The Reserve Bank of India is likely to raise the benchmark repo rate by at least 25 basis points in the December monetary policy review scheduled to be announced thi…",
+            "With the CPI inflation set to remain above the RBI’s 6% upper tolerance band over the next couple of months."
+          ],
+          "summary": "The Reserve Bank of India is likely to raise the benchmark repo rate by at least 25 basis points in the December monetary policy review scheduled to be announced thi…",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/economy/rbi-december-monetary-policy-repo-rate-hike-expectations-inflation-2026-20043827.htm",
+          "publishedAt": "2026-11-29T13:20:24.000Z",
+          "publishedIst": "29 Nov, 06:50 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_2",
+          "headline": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
+          "keyPoints": [
+            "It expects the RBI to raise its inflation projections for subsequent quarters in 2027.",
+            "Bank of Baroda (BoB), however, continues to expect a 25 bps hike when the Monetary Policy Committee (MPC) announces its decision."
+          ],
+          "summary": "It expects the RBI to raise its inflation projections for subsequent quarters in 2027.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt",
             "International"
           ],
           "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
-          "publishedAt": "2026-11-28T08:24:46.000Z",
-          "publishedIst": "28 Nov, 01:54 pm",
+          "url": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
+          "publishedAt": "2026-11-29T12:01:47.000Z",
+          "publishedIst": "29 Nov, 05:31 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Net-New Banking/Policy Signal",
@@ -352,34 +456,8 @@
       "shortTitle": "Bank Policies",
       "badge": "PRODUCTS",
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
-      "items": [
-        {
-          "id": "cnbc_pf_26",
-          "headline": "RBI's new ATM rules: ₹23 fee cap, free transaction limits and cash withdrawal rules explained",
-          "keyPoints": [
-            "Under the new directions, banks can charge customers a maximum of ₹23 per transaction, plus applicable taxes.",
-            "The central bank issued the Reserve Bank of India Directions, 2026, on November 27."
-          ],
-          "summary": "Under the new directions, banks can charge customers a maximum of ₹23 per transaction, plus applicable taxes.",
-          "branchImpact": "Verify branch ATM cash reconciliation & failed-transaction auto-reversal TAT compliance.",
-          "section": "bank_policies",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "CNBC-TV18 — Personal Finance & Insurance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/personal-finance/rbi-new-atm-rules-rs-23-fee-cap-free-transaction-limits-and-cash-withdrawal-rules-explained-20043441.htm",
-          "publishedAt": "2026-11-27T18:26:36.000Z",
-          "publishedIst": "27 Nov, 11:56 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        }
-      ],
-      "emptyNotice": null
+      "items": [],
+      "emptyNotice": "No net-new regulatory, pricing, or product change in the last 24 hours (routine explainers filtered out)."
     },
     {
       "id": "insurance",
@@ -387,8 +465,34 @@
       "shortTitle": "Insurance (TPP)",
       "badge": "LIFE · TERM · HEALTH · NON-LIFE",
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
-      "items": [],
-      "emptyNotice": "No net-new regulatory, pricing, or product change in the last 24 hours (routine explainers filtered out)."
+      "items": [
+        {
+          "id": "mint_money_9",
+          "headline": "Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover",
+          "keyPoints": [
+            "It offers a single private air-conditioned room, a ₹2 lakh no-claim bonus (NCB) and unlimited restoration of the sum insured.",
+            "Bajaj General My Health Care: ₹8,545 Bajaj General's My Health Care policy increases the sum insured by 25% for every claim-free year."
+          ],
+          "summary": "It offers a single private air-conditioned room, a ₹2 lakh no-claim bonus (NCB) and unlimited restoration of the sum insured.",
+          "branchImpact": "Lead with HDFC ERGO cashless hospital network, claim transparency & family floater upgrades for walk-in and HNI clients.",
+          "section": "insurance",
+          "bankCategories": [
+            "Private"
+          ],
+          "insuranceType": "Health",
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/health-insurance-premiums-what-icici-lombard-tata-aig-star-health-niva-bupa-charge-for-10-lakh-cover-11795975816912.html",
+          "publishedAt": "2026-11-29T18:30:11.000Z",
+          "publishedIst": "30 Nov, 12:00 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
     },
     {
       "id": "finance_macro",
@@ -398,155 +502,151 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "mint_money_9",
-          "headline": "Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks",
+          "id": "ndtv_profit_28",
+          "headline": "India Q2 GDP Preview: Growth Seen At 7.6-7.7% As Manufacturing, Capex May Offset Farm Drag",
           "keyPoints": [
-            "Senior citizens can earn up to 8.5% interest on five-year fixed deposits, with Suryoday Small Finance Bank offering the highest rate.",
-            "Among large private sector banks, DCB Bank offers the highest five-year FD rate at 8%, while HDFC Bank and ICICI Bank offer 7.2%."
+            "The government is set to release GDP growth data for July-September on November 30."
           ],
-          "summary": "Senior citizens can earn up to 8.5% interest on five-year fixed deposits, with Suryoday Small Finance Bank offering the highest rate.",
+          "summary": "The government is set to release GDP growth data for July-September on November 30.",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
-            "HDFC",
-            "PSU/Govt",
-            "Semi-Govt"
+            "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "HIGH",
-          "source": "Livemint — Money & Personal Finance",
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-suryoday-bank-offers-8-5-on-five-year-fds-compare-sbi-hdfc-and-other-banks-11795869150154.html",
-          "publishedAt": "2026-11-28T12:39:31.000Z",
-          "publishedIst": "28 Nov, 06:09 pm",
+          "url": "https://www.ndtvprofit.com/economy/india-q2-gdp-preview-growth-seen-at-7-6-7-7-as-manufacturing-capex-may-offset-farm-drag-12393569#publisher=newsstand",
+          "publishedAt": "2026-11-29T17:05:36.000Z",
+          "publishedIst": "29 Nov, 10:35 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_1",
+          "headline": "Debit cards grow, still below March numbers amid rising UPI adoption",
+          "keyPoints": [
+            "The figure fell sharply in April to 102.46 million from 104.48 million in March.",
+            "Since then, the numbers have grown to 104.1 million in October."
+          ],
+          "summary": "The figure fell sharply in April to 102.46 million from 104.48 million in March.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/industry/banking/debit-cards-grow-still-below-march-numbers-amid-rising-upi-adoption-126112900477_1.html",
+          "publishedAt": "2026-11-29T17:01:56.000Z",
+          "publishedIst": "29 Nov, 10:31 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_29",
+          "headline": "Big Change For Gold, Silver Traders: What SEBI’s Dec 1 Rule Means For Your Wallet",
+          "keyPoints": [
+            "SEBI’s revised framework links minimum margin requirements to commodity volatility, with higher collateral thresholds for riskier contracts from December 1, 2026."
+          ],
+          "summary": "SEBI’s revised framework links minimum margin requirements to commodity volatility, with higher collateral thresholds for riskier contracts from December 1, 2026.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/big-change-for-gold-silver-traders-what-sebi-s-dec-1-rule-means-for-your-wallet-12393383#publisher=newsstand",
+          "publishedAt": "2026-11-29T15:56:42.000Z",
+          "publishedIst": "29 Nov, 09:26 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 1, 2026",
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_11",
+          "headline": "Discipline matters more than timing, say experts",
+          "keyPoints": [
+            "Investors should prepare for market volatility rather than try to predict the next move, said Nilesh Shah, managing director of Kotak Mahindra Asset Management Co..",
+            "“Ten years ago, Indian markets fell 6% because Britain was exiting the European Union."
+          ],
+          "summary": "Investors should prepare for market volatility rather than try to predict the next move, said Nilesh Shah, managing director of Kotak Mahindra Asset Management Co..",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/discipline-matters-more-than-timing-say-experts-11795939379752.html",
+          "publishedAt": "2026-11-29T13:11:04.000Z",
+          "publishedIst": "29 Nov, 06:41 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_12",
+          "headline": "Trading gold and silver? SEBI’s December 1 rule could change how much money you need",
+          "keyPoints": [
+            "SEBI’s revised commodity derivatives margin rules take effect on December 1, introducing minimum initial margins of 6%, 8% and 10% based on volatility.",
+            "Under the revised framework, the minimum initial margin will be 6% for low-volatility commodities."
+          ],
+          "summary": "SEBI’s revised commodity derivatives margin rules take effect on December 1, introducing minimum initial margins of 6%, 8% and 10% based on volatility.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/trading-gold-and-silver-sebi-s-december-1-rule-could-change-how-much-money-you-need-11795953986469.html",
+          "publishedAt": "2026-11-29T12:43:49.000Z",
+          "publishedIst": "29 Nov, 06:13 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_13",
+          "headline": "SBI Card users, spending big on fuel? This new December rule could cost you more",
+          "keyPoints": [
+            "SBI Card will introduce a 1% fee on eligible fuel and transportation transactions from December 1.",
+            "The charge applies when fuel spending exceeds ₹50,000 cumulatively in a billing cycle or an individual transportation transaction crosses ₹30,000."
+          ],
+          "summary": "SBI Card will introduce a 1% fee on eligible fuel and transportation transactions from December 1.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/sbi-card-users-spending-big-on-fuel-this-new-december-rule-could-cost-you-more-11795951824148.html",
+          "publishedAt": "2026-11-29T12:04:05.000Z",
+          "publishedIst": "29 Nov, 05:34 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 1",
           "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_22",
-          "headline": "Capri Global Finance’s board approves proposal for making ₹200 cr investment in housing arm via rights issue",
-          "keyPoints": [
-            "The investment in CGHFL’s is to meet its general business requirements,.",
-            "The transaction is expected to be completed prior to March 31, 2026."
-          ],
-          "summary": "The investment in CGHFL’s is to meet its general business requirements,.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/capri-global-finances-board-approves-proposal-for-making-200-cr-investment-in-housing-arm-via-rights-issue/article71754856.ece",
-          "publishedAt": "2026-11-28T15:07:31.000Z",
-          "publishedIst": "28 Nov, 08:37 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_7",
-          "headline": "EPFO's proposed SWP: How long will ₹20 lakh, ₹40 lakh and ₹75 lakh retirement savings last?",
-          "keyPoints": [
-            "An SWP allows investors to withdraw a predetermined amount from their accumulated savings at regular intervals.",
-            "Unlike a lump-sum withdrawal, the remaining corpus stays invested and continues to earn returns."
-          ],
-          "summary": "An SWP allows investors to withdraw a predetermined amount from their accumulated savings at regular intervals.",
-          "branchImpact": "Retiree liquidity opening—pitch Tricity pensioners on HDFC Senior Citizen FD, annuity & regular-income bundling.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "Semi-Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/epfos-proposed-swp-how-long-will-rs-20-lakh-rs-40-lakh-and-rs-75-lakh-retirement-savings-last-11795870473172.html",
-          "publishedAt": "2026-11-28T13:30:23.000Z",
-          "publishedIst": "28 Nov, 07:00 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_8",
-          "headline": "EPFO Amnesty Scheme 2026: How employers can regularise PF trusts before December 28",
-          "keyPoints": [
-            "The Amnesty Scheme gives eligible employers a one-time opportunity to regularise their past exemption status and review their PF records.",
-            "The Scheme was notified on June 29, 2026, and will remain open for six months until December 28, 2026, unless extended."
-          ],
-          "summary": "The Amnesty Scheme gives eligible employers a one-time opportunity to regularise their past exemption status and review their PF records.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "Semi-Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/epfo-amnesty-scheme-2026-how-employers-can-regularise-pf-trusts-before-december-28-11795870585151.html",
-          "publishedAt": "2026-11-28T13:15:35.000Z",
-          "publishedIst": "28 Nov, 06:45 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "et_banking_1",
-          "headline": "Public Sector Banks' aggregate net profit soars to record Rs 1.09 lakh cr",
-          "keyPoints": [
-            "Public sector banks achieved a 17 per cent growth in profitability during the first half of the financial year.",
-            "Their aggregate net profit reached over Rs 1 lakh crore by September 30, 2026."
-          ],
-          "summary": "Public sector banks achieved a 17 per cent growth in profitability during the first half of the financial year.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Economic Times — Banking & Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/public-sector-banks-aggregate-net-profit-soars-to-record-rs-1-09-lakh-cr/articleshow/136245915.cms",
-          "publishedAt": "2026-11-28T11:55:46.000Z",
-          "publishedIst": "28 Nov, 05:25 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_economy_21",
-          "headline": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
-          "keyPoints": [
-            "The Union finance ministry reported firm Indian business activity, rising industrial output, and resilient domestic demand.",
-            "Weather changes, oil-market volatility, and global trade uncertainty could fuel inflation, however."
-          ],
-          "summary": "The Union finance ministry reported firm Indian business activity, rising industrial output, and resilient domestic demand.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Economy & Policy",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
-          "publishedAt": "2026-11-28T11:05:45.000Z",
-          "publishedIst": "28 Nov, 04:35 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         }
       ],
@@ -555,57 +655,35 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_4",
-      "headline": "‘Cannot be made to suffer’: Rajasthan HC backs widow's switch from CPF to OPF, cites state's ‘lapse’ – what did it say?",
+      "id": "mint_money_16",
+      "headline": "Senior citizens: Government scheme or Bank FD? Compare interest on ₹10 lakh to ₹30 lakh",
       "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/cannot-be-made-to-suffer-rajasthan-hc-backs-widows-switch-from-cpf-to-opf-cites-states-lapse-what-did-it-say-11795885575658.html",
-      "publishedIst": "28 Nov, 11:25 pm",
+      "url": "https://www.livemint.com/money/personal-finance/senior-citizens-government-scheme-or-bank-fd-compare-interest-on-10-lakh-to-30-lakh-11795942098542.html",
+      "publishedIst": "29 Nov, 02:54 pm",
+      "sectionId": "interest_rates",
+      "sectionTitle": "Interest Rates",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_20",
+      "headline": "8th Pay Commission deadline: What happens to salary arrears if the panel fails to submit its report by May 2027?",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-deadline-what-happens-to-salary-arrears-if-the-panel-fails-to-submit-its-report-by-may-2027-11795919495630.html",
+      "publishedIst": "29 Nov, 08:38 am",
       "sectionId": "finance_macro",
       "sectionTitle": "Finance & Global",
       "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_5",
-      "headline": "How much salary hike do you need to beat inflation in India? What it means for your savings, MF SIPs, financial goals",
+      "id": "mint_money_22",
+      "headline": "Credit score stuck at 630? 5 steps borrowers can take to improve their credit profile",
       "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/how-much-salary-hike-do-you-need-to-beat-inflation-in-india-what-it-means-for-your-savings-mf-sips-financial-goals-11795877535546.html",
-      "publishedIst": "28 Nov, 09:40 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_6",
-      "headline": "Dreaming of early retirement with ₹10 crore? Why a ₹60,000 SIP may fall short",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/dreaming-of-early-retirement-with-rs-10-crore-why-a-rs-60-000-sip-may-fall-short-11795875528045.html",
-      "publishedIst": "28 Nov, 08:38 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_12",
-      "headline": "Submitted digital life certificate? Pensioners must check these details before November 30 to avoid payment delays",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/submitted-digital-life-certificate-pensioners-must-check-these-details-before-november-30-to-avoid-payment-delays-11795860743810.html",
-      "publishedIst": "28 Nov, 04:11 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_13",
-      "headline": "Planning to start a mutual fund SIP? 5 key steps to determine your ideal monthly investment amount; experts explain",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/planning-to-start-a-mutual-fund-sip-5-key-steps-to-determine-your-ideal-monthly-investment-amount-experts-explain-11795859601292.html",
-      "publishedIst": "28 Nov, 04:02 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
+      "url": "https://www.livemint.com/money/personal-finance/credit-score-stuck-at-630-5-steps-borrowers-can-take-to-improve-their-credit-profile-11795916730458.html",
+      "publishedIst": "29 Nov, 07:24 am",
+      "sectionId": "bank_policies",
+      "sectionTitle": "Bank Policies",
       "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
       "isExecutiveSignal": false
     }
@@ -618,8 +696,18 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 17,
-      "ms": 501
+      "verified24h": 14,
+      "ms": 776
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 6,
+      "ms": 723
     },
     {
       "id": "bl_money",
@@ -629,7 +717,17 @@
       "httpStatus": 200,
       "fetched": 60,
       "verified24h": 3,
-      "ms": 576
+      "ms": 797
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 3,
+      "ms": 792
     },
     {
       "id": "bs_finance",
@@ -639,27 +737,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 2,
-      "ms": 498
-    },
-    {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 1,
-      "ms": 483
-    },
-    {
-      "id": "mint_economy",
-      "name": "Livemint — Economy & Policy",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 1,
-      "ms": 510
+      "ms": 674
     },
     {
       "id": "cnbc_econ",
@@ -669,47 +747,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 1,
-      "ms": 595
-    },
-    {
-      "id": "cnbc_pf",
-      "name": "CNBC-TV18 — Personal Finance & Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 1,
-      "ms": 611
-    },
-    {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 1,
-      "ms": 649
-    },
-    {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
-      "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 509
-    },
-    {
-      "id": "bs_banking",
-      "name": "Business Standard — Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 495
+      "ms": 787
     },
     {
       "id": "rbi_press",
@@ -719,27 +757,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 761
-    },
-    {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 16,
-      "verified24h": 0,
-      "ms": 527
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 535
+      "ms": 155
     },
     {
       "id": "rbi_notifications",
@@ -749,27 +767,47 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 593
+      "ms": 110
     },
     {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 35,
+      "fetched": 50,
       "verified24h": 0,
-      "ms": 609
+      "ms": 646
     },
     {
-      "id": "pib_india",
-      "name": "PIB (Govt of India)",
-      "tier": "Official Government",
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 20,
+      "fetched": 200,
       "verified24h": 0,
-      "ms": 738
+      "ms": 852
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 967
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 973
     },
     {
       "id": "cnbc_global",
@@ -779,17 +817,57 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1001
+      "ms": 964
     },
     {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
       "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1145
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1161
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1463
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 1848
+    },
+    {
+      "id": "pib_india",
+      "name": "PIB (Govt of India)",
+      "tier": "Official Government",
       "status": "OK",
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 1024
+      "ms": 1970
     }
   ]
 }

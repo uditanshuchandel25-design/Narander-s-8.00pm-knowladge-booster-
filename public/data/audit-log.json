@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1795989099371_b9mn",
+    "timestampUtc": "2026-11-29T21:51:39.371Z",
+    "timestampIst": "30 Nov, 03:21 am IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-11-30: Kept 19 crisp net-new signals (~7 min read), suppressed 3 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1795890049616_iaai",
     "timestampUtc": "2026-11-28T18:20:49.616Z",
     "timestampIst": "28 Nov, 11:50 pm IST",
@@ -709,14 +718,5 @@
     "department": "QA Harness",
     "status": "OK",
     "detail": "Automated test verification"
-  },
-  {
-    "id": "log_1795887244519_qgfx",
-    "timestampUtc": "2026-11-28T17:34:04.519Z",
-    "timestampIst": "28 Nov, 11:04 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Huddle & Communications Desk",
-    "status": "OK",
-    "detail": "Prompt: \"Draft a WhatsApp message for my team on RBI KYC directions\" → matched 5 verified 24h items + queued approval draft."
   }
 ]

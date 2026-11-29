@@ -1,6 +1,15 @@
 {
-  "updatedAtUtc": "2026-11-28T18:20:48.000Z",
+  "updatedAtUtc": "2026-11-29T21:51:38.000Z",
   "editions": [
+    {
+      "editionDate": "2026-11-30",
+      "editionLabel": "Mon, 30 Nov, 2026, 03:21 am IST",
+      "totalItems": 19,
+      "highPriorityCount": 2,
+      "estimatedReadMinutes": 7,
+      "topHeadline": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar",
+      "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
+    },
     {
       "editionDate": "2026-11-28",
       "editionLabel": "Sat, 28 Nov, 2026, 11:50 pm IST",
