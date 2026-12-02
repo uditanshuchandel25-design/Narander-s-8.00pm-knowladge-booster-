@@ -1043,7 +1043,10 @@ function renderDeskStatus() {
   const ed = state.activeEdition;
   if (!ed) return;
   document.getElementById("feedsOnlineStat").textContent = `${ed.stats?.feedsOnline || 0} / ${ed.stats?.feedsTotal || 0}`;
-  document.getElementById("synthesisModeStat").textContent = ed.synthesisMode || "Deep Article Engine";
+  const modeText = ed.synthesisMode || "Deep Article Engine";
+  document.getElementById("synthesisModeStat").textContent = ed.editionLabel
+    ? `Synced ${ed.editionLabel} · ${modeText}`
+    : modeText;
 
   const srcList = document.getElementById("sourceHealthList");
   srcList.innerHTML = (ed.sourceHealth || [])
@@ -1135,7 +1138,42 @@ async function performSearch(query) {
   });
 }
 
-// --- 8:00 PM IST Countdown ---
+// --- 8:00 PM IST Countdown & Automatic Live Freshness Check ---
+let lastAutoSlotKey = "";
+let isSilentChecking = false;
+
+async function checkForNewerEditionSilently(forceNotice = false) {
+  if (isSilentChecking || state.isViewingArchive) return;
+  isSilentChecking = true;
+  try {
+    const [latestRes, indexRes] = await Promise.all([
+      fetchJsonWithFallback("./api/latest", "./data/latest.json"),
+      fetchJsonWithFallback("./api/editions", "./data/index.json"),
+    ]);
+    lastCloudLoadMs = Date.now();
+    const incoming = latestRes.data;
+    const prevStamp = state.latestEdition?.generatedAtUtc || state.latestEdition?.editionLabel || "";
+    const nextStamp = incoming?.generatedAtUtc || incoming?.editionLabel || "";
+    if (incoming && nextStamp && nextStamp !== prevStamp) {
+      state.latestEdition = incoming;
+      state.activeEdition = incoming;
+      state.editionsIndex = indexRes.data.editions || [];
+      await loadAuditLog();
+      renderAll();
+      const s = incoming.stats || {};
+      setRunningTask(false, `${s.feedsOnline || 18}/${s.feedsTotal || 18} live · ${formatShortUpdatedLabel(incoming)}`, 0);
+      showToast(`Auto-updated · ${incoming.editionLabel || "Latest edition"}`);
+    } else if (forceNotice && incoming) {
+      const s = incoming.stats || {};
+      setRunningTask(false, `${s.feedsOnline || 18}/${s.feedsTotal || 18} live · ${formatShortUpdatedLabel(incoming)}`, 0);
+    }
+  } catch {
+    // Silent background check — keep current rendered edition untouched
+  } finally {
+    isSilentChecking = false;
+  }
+}
+
 function updateCountdown() {
   const now = new Date();
   const istNowMs = now.getTime() + 330 * 60 * 1000;
@@ -1151,6 +1189,17 @@ function updateCountdown() {
   const secs = String(diffSec % 60).padStart(2, "0");
   const el = document.getElementById("countdownClock");
   if (el) el.textContent = `${hrs}h ${mins}m ${secs}s`;
+
+  // Auto-check live cloud right after 8:00 PM IST publish windows if app is open
+  const istH = istDate.getUTCHours();
+  const istM = istDate.getUTCMinutes();
+  if (istH === 20 && (istM === 1 || istM === 6 || istM === 18 || istM === 32)) {
+    const slotKey = `${istDate.getUTCFullYear()}-${istDate.getUTCMonth()}-${istDate.getUTCDate()}-${istH}:${istM}`;
+    if (slotKey !== lastAutoSlotKey) {
+      lastAutoSlotKey = slotKey;
+      checkForNewerEditionSilently(true);
+    }
+  }
 }
 
 // --- Sticky Brief Filter Dock & Section Scroll-Spy (IntersectionObserver — Zero Scroll Jank) ---
@@ -1349,12 +1398,21 @@ if ("serviceWorker" in navigator) {
   });
 }
 
-// Auto-refresh when returning to the installed phone app after 10+ minutes
-document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && Date.now() - lastCloudLoadMs > 10 * 60 * 1000) {
-    loadInitialData();
+// Auto-refresh silently when returning to the phone app (after 90s+) or reconnecting online
+function maybeAutoRefreshLatest() {
+  if (document.visibilityState === "visible" && Date.now() - lastCloudLoadMs > 90 * 1000) {
+    checkForNewerEditionSilently(false);
   }
-});
+}
+document.addEventListener("visibilitychange", maybeAutoRefreshLatest);
+window.addEventListener("focus", maybeAutoRefreshLatest);
+window.addEventListener("pageshow", maybeAutoRefreshLatest);
+window.addEventListener("online", () => checkForNewerEditionSilently(true));
+setInterval(() => {
+  if (document.visibilityState === "visible") {
+    checkForNewerEditionSilently(false);
+  }
+}, 10 * 60 * 1000);
 
 // Boot
 initThemeAndLayout();
