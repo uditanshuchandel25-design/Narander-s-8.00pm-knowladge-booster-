@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1796215116642_ukff",
+    "timestampUtc": "2026-12-02T12:38:36.642Z",
+    "timestampIst": "02 Dec, 06:08 pm IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-02: Kept 24 crisp net-new signals (~7 min read), suppressed 9 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1796214815964_jj49",
     "timestampUtc": "2026-12-02T12:33:35.964Z",
     "timestampIst": "02 Dec, 06:03 pm IST",
@@ -709,14 +718,5 @@
     "department": "Huddle & Communications Desk",
     "status": "OK",
     "detail": "Prompt: \"Draft a WhatsApp update for my team on HDFC UPI SMS rule\" → matched 5 verified 24h items + queued approval draft."
-  },
-  {
-    "id": "log_1795887263019_eswq",
-    "timestampUtc": "2026-11-28T17:34:23.019Z",
-    "timestampIst": "28 Nov, 11:04 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Global, Wealth & Macro Desk",
-    "status": "OK",
-    "detail": "Prompt: \"What is happening with BOJ or global central banks?\" → matched 5 verified 24h items."
   }
 ]
