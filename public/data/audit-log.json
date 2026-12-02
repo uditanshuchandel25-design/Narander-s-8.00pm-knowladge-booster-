@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1796228387205_ynv9",
+    "timestampUtc": "2026-12-02T16:19:47.205Z",
+    "timestampIst": "02 Dec, 09:49 pm IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-02: Kept 24 crisp net-new signals (~7 min read), suppressed 6 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1796216829614_d4y3",
     "timestampUtc": "2026-12-02T13:07:09.614Z",
     "timestampIst": "02 Dec, 06:37 pm IST",
@@ -709,14 +718,5 @@
     "department": "HDFC & Bank Policies Desk",
     "status": "OK",
     "detail": "Prompt: \"Tell me about SBI MSME Dream loan limit\" → matched 5 verified 24h items."
-  },
-  {
-    "id": "log_1795887263035_4qbk",
-    "timestampUtc": "2026-11-28T17:34:23.035Z",
-    "timestampIst": "28 Nov, 11:04 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Huddle & Communications Desk",
-    "status": "OK",
-    "detail": "Prompt: \"Write a short morning huddle note on RBI ATM fee cap\" → matched 5 verified 24h items + queued approval draft."
   }
 ]

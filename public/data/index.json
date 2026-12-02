@@ -1,13 +1,13 @@
 {
-  "updatedAtUtc": "2026-12-02T13:07:03.000Z",
+  "updatedAtUtc": "2026-12-02T16:19:43.000Z",
   "editions": [
     {
       "editionDate": "2026-12-02",
-      "editionLabel": "Wed, 02 Dec, 2026, 06:37 pm IST",
+      "editionLabel": "Wed, 02 Dec, 2026, 09:49 pm IST",
       "totalItems": 24,
-      "highPriorityCount": 6,
+      "highPriorityCount": 5,
       "estimatedReadMinutes": 7,
-      "topHeadline": "HSBC India launches Apple Pay: Which credit card users can now access the service",
+      "topHeadline": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users",
       "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
     },
     {
@@ -26,6 +26,15 @@
       "highPriorityCount": 2,
       "estimatedReadMinutes": 7,
       "topHeadline": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar",
+      "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
+    },
+    {
+      "editionDate": "2026-11-29",
+      "editionLabel": "Sun, 29 Nov, 2026, 12:31 am IST",
+      "totalItems": 14,
+      "highPriorityCount": 2,
+      "estimatedReadMinutes": 5,
+      "topHeadline": "RBI's new ATM rules: ₹23 fee cap, free transaction limits and cash withdrawal rules explained",
       "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
     },
     {
