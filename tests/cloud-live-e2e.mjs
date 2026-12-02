@@ -225,14 +225,20 @@ async function runCloudE2E() {
     // Test Approvals Tab Auto-Renewed Drafts & Sync Stamp on live cloud URL
     await cdp.eval(`document.querySelector('.dock-btn[data-tab="approvals"]').click()`);
     await sleep(250);
-    const approvalsOk = await cdp.eval(`({
-      stamp: document.getElementById('approvalsUpdatedStamp')?.textContent,
-      cards: document.querySelectorAll('#approvalsList .approval-card').length,
-      firstId: document.querySelector('#approvalsList .approval-card')?.dataset?.draftId || '',
-    })`);
+    const approvalsOk = await cdp.eval(`(() => {
+      const tas = Array.from(document.querySelectorAll('#approvalsList textarea'));
+      const maxInnerScroll = tas.length ? Math.max(...tas.map((t) => Math.max(0, t.scrollHeight - t.clientHeight))) : 0;
+      return {
+        stamp: document.getElementById('approvalsUpdatedStamp')?.textContent,
+        cards: document.querySelectorAll('#approvalsList .approval-card').length,
+        firstId: document.querySelector('#approvalsList .approval-card')?.dataset?.draftId || '',
+        maxInnerScroll,
+      };
+    })()`);
     assert.ok(approvalsOk.cards >= 3, `Expected >=3 live cloud approval drafts (incl. command draft), got ${approvalsOk.cards}`);
     assert.match(approvalsOk.stamp || "", /SYNCED .*IST/i, `Approvals stamp missing IST time: ${approvalsOk.stamp}`);
-    console.log(`✔ Live Cloud Approvals auto-synced (${approvalsOk.cards} cards · ${approvalsOk.stamp})`);
+    assert.ok(approvalsOk.maxInnerScroll <= 2, `Live cloud Approval card still has inner scrolling: ${approvalsOk.maxInnerScroll}px`);
+    console.log(`✔ Live Cloud Approvals auto-synced (${approvalsOk.cards} cards · ${approvalsOk.stamp} · innerScroll=${approvalsOk.maxInnerScroll}px)`);
 
     // Test Static-Cloud Archive Search
     await cdp.eval(`document.querySelector('.dock-btn[data-tab="system"]').click()`);

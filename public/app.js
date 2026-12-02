@@ -840,6 +840,18 @@ function renderSuppressedDrawer() {
     .join("");
 }
 
+function autoSizeTextarea(ta) {
+  if (!ta) return;
+  ta.style.height = "auto";
+  if (ta.scrollHeight > 0) {
+    ta.style.height = `${ta.scrollHeight + 2}px`;
+  }
+}
+
+function autoSizeApprovalTextareas() {
+  document.querySelectorAll("#approvalsList .approval-textarea").forEach(autoSizeTextarea);
+}
+
 function renderApprovals() {
   const container = document.getElementById("approvalsList");
   const drafts = getActiveDrafts();
@@ -880,6 +892,12 @@ function renderApprovals() {
         </article>`;
     })
     .join("");
+
+  container.querySelectorAll(".approval-textarea").forEach((ta) => {
+    autoSizeTextarea(ta);
+    ta.addEventListener("input", () => autoSizeTextarea(ta));
+  });
+  requestAnimationFrame(autoSizeApprovalTextareas);
 
   const copyText = async (txt) => {
     try {
@@ -1283,6 +1301,9 @@ function switchTab(tabId) {
       syncStickyOffsets();
       initSectionScrollSpy();
     });
+  } else if (tabId === "approvals") {
+    autoSizeApprovalTextareas();
+    requestAnimationFrame(autoSizeApprovalTextareas);
   }
 }
 
@@ -1319,7 +1340,10 @@ function initThemeAndLayout() {
     shell.classList.toggle("phone-frame", !isPhone);
     shell.classList.toggle("wide-frame", isPhone);
     localStorage.setItem(LAYOUT_KEY, isPhone ? "wide" : "phone");
-    requestAnimationFrame(() => syncStickyOffsets());
+    requestAnimationFrame(() => {
+      syncStickyOffsets();
+      autoSizeApprovalTextareas();
+    });
   });
 }
 
@@ -1418,7 +1442,15 @@ setInterval(() => {
 initThemeAndLayout();
 initEvents();
 syncStickyOffsets();
-window.addEventListener("resize", () => syncStickyOffsets(), { passive: true });
+window.addEventListener(
+  "resize",
+  () => {
+    syncStickyOffsets();
+    autoSizeApprovalTextareas();
+  },
+  { passive: true }
+);
+document.fonts?.ready?.then(() => autoSizeApprovalTextareas());
 updateCountdown();
 setInterval(updateCountdown, 1000);
 loadInitialData();

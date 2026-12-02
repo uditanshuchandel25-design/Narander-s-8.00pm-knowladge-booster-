@@ -16,7 +16,7 @@ import path from "node:path";
 import os from "node:os";
 import assert from "node:assert/strict";
 
-const TARGET_URL = process.env.BM_TEST_URL || "http://localhost:8080/?v=19";
+const TARGET_URL = process.env.BM_TEST_URL || "http://localhost:8080/?v=20";
 const OUT_DIR = process.env.BM_SCREENSHOT_DIR || path.join(os.tmpdir(), "bm-intel-uiux-shots");
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
@@ -293,14 +293,22 @@ async function run() {
     // 6. Test Approvals Tab (Human-in-the-Loop Gate)
     await cdp.eval(`document.querySelector('.dock-btn[data-tab="approvals"]').click()`);
     await sleep(350);
-    const approvalsCheck = await cdp.eval(`(() => ({
-      draftCards: document.querySelectorAll('#approvalsList .approval-card').length,
-      textareas: document.querySelectorAll('#approvalsList textarea').length,
-      approveBtns: document.querySelectorAll('#approvalsList [data-approve]').length,
-    }))()`);
+    const approvalsCheck = await cdp.eval(`(() => {
+      const tas = Array.from(document.querySelectorAll('#approvalsList textarea'));
+      const maxInnerScroll = tas.length ? Math.max(...tas.map((t) => Math.max(0, t.scrollHeight - t.clientHeight))) : 0;
+      const firstBg = tas[0] ? getComputedStyle(tas[0]).backgroundColor : '';
+      return {
+        draftCards: document.querySelectorAll('#approvalsList .approval-card').length,
+        textareas: tas.length,
+        approveBtns: document.querySelectorAll('#approvalsList [data-approve]').length,
+        maxInnerScroll,
+        firstBg,
+      };
+    })()`);
     console.log("[UI/UX Test] Approvals Tab check:", approvalsCheck);
     assert.ok(approvalsCheck.draftCards >= 2);
     assert.equal(approvalsCheck.textareas, approvalsCheck.draftCards);
+    assert.ok(approvalsCheck.maxInnerScroll <= 2, `Approval draft has inner box scrolling (${approvalsCheck.maxInnerScroll}px)!`);
     const s4 = await cdp.screenshot("04-approvals-tab.png");
     console.log("[UI/UX Test] Saved:", s4);
 

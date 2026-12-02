@@ -1763,16 +1763,33 @@ textarea {
 
 .approval-textarea {
   width: 100%;
-  min-height: 140px;
-  resize: vertical;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-strong);
-  background: var(--bg-canvas);
+  min-height: 0;
+  height: auto;
+  display: block;
+  resize: none;
+  overflow: hidden;
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  border-radius: 0;
+  background: transparent;
   color: var(--text-primary);
-  font-size: var(--text-xs);
-  line-height: 1.5;
-  padding: var(--space-3);
+  font-family: inherit;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  padding: var(--space-3) 0 var(--space-2);
   margin-bottom: var(--space-3);
+  box-sizing: border-box;
+}
+
+.approval-textarea:focus {
+  outline: none;
+  border-top-color: var(--secondary);
+}
+
+.approval-textarea:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
 }
 
 .approval-actions {
