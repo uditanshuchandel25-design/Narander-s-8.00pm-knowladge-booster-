@@ -170,9 +170,22 @@ async function main() {
 
     const msg = `Auto-publish 8:00 PM IST banking intelligence & approvals (${edition.editionDate})`;
     runGit(["commit", "-m", msg]);
-    runGit(["pull", "--rebase", "origin", "main"]);
-    runGit(["push", "origin", "main"]);
-    appendLog(`Pushed ${edition.editionDate} to GitHub origin/main (instant GitHub Pages deploy triggered).`);
+    let pushErr = null;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        runGit(["pull", "--rebase", "origin", "main"]);
+        runGit(["push", "origin", "main"]);
+        pushErr = null;
+        break;
+      } catch (err) {
+        pushErr = err;
+        appendLog(`Git push attempt ${attempt} failed: ${err.message}`);
+        if (attempt < 2) await new Promise((r) => setTimeout(r, 5000));
+      }
+    }
+    if (pushErr) throw pushErr;
+    const sha = runGit(["rev-parse", "--short", "HEAD"]);
+    appendLog(`Pushed ${edition.editionDate} (${sha}) to GitHub origin/main (instant GitHub Pages deploy triggered).`);
   }
 }
 
