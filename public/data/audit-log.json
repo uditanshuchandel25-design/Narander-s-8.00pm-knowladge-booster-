@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1796325220653_51bm",
+    "timestampUtc": "2026-12-03T19:13:40.653Z",
+    "timestampIst": "04 Dec, 12:43 am IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-04: Kept 25 crisp net-new signals (~7 min read), suppressed 12 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1796316180839_xj0z",
     "timestampUtc": "2026-12-03T16:43:00.839Z",
     "timestampIst": "03 Dec, 10:13 pm IST",
@@ -709,14 +718,5 @@
     "department": "Senior BM Signal Editor",
     "status": "OK",
     "detail": "Edition 2026-11-28: Kept 16 crisp net-new signals (~5 min read), suppressed 4 routine/basic explainers from 17/18 live feeds."
-  },
-  {
-    "id": "log_1795887488103_mppi",
-    "timestampUtc": "2026-11-28T17:38:08.103Z",
-    "timestampIst": "28 Nov, 11:08 pm IST",
-    "action": "DRAFT_DISMISSED",
-    "department": "Huddle & Communications Desk",
-    "status": "OK",
-    "detail": "Dismissed draft \"Draft Ready for Approval: RBI issues ATM cash withdrawal rules: Banks must alert…\"."
   }
 ]
