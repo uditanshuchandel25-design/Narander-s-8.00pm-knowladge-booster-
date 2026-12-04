@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1796409135665_6anq",
+    "timestampUtc": "2026-12-04T18:32:15.665Z",
+    "timestampIst": "05 Dec, 12:02 am IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-05: Kept 27 crisp net-new signals (~7 min read), suppressed 7 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1796406918919_3xfb",
     "timestampUtc": "2026-12-04T17:55:18.919Z",
     "timestampIst": "04 Dec, 11:25 pm IST",
@@ -709,14 +718,5 @@
     "department": "HDFC & Bank Policies Desk",
     "status": "OK",
     "detail": "Prompt: \"What changed in HDFC Bank today?\" → matched 0 verified 24h items."
-  },
-  {
-    "id": "log_1795887595188_8je2",
-    "timestampUtc": "2026-11-28T17:39:55.188Z",
-    "timestampIst": "28 Nov, 11:09 pm IST",
-    "action": "EDITOR_AGENT_RUN",
-    "department": "Senior BM Signal Editor",
-    "status": "OK",
-    "detail": "Edition 2026-11-28: Kept 0 crisp net-new signals (~3 min read), suppressed 0 routine/basic explainers from 0/18 live feeds."
   }
 ]

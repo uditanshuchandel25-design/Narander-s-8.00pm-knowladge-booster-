@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-04",
-  "editionLabel": "Fri, 04 Dec, 2026, 11:25 pm IST",
+  "editionDate": "2026-12-05",
+  "editionLabel": "Sat, 05 Dec, 2026, 12:02 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-04T17:55:15.000Z",
+  "generatedAtUtc": "2026-12-04T18:32:06.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,18 +12,18 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 26,
-    "suppressedNoise": 8,
+    "keptSignals": 27,
+    "suppressedNoise": 7,
     "timeSavedMinutes": 5,
     "skippedHttpFetches": 7
   },
   "stats": {
-    "totalItems": 26,
-    "suppressedCount": 8,
+    "totalItems": 27,
+    "suppressedCount": 7,
     "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
-    "highPriorityCount": 10,
+    "highPriorityCount": 9,
     "rbiCount": 6,
     "ratesCount": 6,
     "hdfcCount": 1,
@@ -33,7 +33,7 @@
   "topFive": [
     {
       "text": "India's external sector strong, surplus BoP expected: RBI Governor",
-      "takeaway": "RBI Governor Sanjay Malhotra expects strong FDI inflows, recovering portfolio investments and a manageable current account deficit to support a balance of payments s…",
+      "takeaway": "India’s CAD widened to 2 per cent of GDP, or $19.2 billion, in the July-September quarter of 2026-27 (Q2FY27), from 0.7 per cent in the previous quarter.",
       "effectiveTag": null,
       "section": "bank_policies",
       "source": "Business Standard — Finance",
@@ -96,31 +96,31 @@
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-12-04_52be60",
+      "id": "huddle_2026-12-05_52be60",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Fri, 04 Dec, 2026, 11:25 pm IST",
+      "updatedLabel": "Sat, 05 Dec, 2026, 12:02 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Fri, 04 Dec, 2026, 11:25 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Fri, 04 Dec, 2026, 11:25 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026\" (RBI Press Releases) — Accordingly, the due date of premature redemption of the above tranche shall be on December 07, 2026.\n\n2) *Competitor Counter:* Peer Counter: \"India's external sector strong, surplus BoP expected: RBI Governor\" (Business Standard — Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"RBI invites public comments on the draft Framework for Issuance of Bonds by banks\" (RBI Press Releases) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Non-Life): \"IRDAI slaps ₹3-cr penalty on Cholamandalam MS General Insurance\" — The penalty has been imposed for alleged violation of norms on payment of commission to insurance agents and intermediaries.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 05 Dec, 2026, 12:02 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 05 Dec, 2026, 12:02 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026\" (RBI Press Releases) — Accordingly, the due date of premature redemption of the above tranche shall be on December 07, 2026.\n\n2) *Competitor Counter:* Peer Counter: \"India's external sector strong, surplus BoP expected: RBI Governor\" (Business Standard — Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"RBI invites public comments on the draft Framework for Issuance of Bonds by banks\" (RBI Press Releases) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Non-Life): \"IRDAI slaps ₹3-cr penalty on Cholamandalam MS General Insurance\" — The penalty has been imposed for alleged violation of norms on payment of commission to insurance agents and intermediaries.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
-      "id": "hdfc_note_2026-12-04_d90356",
+      "id": "hdfc_note_2026-12-05_d90356",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Fri, 04 Dec, 2026, 11:25 pm IST",
+      "updatedLabel": "Sat, 05 Dec, 2026, 12:02 am IST",
       "title": "Desk Note: HDFC MF's new SIF to invest in mid, small-cap stocks, use derivative…",
-      "reason": "Direct HDFC Bank update auto-synced (Fri, 04 Dec, 2026, 11:25 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
-      "body": "*Team Desk Note — HDFC Bank Update (2026-12-04)*\nTopic: HDFC MF's new SIF to invest in mid, small-cap stocks, use derivatives for hedging\n\n• It will consider companies with an average market capitalisation of at least ₹2,000 crore, based on data for January-June 2026.\n• Unhedged short exposure will be capped at 25% of net assets, subject to applicable regulations and the scheme's investment strategy document.\n\n*Action at Counters:* Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.\nSource: CNBC-TV18 — Personal Finance & Insurance"
+      "reason": "Direct HDFC Bank update auto-synced (Sat, 05 Dec, 2026, 12:02 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-05)*\nTopic: HDFC MF's new SIF to invest in mid, small-cap stocks, use derivatives for hedging\n\n• It will consider companies with an average market capitalisation of at least ₹2,000 crore, based on data for January-June 2026.\n• Unhedged short exposure will be capped at 25% of net assets, subject to applicable regulations and the scheme's investment strategy document.\n\n*Action at Counters:* Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.\nSource: CNBC-TV18 — Personal Finance & Insurance"
     },
     {
-      "id": "rbi_alert_2026-12-04_37edb9",
+      "id": "rbi_alert_2026-12-05_37edb9",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Fri, 04 Dec, 2026, 11:25 pm IST",
+      "updatedLabel": "Sat, 05 Dec, 2026, 12:02 am IST",
       "title": "Compliance Alert: RBI invites public comments on the draft Framework for Issuanc…",
-      "reason": "Official RBI / regulatory directive auto-synced (Fri, 04 Dec, 2026, 11:25 pm IST) — review & approve to brief branch operations staff.",
-      "body": "*RBI Regulatory Watch (2026-12-04)*\nRBI invites public comments on the draft Framework for Issuance of Bonds by banks [w.e.f. Apr 01, 2027]\n\n• The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing In…\n• The instructions on issuance of LTBs have also been fine-tuned, and brought under the ambit of this omnibus framework.\n\n*Branch Ops Check:* Verify branch KYC/compliance controls on this exact point to prevent concurrent or RBI inspection findings.\nOfficial Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132"
+      "reason": "Official RBI / regulatory directive auto-synced (Sat, 05 Dec, 2026, 12:02 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-05)*\nRBI invites public comments on the draft Framework for Issuance of Bonds by banks [w.e.f. Apr 01, 2027]\n\n• The extant regulatory framework for banks covers the issuance of debt capital instruments for regulatory capital purposes and Long Term Bonds (LTBs) for financing In…\n• The instructions on issuance of LTBs have also been fine-tuned, and brought under the ambit of this omnibus framework.\n\n*Branch Ops Check:* Verify branch KYC/compliance controls on this exact point to prevent concurrent or RBI inspection findings.\nOfficial Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132"
     }
   ],
   "sections": [
@@ -149,8 +149,8 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-          "publishedAt": "2026-12-04T19:20:00.000Z",
-          "publishedIst": "05 Dec, 12:50 am",
+          "publishedAt": "2026-12-04T13:50:00.000Z",
+          "publishedIst": "04 Dec, 07:20 pm",
           "withinStrict24h": true,
           "effectiveTag": "w.e.f. Apr 01, 2027",
           "signalReason": "Official Regulatory Update",
@@ -174,8 +174,8 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
-          "publishedAt": "2026-12-04T19:10:00.000Z",
-          "publishedIst": "05 Dec, 12:40 am",
+          "publishedAt": "2026-12-04T13:40:00.000Z",
+          "publishedIst": "04 Dec, 07:10 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
@@ -199,15 +199,15 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
-          "publishedAt": "2026-12-04T17:55:00.000Z",
-          "publishedIst": "04 Dec, 11:25 pm",
+          "publishedAt": "2026-12-04T12:25:00.000Z",
+          "publishedIst": "04 Dec, 05:55 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_10",
+          "id": "rbi_notifications_12",
           "headline": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
           "keyPoints": [
             "Mirae Asset Mutual Fund has launched the Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund.",
@@ -224,8 +224,8 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-          "publishedAt": "2026-12-04T17:40:00.000Z",
-          "publishedIst": "04 Dec, 11:10 pm",
+          "publishedAt": "2026-12-04T12:10:00.000Z",
+          "publishedIst": "04 Dec, 05:40 pm",
           "withinStrict24h": true,
           "effectiveTag": "w.e.f. Dec 11",
           "signalReason": "Official Regulatory Update",
@@ -249,37 +249,37 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
-          "publishedAt": "2026-12-04T17:00:00.000Z",
-          "publishedIst": "04 Dec, 10:30 pm",
+          "publishedAt": "2026-12-04T11:30:00.000Z",
+          "publishedIst": "04 Dec, 05:00 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_14",
-          "headline": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+          "id": "bl_money_25",
+          "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
           "keyPoints": [
-            "In exercise of the powers conferred by Section 22 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard.",
-            "These Guidelines shall come into force with immediate effect."
+            "The circular comes after the RBI Governor announced that FPIs can invest through a single access route.",
+            "The announcement was made as part of the regulatory and development policies in the monetary policy statement."
           ],
-          "summary": "In exercise of the powers conferred by Section 22 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard.",
+          "summary": "The circular comes after the RBI Governor announced that FPIs can invest through a single access route.",
           "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
           "section": "rbi_regulatory",
           "bankCategories": [
             "PSU/Govt",
-            "Semi-Govt"
+            "International"
           ],
           "insuranceType": null,
-          "priority": "HIGH",
-          "source": "RBI Notifications",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
-          "publishedAt": "2026-12-03T18:35:00.000Z",
-          "publishedIst": "04 Dec, 12:05 am",
+          "priority": "MEDIUM",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-removes-15-limit-on-fpinri-investment-into-corporate-bonds/article71777478.ece",
+          "publishedAt": "2026-12-04T14:43:50.000Z",
+          "publishedIst": "04 Dec, 08:13 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
-          "signalReason": "Official Regulatory Update",
+          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         }
       ],
@@ -310,15 +310,15 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
-          "publishedAt": "2026-12-04T17:50:00.000Z",
-          "publishedIst": "04 Dec, 11:20 pm",
+          "publishedAt": "2026-12-04T12:20:00.000Z",
+          "publishedIst": "04 Dec, 05:50 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_11",
+          "id": "rbi_notifications_13",
           "headline": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
           "keyPoints": [
             "The rate of interest on Government of India Floating Rate Bond 2031 (FRB 2031) applicable for the half year December 07, 2026 to June 06.",
@@ -335,21 +335,21 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-          "publishedAt": "2026-12-04T15:55:00.000Z",
-          "publishedIst": "04 Dec, 09:25 pm",
+          "publishedAt": "2026-12-04T10:25:00.000Z",
+          "publishedIst": "04 Dec, 03:55 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_12",
+          "id": "rbi_notifications_14",
           "headline": "Standing Liquidity Facility for Primary Dealers",
           "keyPoints": [
-            "Official RBI statutory direction issued on 04 Dec, 04:50 pm IST governing Regulated Banking Entities.",
+            "Official RBI statutory direction issued on 04 Dec, 11:20 am IST governing Regulated Banking Entities.",
             "Introduces updated regulatory compliance norms—review the linked official RBI circular PDF for exact effective dates and clauses."
           ],
-          "summary": "Official RBI statutory direction issued on 04 Dec, 04:50 pm IST governing Regulated Banking Entities.",
+          "summary": "Official RBI statutory direction issued on 04 Dec, 11:20 am IST governing Regulated Banking Entities.",
           "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
           "section": "interest_rates",
           "bankCategories": [
@@ -360,15 +360,15 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
-          "publishedAt": "2026-12-04T11:20:00.000Z",
-          "publishedIst": "04 Dec, 04:50 pm",
+          "publishedAt": "2026-12-04T05:50:00.000Z",
+          "publishedIst": "04 Dec, 11:20 am",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_13",
+          "id": "rbi_notifications_15",
           "headline": "Liquidity Adjustment Facility- Change in rates",
           "keyPoints": [
             "Consequently, the standing deposit facility (SDF) rate and marginal standing facility (MSF) rate stand adjusted to 5.75 per cent and 6.25 per cent respectively.",
@@ -385,21 +385,21 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
-          "publishedAt": "2026-12-04T11:05:00.000Z",
-          "publishedIst": "04 Dec, 04:35 pm",
+          "publishedAt": "2026-12-04T05:35:00.000Z",
+          "publishedIst": "04 Dec, 11:05 am",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_45",
-          "headline": "Car loan EMI may rise after RBI rate hike: Check the lowest loan interest rates offered by major banks in December 2026",
+          "id": "bl_money_19",
+          "headline": "RBI’s rate panel hikes repo rate by 50 bps to curb inflation",
           "keyPoints": [
-            "The RBI's 50 bps repo rate hike could push up car loan costs.",
-            "UCO Bank and Bank of Maharashtra currently offer the lowest starting rates at 7.70%."
+            "The monetary policy committee voted by a 5-1 majority to hike the repo rate as well as to retain the calibrated tightening monetary policy stance.",
+            "With this, the policy repo rate is now at 6 per cent against 5.50 per cent earlier."
           ],
-          "summary": "The RBI's 50 bps repo rate hike could push up car loan costs.",
+          "summary": "The monetary policy committee voted by a 5-1 majority to hike the repo rate as well as to retain the calibrated tightening monetary policy stance.",
           "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
           "section": "interest_rates",
           "bankCategories": [
@@ -407,21 +407,22 @@
           ],
           "insuranceType": null,
           "priority": "MEDIUM",
-          "source": "Livemint — Money & Personal Finance",
+          "source": "The Hindu BusinessLine — Money & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/car-loan-emi-may-rise-after-rbi-rate-hike-check-the-lowest-loan-interest-rates-offered-by-major-banks-in-december-2026-11796398898955.html",
-          "publishedAt": "2026-12-04T16:15:10.000Z",
-          "publishedIst": "04 Dec, 09:45 pm",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-rate-panel-hikes-repo-rate-by-50-bps-to-curb-inflation/article71776886.ece",
+          "publishedAt": "2026-12-04T16:36:16.000Z",
+          "publishedIst": "04 Dec, 10:06 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_17",
+          "id": "bs_finance_87",
           "headline": "Banks' margin to get further boost starting Q4 due to 50 bps rate hike",
           "keyPoints": [
-            "Most lenders saw their margins moderate in Q2FY27 following the FCNR(B) deposits mobilised under the RBI's concessional swap window."
+            "Most lenders saw their margins moderate in Q2FY27 following the FCNR(B) deposits mobilised under the RBI's concessional swap window.",
+            "The RBI's six-member Monetary Policy Committee (MPC) raised the benchmark repo rate by 50 bps to 6 per cent, its biggest increase since September 2022."
           ],
           "summary": "Most lenders saw their margins moderate in Q2FY27 following the FCNR(B) deposits mobilised under the RBI's concessional swap window.",
           "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
@@ -434,7 +435,7 @@
           "source": "Business Standard — Finance",
           "sourceTier": "Tier-1 Financial Media",
           "url": "https://www.business-standard.com/finance/news/banks-margin-to-get-further-boost-starting-q4-due-to-50-bps-rate-hike-126120401205_1.html",
-          "publishedAt": "2026-12-04T15:54:29.000Z",
+          "publishedAt": "2026-12-04T15:54:47.000Z",
           "publishedIst": "04 Dec, 09:24 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
@@ -452,12 +453,13 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "bs_finance_25",
+          "id": "bs_finance_93",
           "headline": "India's external sector strong, surplus BoP expected: RBI Governor",
           "keyPoints": [
-            "RBI Governor Sanjay Malhotra expects strong FDI inflows, recovering portfolio investments and a manageable current account deficit to support a balance of payments s…"
+            "India’s CAD widened to 2 per cent of GDP, or $19.2 billion, in the July-September quarter of 2026-27 (Q2FY27), from 0.7 per cent in the previous quarter.",
+            "Net FPI inflows surged to $17.8 billion in November, taking the total inflows in FY27 until November to $7.8 billion."
           ],
-          "summary": "RBI Governor Sanjay Malhotra expects strong FDI inflows, recovering portfolio investments and a manageable current account deficit to support a balance of payments s…",
+          "summary": "India’s CAD widened to 2 per cent of GDP, or $19.2 billion, in the July-September quarter of 2026-27 (Q2FY27), from 0.7 per cent in the previous quarter.",
           "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
           "section": "bank_policies",
           "bankCategories": [
@@ -476,7 +478,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_91",
+          "id": "cnbc_pf_76",
           "headline": "Nuvama MF launches first SIF fund: Strategy, minimum investment and key risks explained",
           "keyPoints": [
             "The NFO runs from December 4 to December 18.",
@@ -501,7 +503,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_93",
+          "id": "cnbc_pf_78",
           "headline": "Mirae Asset MF launches short-duration debt index fund: NFO dates, investment details",
           "keyPoints": [
             "Its New Fund Offer will open on December 4 and close on December 9.",
@@ -536,7 +538,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "bl_money_63",
+          "id": "bl_money_20",
           "headline": "IRDAI slaps ₹3-cr penalty on Cholamandalam MS General Insurance",
           "keyPoints": [
             "The penalty has been imposed for alleged violation of norms on payment of commission to insurance agents and intermediaries.",
@@ -561,12 +563,13 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_20",
+          "id": "bs_finance_88",
           "headline": "Insurers resolve over 100,000 grievances worth ₹5,388 crore, says Irdai",
           "keyPoints": [
-            "Insurers resolved over 100,000 grievances across judicial and other redressal forums in November, with aggregate settlements of ₹5,388 crore."
+            "Irdai has urged insurers to sustain this momentum and make proactive grievance resolution an integral part of their operations.",
+            "During the month, insurers focused on long-pending grievances before judicial, quasi-judicial and other redressal forums, resolving 14,162 cases before courts."
           ],
-          "summary": "Insurers resolved over 100,000 grievances across judicial and other redressal forums in November, with aggregate settlements of ₹5,388 crore.",
+          "summary": "Irdai has urged insurers to sustain this momentum and make proactive grievance resolution an integral part of their operations.",
           "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
           "section": "insurance",
           "bankCategories": [
@@ -585,7 +588,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_insurance_118",
+          "id": "mint_insurance_103",
           "headline": "RBI to weigh in on Irdai's insurance overhaul after public consultation closes",
           "keyPoints": [
             "The central bank will send its recommendations to Irdai as proposed commission caps and restrictions on compulsory insurance sales threaten a key source of fee incom…",
@@ -610,7 +613,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_86",
+          "id": "cnbc_pf_71",
           "headline": "Senior Citizen Health Insurance: Bombay HC upholds 10% premium hike limit, orders insurer to pay ₹1,00,000",
           "keyPoints": [
             "The Bombay High Court upheld the IRDAI rule limiting senior citizen health insurance premium hikes to 10% without prior regulatory approval.",
@@ -635,7 +638,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_88",
+          "id": "cnbc_pf_73",
           "headline": "Bajaj Life Insurance launches BSE 500 Growth 50 Index Fund; NFO open till December 16",
           "keyPoints": [
             "The New Fund Offer will remain open until December 16, 2026.",
@@ -660,7 +663,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_58",
+          "id": "mint_money_114",
           "headline": "Audi damage claim: Ahmedabad panel orders insurer to pay ₹30,031 plus 8% interest; here's what happened",
           "keyPoints": [
             "An Ahmedabad consumer commission ordered Reliance General Insurance to pay Audi Q3 owner Hemang Barot ₹30,031 for repairs, with 8% interest.",
@@ -695,7 +698,7 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "cnbc_pf_95",
+          "id": "cnbc_pf_80",
           "headline": "HDFC MF's new SIF to invest in mid, small-cap stocks, use derivatives for hedging",
           "keyPoints": [
             "It will consider companies with an average market capitalisation of at least ₹2,000 crore, based on data for January-June 2026.",
@@ -720,33 +723,32 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_2",
-          "headline": "Auction of State Government Securities",
+          "id": "bs_banking_83",
+          "headline": "RBL Bank seeks Sebi nod to enter investment banking amid buoyant IPO market",
           "keyPoints": [
-            "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value).",
-            "Sr No State/UT Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1."
+            "RBL Bank is among five entities that applied for Category-I merchant banking registration in November as firms look to tap India's buoyant primary market and rising…",
+            "RBL Bank is planning to foray into investment banking and submitted an application to the Securities and Exchange Board of India (Sebi) in November for registration…"
           ],
-          "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹31,960 Crore (Face Value).",
+          "summary": "RBL Bank is among five entities that applied for Category-I merchant banking registration in November as firms look to tap India's buoyant primary market and rising…",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
-            "PSU/Govt",
-            "Semi-Govt"
+            "Private"
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
-          "publishedAt": "2026-12-04T19:15:00.000Z",
-          "publishedIst": "05 Dec, 12:45 am",
+          "source": "Business Standard — Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/industry/banking/rbl-bank-seeks-sebi-nod-to-enter-investment-banking-amid-buoyant-ipo-market-126120401489_1.html",
+          "publishedAt": "2026-12-04T18:16:47.000Z",
+          "publishedIst": "04 Dec, 11:46 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
+          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_60",
+          "id": "bl_money_16",
           "headline": "Higher returns for depositors, bigger burden for borrowers",
           "keyPoints": [
             "Banks may raise deposit rates in select tenors amid liquidity tightness, while repo-linked loans are set for quicker repricing.",
@@ -771,7 +773,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_61",
+          "id": "bl_money_17",
           "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
           "keyPoints": [
             "Corporates that rely on floating-rate borrowings for working capital or expansion will face an immediate rise in interest expense.",
@@ -796,7 +798,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_83",
+          "id": "cnbc_pf_68",
           "headline": "BIS to prohibit rhenium, tungsten in gold jewellery; steps up hallmarking checks",
           "keyPoints": [
             "The Bureau of Indian Standards has included rhenium and tungsten in the list of prohibited elements in gold jewellery to prevent adulteration and strengthened testin…",
@@ -819,6 +821,31 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_21",
+          "headline": "Bitcoin wipes out Trump-era gains amid risk-off sentiment, security concerns",
+          "keyPoints": [
+            "Bitcoin’s market capitalisation fell 3.2 per cent% to $1.02 trillion, while the sell-off triggered the liquidation of around $1.78 billion in futures positions.",
+            "Although US Bitcoin ETFs recorded $190.2 million in net inflows on Wednesday, this offered only a limited demand offset."
+          ],
+          "summary": "Bitcoin’s market capitalisation fell 3.2 per cent% to $1.02 trillion, while the sell-off triggered the liquidation of around $1.78 billion in futures positions.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/news/bitcoin-wipes-out-trump-era-gains-amid-risk-off-sentiment-security-concerns/article71777181.ece",
+          "publishedAt": "2026-12-04T15:34:02.000Z",
+          "publishedIst": "04 Dec, 09:04 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -826,58 +853,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "rbi_press_8",
-      "headline": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "keyPoints": [
-        "Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Nov. 28 Nov. 20 Nov.",
-        "Foreign Exchange Reserves* Item As on November 27, 2026 Variation over Week End-March 2026 Year ₹ Cr."
-      ],
-      "summary": "Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Nov. 28 Nov. 20 Nov.",
-      "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
-      "section": "finance_macro",
-      "bankCategories": [
-        "PSU/Govt",
-        "International"
-      ],
-      "insuranceType": null,
-      "priority": "STANDARD",
-      "source": "RBI Press Releases",
-      "sourceTier": "Official Regulator",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "publishedIst": "04 Dec, 10:30 pm",
-      "withinStrict24h": true,
-      "effectiveTag": null,
-      "signalReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false,
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)"
-    },
-    {
-      "id": "rbi_press_4",
-      "headline": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
-      "publishedIst": "05 Dec, 12:35 am",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "rbi_press_7",
-      "headline": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
-      "publishedIst": "04 Dec, 11:00 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "cnbc_pf_82",
+      "id": "cnbc_pf_67",
       "headline": "Post Office MIS | How can you earn ₹5,550 every month? Check calculation",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/post-office-mis-how-can-you-earn-rs-5550-every-month-check-calculation-20048606.htm",
@@ -888,7 +864,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "ndtv_profit_103",
+      "id": "ndtv_profit_115",
       "headline": "Does Crypto Need to Be Included in Your Portfolio in 2027?",
       "source": "NDTV Profit — Markets & Banking",
       "url": "https://www.ndtvprofit.com/markets/does-crypto-need-to-be-included-in-your-portfolio-in-2027-12418996#publisher=newsstand",
@@ -899,7 +875,29 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "cnbc_pf_89",
+      "id": "rbi_press_4",
+      "headline": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "source": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+      "publishedIst": "04 Dec, 07:05 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "rbi_press_7",
+      "headline": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "source": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+      "publishedIst": "04 Dec, 05:30 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "cnbc_pf_74",
       "headline": "Post Office Time Deposit | How much interest will you earn on ₹10,00,000, ₹30,00,000 and ₹50,00,000?",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/post-office-time-deposit-how-much-interest-will-you-earn-on-rs-1000000-rs-3000000-and-rs-5000000-20048502.htm",
@@ -910,7 +908,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "bs_finance_34",
+      "id": "bs_finance_99",
       "headline": "Sending money abroad? Know what banks must now disclose on forex services",
       "source": "Business Standard — Finance",
       "url": "https://www.business-standard.com/finance/personal-finance/sending-money-abroad-know-what-banks-must-now-disclose-on-forex-services-126120400343_1.html",
@@ -921,7 +919,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_56",
+      "id": "mint_money_112",
       "headline": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-changing-inflation-index-impact-your-salary-hike-cpi-iw-da-and-fitment-factor-explained-11796344381477.html",
@@ -934,44 +932,14 @@
   ],
   "sourceHealth": [
     {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 26,
-      "ms": 616
-    },
-    {
       "id": "bl_money",
       "name": "The Hindu BusinessLine — Money & Banking",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 22,
-      "ms": 847
-    },
-    {
-      "id": "cnbc_pf",
-      "name": "CNBC-TV18 — Personal Finance & Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 16,
-      "ms": 881
-    },
-    {
-      "id": "mint_money",
-      "name": "Livemint — Money & Personal Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 14,
-      "ms": 748
+      "verified24h": 27,
+      "ms": 1164
     },
     {
       "id": "cnbc_econ",
@@ -980,8 +948,38 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 200,
-      "verified24h": 13,
-      "ms": 987
+      "verified24h": 20,
+      "ms": 1269
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 17,
+      "ms": 1860
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 15,
+      "ms": 1620
+    },
+    {
+      "id": "mint_money",
+      "name": "Livemint — Money & Personal Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 11,
+      "ms": 1903
     },
     {
       "id": "rbi_press",
@@ -991,7 +989,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 9,
-      "ms": 207
+      "ms": 3039
     },
     {
       "id": "rbi_notifications",
@@ -1000,8 +998,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 10,
-      "verified24h": 6,
-      "ms": 174
+      "verified24h": 4,
+      "ms": 1157
     },
     {
       "id": "cnbc_finance",
@@ -1010,38 +1008,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 200,
-      "verified24h": 5,
-      "ms": 922
-    },
-    {
-      "id": "mint_economy",
-      "name": "Livemint — Economy & Policy",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 3,
-      "ms": 745
-    },
-    {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 1,
-      "ms": 755
-    },
-    {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 20,
-      "verified24h": 1,
-      "ms": 935
+      "verified24h": 4,
+      "ms": 1379
     },
     {
       "id": "bs_banking",
@@ -1050,8 +1018,28 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
+      "verified24h": 3,
+      "ms": 1862
+    },
+    {
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 50,
+      "verified24h": 2,
+      "ms": 1123
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
       "verified24h": 1,
-      "ms": 1426
+      "ms": 1795
     },
     {
       "id": "mint_insurance",
@@ -1061,37 +1049,17 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 1,
-      "ms": 1704
+      "ms": 1859
     },
     {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 16,
-      "verified24h": 0,
-      "ms": 668
-    },
-    {
-      "id": "cnbc_global",
-      "name": "CNBC Global — Central Banks & Intl Finance",
-      "tier": "International Trusted Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 962
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 1015
+      "fetched": 20,
+      "verified24h": 1,
+      "ms": 3550
     },
     {
       "id": "sebi_official",
@@ -1101,7 +1069,27 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1162
+      "ms": 1011
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1690
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 1890
     },
     {
       "id": "pib_india",
@@ -1111,7 +1099,17 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 2067
+      "ms": 2264
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 2662
     }
   ]
 }
