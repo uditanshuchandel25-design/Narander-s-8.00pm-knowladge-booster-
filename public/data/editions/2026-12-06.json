@@ -1,0 +1,922 @@
+{
+  "editionDate": "2026-12-06",
+  "editionLabel": "Sun, 06 Dec, 2026, 03:27 am IST",
+  "scheduledSlot": "8:00 PM IST Daily Brief",
+  "generatedAtUtc": "2026-12-05T21:57:28.000Z",
+  "profile": {
+    "name": "Narendra",
+    "role": "Branch Manager",
+    "organization": "HDFC Bank",
+    "location": "Panchkula (Tricity)"
+  },
+  "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
+  "editorAgent": {
+    "agentName": "Senior BM Signal Editor",
+    "keptSignals": 21,
+    "suppressedNoise": 3,
+    "timeSavedMinutes": 2,
+    "skippedHttpFetches": 3
+  },
+  "stats": {
+    "totalItems": 21,
+    "suppressedCount": 3,
+    "estimatedReadMinutes": 7,
+    "feedsOnline": 18,
+    "feedsTotal": 18,
+    "highPriorityCount": 1,
+    "rbiCount": 5,
+    "ratesCount": 6,
+    "hdfcCount": 1,
+    "insuranceCount": 1,
+    "pendingDraftsCount": 3
+  },
+  "topFive": [
+    {
+      "text": "RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan",
+      "takeaway": "The campaign will cover all Gram Panchayats and urban local bodies in the state until February 12, 2027, offering banking and social security services to residents.",
+      "effectiveTag": null,
+      "section": "bank_policies",
+      "source": "Business Standard — Finance",
+      "url": "https://www.business-standard.com/finance/news/rbi-guv-sanjay-malhotra-launches-financial-inclusion-drive-in-rajasthan-126120500872_1.html",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar",
+      "takeaway": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.",
+      "effectiveTag": null,
+      "section": "rbi_regulatory",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-branches-closed-five-days-7-13-december-check-rbi-calendar-11796435454104.html",
+      "bankCategories": [
+        "HDFC",
+        "Private",
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman",
+      "takeaway": "Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent int…",
+      "effectiveTag": null,
+      "section": "interest_rates",
+      "source": "Business Standard — Finance",
+      "url": "https://www.business-standard.com/finance/news/fm-sees-positive-2026-27-growth-despite-rbi-rate-hike-investment-picks-up-126120500661_1.html",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Capping Commissions Or Capping Growth? The Hidden Risk In IRDAI's Insurance Distribution Plan",
+      "takeaway": "Distribution is often treated as an expense line on an insurer's balance sheet.",
+      "effectiveTag": null,
+      "section": "insurance",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/business/capping-commissions-or-capping-growth-the-hidden-risk-in-irdais-insurance-distribution-plan-12422642#publisher=newsstand",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+      "takeaway": "Bitcoin’s 20% crash since Tuesday brought to fore the vulnerability of systems that safeguard digital wealth.",
+      "effectiveTag": null,
+      "section": "finance_macro",
+      "source": "The Hindu BusinessLine — Money & Banking",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
+      "bankCategories": [
+        "International"
+      ]
+    }
+  ],
+  "morningHuddle": {
+    "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
+    "salesHook": "Rate Pitch: \"Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman\" (Business Standard — Finance) — Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent int…",
+    "competitorCounter": "Peer Counter: \"RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan\" (Business Standard — Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
+    "opsAlert": "Compliance Check: \"Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
+    "tppFocus": "Insurance Desk (IRDAI / All): \"Capping Commissions Or Capping Growth? The Hidden Risk In IRDAI's Insurance Distribution Plan\" — Distribution is often treated as an expense line on an insurer's balance sheet."
+  },
+  "pendingDrafts": [
+    {
+      "id": "huddle_2026-12-06_1189cc",
+      "department": "Branch Leadership · Huddle",
+      "channel": "WhatsApp / Team Huddle",
+      "updatedLabel": "Sun, 06 Dec, 2026, 03:27 am IST",
+      "title": "9:30 AM Panchkula Morning Huddle Brief",
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sun, 06 Dec, 2026, 03:27 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sun, 06 Dec, 2026, 03:27 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman\" (Business Standard — Finance) — Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent int…\n\n2) *Competitor Counter:* Peer Counter: \"RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan\" (Business Standard — Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"Capping Commissions Or Capping Growth? The Hidden Risk In IRDAI's Insurance Distribution Plan\" — Distribution is often treated as an expense line on an insurer's balance sheet.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+    },
+    {
+      "id": "hdfc_note_2026-12-06_be2cc1",
+      "department": "Frontline Ops & Customer Desk",
+      "channel": "Internal PB / RM Brief",
+      "updatedLabel": "Sun, 06 Dec, 2026, 03:27 am IST",
+      "title": "Desk Note: Bank holidays next week: SBI, HDFC branches will be closed these fiv…",
+      "reason": "Direct HDFC Bank update auto-synced (Sun, 06 Dec, 2026, 03:27 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-06)*\nTopic: Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar\n\n• Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.\n• Notably, banks are working today on Saturday, 5 December but will be closed pan India tomorrow, on 6 December, on account of the Sunday weekend holiday.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
+    },
+    {
+      "id": "rbi_alert_2026-12-06_be2cc1",
+      "department": "Compliance & Audit Desk",
+      "channel": "Branch Ops / RM Checklist",
+      "updatedLabel": "Sun, 06 Dec, 2026, 03:27 am IST",
+      "title": "Compliance Alert: Bank holidays next week: SBI, HDFC branches will be closed the…",
+      "reason": "Official RBI / regulatory directive auto-synced (Sun, 06 Dec, 2026, 03:27 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-06)*\nBank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar\n\n• Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.\n• Notably, banks are working today on Saturday, 5 December but will be closed pan India tomorrow, on 6 December, on account of the Sunday weekend holiday.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-branches-closed-five-days-7-13-december-check-rbi-calendar-11796435454104.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rbi_regulatory",
+      "title": "RBI Guidelines & Regulatory Alerts",
+      "shortTitle": "RBI & Regulatory",
+      "badge": "COMPLIANCE",
+      "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
+      "items": [
+        {
+          "id": "mint_money_21",
+          "headline": "Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar",
+          "keyPoints": [
+            "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.",
+            "Notably, banks are working today on Saturday, 5 December but will be closed pan India tomorrow, on 6 December, on account of the Sunday weekend holiday."
+          ],
+          "summary": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "HDFC",
+            "Private",
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-branches-closed-five-days-7-13-december-check-rbi-calendar-11796435454104.html",
+          "publishedAt": "2026-12-05T02:07:31.000Z",
+          "publishedIst": "05 Dec, 07:37 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_2",
+          "headline": "Government taking measures to address inflation issue, says FM Sitharaman",
+          "keyPoints": [
+            "Retail inflation breached the RBI’s tolerance limit of 6 per cent in October and touched 6.09 per cent.",
+            "El Nino Impact “Inflation has to be addressed; there is no doubt about it."
+          ],
+          "summary": "Retail inflation breached the RBI’s tolerance limit of 6 per cent in October and touched 6.09 per cent.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/economy/government-taking-measures-to-address-inflation-issue-says-fm-sitharaman/article71781221.ece",
+          "publishedAt": "2026-12-05T15:38:58.000Z",
+          "publishedIst": "05 Dec, 09:08 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_3",
+          "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
+          "keyPoints": [
+            "Despite RBI decision to raise interest rates, keeping inflation in mind, I do not think it will negatively impact growth”.",
+            "Sitharaman further said that she has noted all comments on long-term capital gains (LTCG) tax and factored in stakeholder feedback."
+          ],
+          "summary": "Despite RBI decision to raise interest rates, keeping inflation in mind, I do not think it will negatively impact growth”.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/private-investment-picking-up-2026-27-to-see-positive-growth-despite-rbi-hike-says-fm/article71781001.ece",
+          "publishedAt": "2026-12-05T13:32:11.000Z",
+          "publishedIst": "05 Dec, 07:02 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_6",
+          "headline": "El Niño, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
+          "keyPoints": [
+            "Inflation pressures are broadening and entrenched, and retail inflation surpassed the RBI’s 6% upper tolerance in October 2026 for the first time in over 2 years.",
+            "The report, released on Friday following the RBI's monetary policy announcement, highlighted that upside risks to inflation persist despite the central bank raising…"
+          ],
+          "summary": "Inflation pressures are broadening and entrenched, and retail inflation surpassed the RBI’s 6% upper tolerance in October 2026 for the first time in over 2 years.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/article71780401.ece",
+          "publishedAt": "2026-12-05T10:06:09.000Z",
+          "publishedIst": "05 Dec, 03:36 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_22",
+          "headline": "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%",
+          "keyPoints": [
+            "Eligible investors can exit on Monday, 7 December, with potential capital gains of up to 166%.",
+            "The Reserve Bank of India (RBI) has fixed the premature redemption price of Sovereign Gold Bonds (SGBs) 2021-22 Series VIII at ₹12,613 per gram."
+          ],
+          "summary": "Eligible investors can exit on Monday, 7 December, with potential capital gains of up to 166%.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html",
+          "publishedAt": "2026-12-05T01:52:02.000Z",
+          "publishedIst": "05 Dec, 07:22 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "interest_rates",
+      "title": "Interest Rates & Pricing Radar",
+      "shortTitle": "Interest Rates",
+      "badge": "PRICING",
+      "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
+      "items": [
+        {
+          "id": "bs_finance_28",
+          "headline": "Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman",
+          "keyPoints": [
+            "Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent int…",
+            "Sitharaman further said that she has noted all comments on long-term capital gains (LTCG) tax and factored in stakeholder feedback."
+          ],
+          "summary": "Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent int…",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/fm-sees-positive-2026-27-growth-despite-rbi-rate-hike-investment-picks-up-126120500661_1.html",
+          "publishedAt": "2026-12-05T13:00:21.000Z",
+          "publishedIst": "05 Dec, 06:30 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_25",
+          "headline": "FM Sitharaman wants lower volatility in rupee, says currency should find its level",
+          "keyPoints": [
+            "The Indian rupee ended Friday at 93 against the US dollar, marginally weaker despite the RBI’s larger-than-expected 50-basis-point repo rate hike.",
+            "It had appreciated around 2% in November, supported by strong foreign portfolio inflows and exporter dollar sales."
+          ],
+          "summary": "The Indian rupee ended Friday at 93 against the US dollar, marginally weaker despite the RBI’s larger-than-expected 50-basis-point repo rate hike.",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/economy/fm-sitharaman-wants-lower-volatility-in-rupee-currency-should-find-its-level-20048890.htm",
+          "publishedAt": "2026-12-05T11:03:35.000Z",
+          "publishedIst": "05 Dec, 04:33 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_5",
+          "headline": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
+          "keyPoints": [
+            "\"The Governor's Statement explains a 50-bps hike while anchoring expectations of a moderating path,\" it said.",
+            "However, with inflation expected to peak at around 6.3 per cent in November 2026 and remain close to 6 per cent until June 2027 before declining more sharply."
+          ],
+          "summary": "\"The Governor's Statement explains a 50-bps hike while anchoring expectations of a moderating path,\" it said.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-governors-policy-tone-softens-despite-50-bps-rate-hike-signalling-possible-pause-sbi-research/article71780443.ece",
+          "publishedAt": "2026-12-05T10:10:53.000Z",
+          "publishedIst": "05 Dec, 03:40 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "Target Mar 2028",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_11",
+          "headline": "RBI 50 bps repo rate hike impact: ₹50 lakh home loan — Should you make one-time ₹1.76 lakh prepayment or increase EMI?",
+          "keyPoints": [
+            "The analysis compares three options for borrowers with a ₹50 lakh home loan: doing nothing.",
+            "The Reserve Bank of India (RBI) raised the repo rate by 50 basis points to 6% on Friday."
+          ],
+          "summary": "The analysis compares three options for borrowers with a ₹50 lakh home loan: doing nothing.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
+          "publishedAt": "2026-12-05T08:43:14.000Z",
+          "publishedIst": "05 Dec, 02:13 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_15",
+          "headline": "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
+          "keyPoints": [
+            "Gold prices in India: Does the RBI MPC's interest rate hike decision impact gold prices directly?",
+            "Bullion edged higher in the international market to hover around $3,768 an ounce, spot gold was up 0.9% to $3,768 an ounce, silver edged up 0.68% to $46.24."
+          ],
+          "summary": "Gold prices in India: Does the RBI MPC's interest rate hike decision impact gold prices directly?",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/gold-price-1-30-lakh-india-how-rbi-interest-rate-decision-impact-gold-cost-precious-metal-other-factors-us-fed-inflation-11796450733536.html",
+          "publishedAt": "2026-12-05T06:45:43.000Z",
+          "publishedIst": "05 Dec, 12:15 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_17",
+          "headline": "RBI raises Floating Rate Bond 2031 interest rate by 91 bps for Dec 2026–June 2027 period; check revised rate, earnings",
+          "keyPoints": [
+            "Find out how the revised coupon is determined, how it compares with the previous rate, and how much investors can earn on a ₹10,000 investment.",
+            "The new interest rate is higher than the earlier rate of 6.64% per annum, which applied from 7 June 2026 to 6 December 2026."
+          ],
+          "summary": "Find out how the revised coupon is determined, how it compares with the previous rate, and how much investors can earn on a ₹10,000 investment.",
+          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/rbi-raises-floating-rate-bond-2031-interest-rate-by-91-bps-for-dec-2026-june-2027-period-check-revised-rate-earnings-11796440593294.html",
+          "publishedAt": "2026-12-05T04:45:19.000Z",
+          "publishedIst": "05 Dec, 10:15 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "bank_policies",
+      "title": "Bank Policies, Charges & Schemes",
+      "shortTitle": "Bank Policies",
+      "badge": "PRODUCTS",
+      "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
+      "items": [
+        {
+          "id": "bs_finance_27",
+          "headline": "RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan",
+          "keyPoints": [
+            "The campaign will cover all Gram Panchayats and urban local bodies in the state until February 12, 2027, offering banking and social security services to residents."
+          ],
+          "summary": "The campaign will cover all Gram Panchayats and urban local bodies in the state until February 12, 2027, offering banking and social security services to residents.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rbi-guv-sanjay-malhotra-launches-financial-inclusion-drive-in-rajasthan-126120500872_1.html",
+          "publishedAt": "2026-12-05T15:46:25.000Z",
+          "publishedIst": "05 Dec, 09:16 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_7",
+          "headline": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+          "keyPoints": [
+            "\"The program will fund research and tools that benefit the whole industry, and will collaborate with existing post-quantum efforts,\" Binance says.",
+            "Earlier this week, the US National Security Agency warned that recent discoveries by leading AI companies posed a \"significant threat\" to cryptographic systems that…"
+          ],
+          "summary": "\"The program will fund research and tools that benefit the whole industry, and will collaborate with existing post-quantum efforts,\" Binance says.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats/article71780364.ece",
+          "publishedAt": "2026-12-05T09:41:12.000Z",
+          "publishedIst": "05 Dec, 03:11 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_14",
+          "headline": "New NFO! Nuvama MF launches Numa SIF with Equity Long-Short Fund—Offer period, minimum investment amount, other details",
+          "keyPoints": [
+            "Nuvama MF is part of Nuvama Asset Management (NAML), the asset management arm of Nuvama Wealth Management.",
+            "To be managed by Sumit Agrawal, the New Fund Offer (NFO) will open on 4 December and close on 18 December 2026."
+          ],
+          "summary": "Nuvama MF is part of Nuvama Asset Management (NAML), the asset management arm of Nuvama Wealth Management.",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/new-nfo-nuvama-mf-launches-numa-sif-with-equity-long-short-fund-offer-period-minimum-investment-amount-benchmark-details-11796448142362.html",
+          "publishedAt": "2026-12-05T07:28:11.000Z",
+          "publishedIst": "05 Dec, 12:58 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance & Bancassurance Desk (TPP)",
+      "shortTitle": "Insurance (TPP)",
+      "badge": "LIFE · TERM · HEALTH · NON-LIFE",
+      "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
+      "items": [
+        {
+          "id": "ndtv_profit_9",
+          "headline": "Capping Commissions Or Capping Growth? The Hidden Risk In IRDAI's Insurance Distribution Plan",
+          "keyPoints": [
+            "Distribution is often treated as an expense line on an insurer's balance sheet.",
+            "In reality, it is one of the sector's most critical functions."
+          ],
+          "summary": "Distribution is often treated as an expense line on an insurer's balance sheet.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "IRDAI / All",
+          "priority": "MEDIUM",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/business/capping-commissions-or-capping-growth-the-hidden-risk-in-irdais-insurance-distribution-plan-12422642#publisher=newsstand",
+          "publishedAt": "2026-12-05T15:06:22.000Z",
+          "publishedIst": "05 Dec, 08:36 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "finance_macro",
+      "title": "Finance, Payments & International Banking",
+      "shortTitle": "Finance & Global",
+      "badge": "MACRO · GLOBAL",
+      "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
+      "items": [
+        {
+          "id": "bl_money_1",
+          "headline": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+          "keyPoints": [
+            "Bitcoin’s 20% crash since Tuesday brought to fore the vulnerability of systems that safeguard digital wealth.",
+            "Traders worrying over cyber attacks sought safety in Cloudflare Inc. and Palo Alto Networks Inc., driving their stocks up at least 27% this week to record highs."
+          ],
+          "summary": "Bitcoin’s 20% crash since Tuesday brought to fore the vulnerability of systems that safeguard digital wealth.",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
+          "publishedAt": "2026-12-05T16:28:35.000Z",
+          "publishedIst": "05 Dec, 09:58 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_8",
+          "headline": "Rs 546 Crore Not Deposited: SEBI Takes Avadhut Sathe To Court. What He Could Face",
+          "keyPoints": [
+            "The market regulator has initiated prosecution against the trading academy and its director for allegedly failing to comply with an order to deposit funds linked to…"
+          ],
+          "summary": "The market regulator has initiated prosecution against the trading academy and its director for allegedly failing to comply with an order to deposit funds linked to…",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/rs-546-crore-not-deposited-sebi-takes-avadhut-sathe-to-court-what-he-could-face-12422704#publisher=newsstand",
+          "publishedAt": "2026-12-05T15:35:36.000Z",
+          "publishedIst": "05 Dec, 09:05 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_23",
+          "headline": "FM says fiscal targets on track, flags global uncertainty and El Niño risks",
+          "keyPoints": [
+            "Finance Minister Nirmala Sitharaman on Saturday said she was confident of meeting the Centre’s revenue and fiscal deficit targets for the current financial year.",
+            "On the weather outlook, the Finance Minister said El Niño was predicted to persist until May, after which a weak-starting La Niña was expected to set in."
+          ],
+          "summary": "Finance Minister Nirmala Sitharaman on Saturday said she was confident of meeting the Centre’s revenue and fiscal deficit targets for the current financial year.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/economy/fm-says-fiscal-targets-on-track-flags-global-uncertainty-and-el-nino-risks-20048946.htm",
+          "publishedAt": "2026-12-05T15:03:58.000Z",
+          "publishedIst": "05 Dec, 08:33 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_24",
+          "headline": "FM Sitharaman tells critics not to link PM’s December 6 temple visit to Babri demolition",
+          "keyPoints": [
+            "Prime Minister Narendra Modi’s planned visit to the Thiruparankundram temple in Tamil Nadu on December 6 has drawn attention amid the ongoing controversy surrounding…",
+            "Whether it was one or two members, or 3% or 4% of all members, women were not fully represented."
+          ],
+          "summary": "Prime Minister Narendra Modi’s planned visit to the Thiruparankundram temple in Tamil Nadu on December 6 has drawn attention amid the ongoing controversy surrounding…",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/economy/nirmala-sitharaman-exclusive-interview-budget-economy-trade-narendra-modi-temple-visit-20048883.htm",
+          "publishedAt": "2026-12-05T13:08:49.000Z",
+          "publishedIst": "05 Dec, 06:38 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_4",
+          "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
+          "keyPoints": [
+            "Sitharaman said the government considered industry representations amid growing demands to reduce the tax burden on investors.",
+            "\"As I said, I have heard all of them,\" Sitharaman said in response to a question on whether investors could expect relief on LTCG tax and STT in the upcoming Budget."
+          ],
+          "summary": "Sitharaman said the government considered industry representations amid growing demands to reduce the tax burden on investors.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/govt-considering-industry-demands-on-capital-gains-tax-stt-fm-sitharaman/article71780642.ece",
+          "publishedAt": "2026-12-05T12:41:15.000Z",
+          "publishedIst": "05 Dec, 06:11 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_12",
+          "headline": "Axis Direct simplifies NRI demat and trading account opening: Here’s how eligible NRIs, OCIs can complete process online",
+          "keyPoints": [
+            "Axis Direct's new process allows eligible customers to complete key onboarding formalities remotely — whether accountholders are based overseas or on visit to India.",
+            "The accounts are expected to open within two to three working days of final submission."
+          ],
+          "summary": "Axis Direct's new process allows eligible customers to complete key onboarding formalities remotely — whether accountholders are based overseas or on visit to India.",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/axis-direct-simplify-nri-demat-trading-account-opening-how-eligible-nris-ocis-complete-process-online-11796455844661.html",
+          "publishedAt": "2026-12-05T08:30:26.000Z",
+          "publishedIst": "05 Dec, 02:00 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    }
+  ],
+  "suppressedItems": [
+    {
+      "id": "mint_money_10",
+      "headline": "Post Office Monthly Income Scheme 2026: How can you earn ₹5,550 a month? Check rate, limits, tax",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/post-office-monthly-income-scheme-2026-how-can-you-earn-rs-5-550-a-month-check-rate-limits-tax-11796473599192.html",
+      "publishedIst": "05 Dec, 07:12 pm",
+      "sectionId": "interest_rates",
+      "sectionTitle": "Interest Rates",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_16",
+      "headline": "Gold ETFs vs Sovereign Gold Bonds: Where should investors put their money amid gold price volatility? Experts weigh in",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/gold-etfs-vs-sovereign-gold-bonds-where-should-investors-put-their-money-amid-gold-price-volatility-experts-weigh-in-11796446088492.html",
+      "publishedIst": "05 Dec, 12:12 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_18",
+      "headline": "Planning to invest in Gold ETFs? Check these 5 key factors before choosing a fund for best returns in future",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/planning-to-invest-in-gold-etfs-check-these-5-key-factors-before-choosing-a-fund-for-best-returns-in-future-11796440086520.html",
+      "publishedIst": "05 Dec, 08:57 am",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    }
+  ],
+  "sourceHealth": [
+    {
+      "id": "mint_money",
+      "name": "Livemint — Money & Personal Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 13,
+      "ms": 1097
+    },
+    {
+      "id": "bl_money",
+      "name": "The Hindu BusinessLine — Money & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 60,
+      "verified24h": 7,
+      "ms": 643
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 4,
+      "ms": 1139
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 2,
+      "ms": 883
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 2,
+      "ms": 1567
+    },
+    {
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 50,
+      "verified24h": 0,
+      "ms": 698
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 742
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 833
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 912
+    },
+    {
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 10,
+      "verified24h": 0,
+      "ms": 985
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 966
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1099
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 10,
+      "verified24h": 0,
+      "ms": 1106
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1108
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1143
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 1497
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1513
+    },
+    {
+      "id": "pib_india",
+      "name": "PIB (Govt of India)",
+      "tier": "Official Government",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 0,
+      "ms": 2411
+    }
+  ]
+}
