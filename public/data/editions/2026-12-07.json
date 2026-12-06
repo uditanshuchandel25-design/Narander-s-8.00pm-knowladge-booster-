@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-07",
-  "editionLabel": "Mon, 07 Dec, 2026, 03:28 am IST",
+  "editionLabel": "Mon, 07 Dec, 2026, 03:35 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-06T21:58:51.000Z",
+  "generatedAtUtc": "2026-12-06T22:05:57.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,19 +12,19 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 20,
+    "keptSignals": 19,
     "suppressedNoise": 3,
     "timeSavedMinutes": 2,
     "skippedHttpFetches": 3
   },
   "stats": {
-    "totalItems": 20,
+    "totalItems": 19,
     "suppressedCount": 3,
     "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
     "highPriorityCount": 3,
-    "rbiCount": 6,
+    "rbiCount": 5,
     "ratesCount": 6,
     "hdfcCount": 3,
     "insuranceCount": 1,
@@ -101,27 +101,27 @@
       "id": "huddle_2026-12-07_5bff81",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Mon, 07 Dec, 2026, 03:28 am IST",
+      "updatedLabel": "Mon, 07 Dec, 2026, 03:35 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Mon, 07 Dec, 2026, 03:28 am IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Mon, 07 Dec, 2026, 03:28 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%\" (Livemint — Money & Personal Finance) — The revised interest rates came into effect on December 5, a day after the RBI's Monetary Policy Committee (MPC) announced the repo rate hike on December 4.\n\n2) *Competitor Counter:* If clients cite peer rates (\"Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount\"; (2) Flag RBI update \"Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Centre traces poverty decline policy levers ahead of budget\" — The exercise seeks to identify what helped lift an estimated 496 million Indians out of poverty between 2011 and 2023.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Mon, 07 Dec, 2026, 03:35 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Mon, 07 Dec, 2026, 03:35 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%\" (Livemint — Money & Personal Finance) — The revised interest rates came into effect on December 5, a day after the RBI's Monetary Policy Committee (MPC) announced the repo rate hike on December 4.\n\n2) *Competitor Counter:* If clients cite peer rates (\"Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount\"; (2) Flag RBI update \"Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Centre traces poverty decline policy levers ahead of budget\" — The exercise seeks to identify what helped lift an estimated 496 million Indians out of poverty between 2011 and 2023.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
       "id": "hdfc_note_2026-12-07_2a20ce",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Mon, 07 Dec, 2026, 03:28 am IST",
+      "updatedLabel": "Mon, 07 Dec, 2026, 03:35 am IST",
       "title": "Desk Note: Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across …",
-      "reason": "Direct HDFC Bank update auto-synced (Mon, 07 Dec, 2026, 03:28 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "reason": "Direct HDFC Bank update auto-synced (Mon, 07 Dec, 2026, 03:35 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
       "body": "*Team Desk Note — HDFC Bank Update (2026-12-07)*\nTopic: Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?\n\n• Notably, the central bank's official holiday calendar for December 2026 lists 17 days of holidays across states, on occasion of various national, regional.\n• Please contact your nearest local bank branch for their confirmed holiday schedule for 2026.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
       "id": "rbi_alert_2026-12-07_2a20ce",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Mon, 07 Dec, 2026, 03:28 am IST",
+      "updatedLabel": "Mon, 07 Dec, 2026, 03:35 am IST",
       "title": "Compliance Alert: Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches a…",
-      "reason": "Official RBI / regulatory directive auto-synced (Mon, 07 Dec, 2026, 03:28 am IST) — review & approve to brief branch operations staff.",
+      "reason": "Official RBI / regulatory directive auto-synced (Mon, 07 Dec, 2026, 03:35 am IST) — review & approve to brief branch operations staff.",
       "body": "*RBI Regulatory Watch (2026-12-07)*\nBank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?\n\n• Notably, the central bank's official holiday calendar for December 2026 lists 17 days of holidays across states, on occasion of various national, regional.\n• Please contact your nearest local bank branch for their confirmed holiday schedule for 2026.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-icici-axis-pnb-branches-across-india-closed-for-the-weekend-on-sunday-6-december-11796521254793.html"
     }
   ],
@@ -134,7 +134,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_25",
+          "id": "mint_money_15",
           "headline": "Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?",
           "keyPoints": [
             "Notably, the central bank's official holiday calendar for December 2026 lists 17 days of holidays across states, on occasion of various national, regional.",
@@ -161,7 +161,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_27",
+          "id": "ndtv_profit_19",
           "headline": "Eyeing Razorpay IPO? RBI Scrutiny To Rs 58-Crore Cyber Loss: Five Key Risks You Must Know",
           "keyPoints": [
             "Since its incorporation in May 2013, RBI scrutiny has highlighted multiple compliance deficiencies and supervisory observations for Razorpay."
@@ -185,7 +185,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_18",
+          "id": "mint_money_8",
           "headline": "Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery",
           "keyPoints": [
             "However, she said the situation did not warrant alarm, adding that borrowers who have pledged jewellery should be given reasonable time to reclaim it.",
@@ -210,7 +210,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_21",
+          "id": "mint_money_11",
           "headline": "RBI coin rules explained: Why ₹1, ₹2, ₹5, ₹10 and ₹20 coins of different designs remain legal tender in India",
           "keyPoints": [
             "Here is how consumers can identify suspicious coins and avoid rejecting genuine currency.",
@@ -235,7 +235,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_22",
+          "id": "mint_money_12",
           "headline": "Bank Holidays December 2026: Branches closed on 9, 10, 11 in this state - Know reason and when it will open next; detail",
           "keyPoints": [
             "The RBI’s December 2026 holiday calendar lists 17 bank holidays across India, including Sundays, second and fourth Saturdays, and regional festivals.",
@@ -258,31 +258,6 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_6",
-          "headline": "RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts",
-          "keyPoints": [
-            "Banks are facing challenges in mobilising deposits amid increasing competition and a significant shift of household savings towards capital markets and other financi…",
-            "In last Friday's monetary policy review, the RBI announced the introduction of the new borrowing instrument, which has been demanded by banks for a long time."
-          ],
-          "summary": "Banks are facing challenges in mobilising deposits amid increasing competition and a significant shift of household savings towards capital markets and other financi…",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-general-purpose-bonds-for-banks-to-be-costlier-carry-refinancing-risks-experts/article71783216.ece",
-          "publishedAt": "2026-12-06T06:33:17.000Z",
-          "publishedIst": "06 Dec, 12:03 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -295,7 +270,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "mint_money_11",
+          "id": "mint_money_1",
           "headline": "Bank of Maharashtra hikes FD interest rates by up to 125 bps; super senior citizens to get 7.6%",
           "keyPoints": [
             "The revised interest rates came into effect on December 5, a day after the RBI's Monetary Policy Committee (MPC) announced the repo rate hike on December 4.",
@@ -320,7 +295,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_13",
+          "id": "mint_money_3",
           "headline": "RBI rate hike: Why home loan borrowers may face higher EMIs before FD investors benefit from higher interest rates",
           "keyPoints": [
             "While floating-rate loans respond relatively quickly, banks may take longer to raise deposit rates, leaving savers waiting for better returns on fresh FDs.",
@@ -345,7 +320,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_14",
+          "id": "mint_money_4",
           "headline": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
           "keyPoints": [
             "Gold prices have recovered above ₹1.30 lakh per 10 grams despite the RBI's 50 bps repo rate hike.",
@@ -371,7 +346,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_9",
+          "id": "cnbc_pf_16",
           "headline": "PNB, Union Bank of India hike lending rates by 50 bps after RBI repo rate increase",
           "keyPoints": [
             "PNB has revised its Repo Linked Lending Rate upwards to 8.85% from 8.35%, effective December 5, 2026.",
@@ -396,7 +371,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_19",
+          "id": "mint_money_9",
           "headline": "Repo rate hike: Where debt investors should put their money",
           "keyPoints": [
             "From short-duration funds to special-tenure FDs, experts outline ways to benefit from higher interest rates without taking excessive risks.",
@@ -421,7 +396,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_10",
+          "id": "cnbc_pf_17",
           "headline": "Bank of Maharashtra raises fixed deposit rates by up to 125 basis points across select tenures",
           "keyPoints": [
             "The revised FD rates came into effect on December 5, a day after the RBI's Monetary Policy Committee announced the repo rate hike on December 4.",
@@ -456,7 +431,7 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "mint_money_20",
+          "id": "mint_money_10",
           "headline": "New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount",
           "keyPoints": [
             "A long-short strategy focused on mid and small-cap companies, with flexibility to shift between segments.",
@@ -491,7 +466,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "mint_economy_33",
+          "id": "mint_economy_26",
           "headline": "Centre traces poverty decline policy levers ahead of budget",
           "keyPoints": [
             "The exercise seeks to identify what helped lift an estimated 496 million Indians out of poverty between 2011 and 2023.",
@@ -526,7 +501,7 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "cnbc_finance_30",
+          "id": "cnbc_finance_21",
           "headline": "RateGain subsidiaries issue corporate guarantees for ₹340 crore HDFC Bank loan",
           "keyPoints": [
             "Dated December 5, the company said the guarantees were issued in favour of Catalyst Trusteeship Ltd, acting as the security trustee for the benefit of the lenders.",
@@ -551,7 +526,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_26",
+          "id": "ndtv_profit_18",
           "headline": "Stocks To Watch Today: IRCTC, Indian Oil, Coal India, Asian Paints, IDFC First Bank, Poonawalla Fincorp, JK Cement & More",
           "keyPoints": [
             "Here's a look at stocks that are likely to be in focus during the trading session on Monday."
@@ -575,7 +550,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_3",
+          "id": "bl_money_30",
           "headline": "Corporates likely to favour bank loans over bonds despite rate hikes",
           "keyPoints": [
             "Corporate India is expected to continue relying on bank credit despite lenders raising benchmark lending rates following the Reserve Bank of India’s 50-basis-point (…",
@@ -600,7 +575,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_1",
+          "id": "bl_money_28",
           "headline": "Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush",
           "keyPoints": [
             "Nakhate’s greatest legacy may not be the transactions she advised on but may be the people she inspired, the relationships she built.",
@@ -625,7 +600,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_2",
+          "id": "bl_money_29",
           "headline": "Remembering Kaku Nakhate: A Leader, Mentor and Friend",
           "keyPoints": [
             "Over the three decades I knew her, she routinely put in 12-14-hour days, and her attention to detail was remarkable.",
@@ -650,7 +625,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_4",
+          "id": "bl_money_31",
           "headline": "Bank of Maharashtra introduces ‘FurEver’ accounts for pet parents",
           "keyPoints": [
             "As pet ownership continues to grow, BoM has assessed that so do the responsibilities associated with everyday care, emergencies, and long-term planning.",
@@ -680,7 +655,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_12",
+      "id": "mint_money_2",
       "headline": "Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/want-to-invest-in-us-stocks-through-mutual-funds-9-international-fund-schemes-reopen-for-fresh-investments-in-india-11796570166775.html",
@@ -691,7 +666,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "ndtv_profit_28",
+      "id": "ndtv_profit_20",
       "headline": "Gold Prices Crash 30%: Is Your Pledged Jewellery At Auction Risk? FM Has A Clear Message For Banks",
       "source": "NDTV Profit — Markets & Banking",
       "url": "https://www.ndtvprofit.com/markets/gold-prices-crash-30-will-lenders-auction-your-pledged-jewellery-fm-sitharaman-has-a-clear-message-for-banks-12425947#publisher=newsstand",
@@ -702,7 +677,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_15",
+      "id": "mint_money_5",
       "headline": "NPS tax benefits explained: How much can you claim as deductions under the old and new income tax regimes in FY 2026-27?",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/nps-tax-benefits-explained-how-much-can-you-claim-as-deductions-under-the-old-and-new-income-tax-regimes-in-fy-202627-11796560912673.html",
@@ -722,7 +697,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 15,
-      "ms": 1018
+      "ms": 1109
     },
     {
       "id": "bl_money",
@@ -731,8 +706,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 8,
-      "ms": 817
+      "verified24h": 6,
+      "ms": 2133
     },
     {
       "id": "ndtv_profit",
@@ -742,7 +717,17 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 3,
-      "ms": 1065
+      "ms": 1199
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 3,
+      "ms": 1221
     },
     {
       "id": "cnbc_pf",
@@ -752,17 +737,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 2,
-      "ms": 935
-    },
-    {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 2,
-      "ms": 1235
+      "ms": 1146
     },
     {
       "id": "mint_economy",
@@ -772,7 +747,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 2,
-      "ms": 1313
+      "ms": 1263
     },
     {
       "id": "cnbc_econ",
@@ -782,7 +757,17 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 1,
-      "ms": 1221
+      "ms": 1249
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 1,
+      "ms": 1729
     },
     {
       "id": "rbi_press",
@@ -792,17 +777,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 552
-    },
-    {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 0,
-      "ms": 741
+      "ms": 178
     },
     {
       "id": "rbi_notifications",
@@ -812,37 +787,17 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 896
+      "ms": 659
     },
     {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 35,
+      "fetched": 50,
       "verified24h": 0,
-      "ms": 906
-    },
-    {
-      "id": "bs_banking",
-      "name": "Business Standard — Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 908
-    },
-    {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 1100
+      "ms": 802
     },
     {
       "id": "cnbc_global",
@@ -852,7 +807,7 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1134
+      "ms": 1229
     },
     {
       "id": "mc_business",
@@ -862,7 +817,17 @@
       "httpStatus": 200,
       "fetched": 15,
       "verified24h": 0,
-      "ms": 1297
+      "ms": 1434
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1466
     },
     {
       "id": "sebi_official",
@@ -872,7 +837,17 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1433
+      "ms": 1541
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1753
     },
     {
       "id": "bs_insurance",
@@ -882,7 +857,7 @@
       "httpStatus": 200,
       "fetched": 16,
       "verified24h": 0,
-      "ms": 1650
+      "ms": 1844
     },
     {
       "id": "pib_india",
@@ -892,7 +867,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 3658
+      "ms": 2464
     }
   ]
 }
