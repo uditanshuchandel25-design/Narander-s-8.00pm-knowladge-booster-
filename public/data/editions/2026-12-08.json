@@ -1,0 +1,1162 @@
+{
+  "editionDate": "2026-12-08",
+  "editionLabel": "Tue, 08 Dec, 2026, 04:18 am IST",
+  "scheduledSlot": "8:00 PM IST Daily Brief",
+  "generatedAtUtc": "2026-12-07T22:48:22.000Z",
+  "profile": {
+    "name": "Narendra",
+    "role": "Branch Manager",
+    "organization": "HDFC Bank",
+    "location": "Panchkula (Tricity)"
+  },
+  "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
+  "editorAgent": {
+    "agentName": "Senior BM Signal Editor",
+    "keptSignals": 29,
+    "suppressedNoise": 7,
+    "timeSavedMinutes": 5,
+    "skippedHttpFetches": 7
+  },
+  "stats": {
+    "totalItems": 29,
+    "suppressedCount": 7,
+    "estimatedReadMinutes": 7,
+    "feedsOnline": 15,
+    "feedsTotal": 18,
+    "highPriorityCount": 2,
+    "rbiCount": 6,
+    "ratesCount": 6,
+    "hdfcCount": 2,
+    "insuranceCount": 6,
+    "pendingDraftsCount": 3
+  },
+  "topFive": [
+    {
+      "text": "HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027: What customers need to know",
+      "takeaway": "Under the revised guidelines, banks must send SMS alerts for electronic banking transactions above ₹500.",
+      "effectiveTag": "w.e.f. Jan 20",
+      "section": "bank_policies",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/hdfc-bank-icici-to-stop-sms-alerts-for-payments-up-to-rs-500-from-january-2027-what-customers-need-to-know-11796666015139.html",
+      "bankCategories": [
+        "HDFC",
+        "Private"
+      ]
+    },
+    {
+      "text": "Digital lending may put vulnerable borrowers into indebtedness: Deputy Gov J Swaminathan",
+      "takeaway": "Giving another instance of online payments, he illustrated how the method of payment had torn down barriers to pay and increased convenience.",
+      "effectiveTag": null,
+      "section": "rbi_regulatory",
+      "source": "The Hindu BusinessLine — Money & Banking",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/digital-lending-may-put-vulnerable-borrowers-into-indebtedness-deputy-gov-j-swaminathan/article71787946.ece",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "How should fixed deposit and debt fund investors tackle the rate hike?",
+      "takeaway": "RBI's 50-basis-point rate hike calls for a rethink of fixed deposits and debt fund investment strategies.",
+      "effectiveTag": null,
+      "section": "interest_rates",
+      "source": "Business Standard — Finance",
+      "url": "https://www.business-standard.com/finance/personal-finance/how-should-fixed-deposit-and-debt-fund-investors-tackle-the-rate-hike-126120701506_1.html",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Top mutual funds to invest in: HDFC, ICICI Prudential and Nippon India schemes stand out for consistent 5-year returns",
+      "takeaway": "HDFC Flexi Cap, Bandhan Large &amp; Mid Cap and Nippon India funds stood out for five-year performance.",
+      "effectiveTag": null,
+      "section": "insurance",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/top-mutual-funds-to-invest-in-hdfc-icici-prudential-and-nippon-india-schemes-stand-out-for-consistent-5-year-returns-11796657142425.html",
+      "bankCategories": [
+        "HDFC",
+        "Private"
+      ]
+    },
+    {
+      "text": "Stocks To Watch Today: United Spirits, Punjab National Bank, LG Electronics, Wockhardt, Cyient & More",
+      "takeaway": "Here's a look at stocks that are likely to be in focus during the trading session on Tuesday.",
+      "effectiveTag": null,
+      "section": "finance_macro",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-united-spirits-punjab-national-bank-lg-electronics-wockhardt-cyient-more-12431278#publisher=newsstand",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    }
+  ],
+  "morningHuddle": {
+    "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
+    "salesHook": "Rate Pitch: \"How should fixed deposit and debt fund investors tackle the rate hike?\" (Business Standard — Finance) — RBI's 50-basis-point rate hike calls for a rethink of fixed deposits and debt fund investment strategies.",
+    "competitorCounter": "Peer Counter: \"AU Small Finance Bank Launches QIP To Raise Up To Rs 6,000 Crore: Sources\" (NDTV Profit — Markets & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
+    "opsAlert": "Frontline Policy + Compliance: (1) Brief every PB/Teller on \"HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027: What customers need to know\"; (2) Flag RBI update \"Digital lending may put vulnerable borrowers into indebtedness: Deputy Gov J Swaminathan\" for strict counter & audit discipline.",
+    "tppFocus": "Insurance Desk (Life): \"Top mutual funds to invest in: HDFC, ICICI Prudential and Nippon India schemes stand out for consistent 5-year returns\" — HDFC Flexi Cap, Bandhan Large &amp; Mid Cap and Nippon India funds stood out for five-year performance."
+  },
+  "pendingDrafts": [
+    {
+      "id": "huddle_2026-12-08_576575",
+      "department": "Branch Leadership · Huddle",
+      "channel": "WhatsApp / Team Huddle",
+      "updatedLabel": "Tue, 08 Dec, 2026, 04:18 am IST",
+      "title": "9:30 AM Panchkula Morning Huddle Brief",
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Tue, 08 Dec, 2026, 04:18 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Tue, 08 Dec, 2026, 04:18 am IST\n\n1) *Sales Hook:* Rate Pitch: \"How should fixed deposit and debt fund investors tackle the rate hike?\" (Business Standard — Finance) — RBI's 50-basis-point rate hike calls for a rethink of fixed deposits and debt fund investment strategies.\n\n2) *Competitor Counter:* Peer Counter: \"AU Small Finance Bank Launches QIP To Raise Up To Rs 6,000 Crore: Sources\" (NDTV Profit — Markets & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027: What customers need to know\"; (2) Flag RBI update \"Digital lending may put vulnerable borrowers into indebtedness: Deputy Gov J Swaminathan\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Life): \"Top mutual funds to invest in: HDFC, ICICI Prudential and Nippon India schemes stand out for consistent 5-year returns\" — HDFC Flexi Cap, Bandhan Large &amp; Mid Cap and Nippon India funds stood out for five-year performance.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+    },
+    {
+      "id": "hdfc_note_2026-12-08_79e7df",
+      "department": "Frontline Ops & Customer Desk",
+      "channel": "Internal PB / RM Brief",
+      "updatedLabel": "Tue, 08 Dec, 2026, 04:18 am IST",
+      "title": "Desk Note: HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from Jan…",
+      "reason": "Direct HDFC Bank update auto-synced (Tue, 08 Dec, 2026, 04:18 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-08)*\nTopic: HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027: What customers need to know [w.e.f. Jan 20]\n\n• Under the revised guidelines, banks must send SMS alerts for electronic banking transactions above ₹500.\n• For transactions worth ₹500 or less, banks can decide whether they want to send SMS notifications.\n\n*Action at Counters:* Brief PBs/Tellers ahead of Jan 1, 2027: guide walk-ins to HDFC MobileBanking & email alerts for UPI ≤ ₹500.\nSource: Livemint — Money & Personal Finance"
+    },
+    {
+      "id": "rbi_alert_2026-12-08_b47ea8",
+      "department": "Compliance & Audit Desk",
+      "channel": "Branch Ops / RM Checklist",
+      "updatedLabel": "Tue, 08 Dec, 2026, 04:18 am IST",
+      "title": "Compliance Alert: Digital lending may put vulnerable borrowers into indebtedness…",
+      "reason": "Official RBI / regulatory directive auto-synced (Tue, 08 Dec, 2026, 04:18 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-08)*\nDigital lending may put vulnerable borrowers into indebtedness: Deputy Gov J Swaminathan\n\n• Giving another instance of online payments, he illustrated how the method of payment had torn down barriers to pay and increased convenience.\n• “For vulnerable borrowers, the promise of instant credit can become a vicious cycle of indebtedness,” he said.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.thehindubusinessline.com/money-and-banking/digital-lending-may-put-vulnerable-borrowers-into-indebtedness-deputy-gov-j-swaminathan/article71787946.ece"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rbi_regulatory",
+      "title": "RBI Guidelines & Regulatory Alerts",
+      "shortTitle": "RBI & Regulatory",
+      "badge": "COMPLIANCE",
+      "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
+      "items": [
+        {
+          "id": "bl_money_27",
+          "headline": "Digital lending may put vulnerable borrowers into indebtedness: Deputy Gov J Swaminathan",
+          "keyPoints": [
+            "Giving another instance of online payments, he illustrated how the method of payment had torn down barriers to pay and increased convenience.",
+            "“For vulnerable borrowers, the promise of instant credit can become a vicious cycle of indebtedness,” he said."
+          ],
+          "summary": "Giving another instance of online payments, he illustrated how the method of payment had torn down barriers to pay and increased convenience.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/digital-lending-may-put-vulnerable-borrowers-into-indebtedness-deputy-gov-j-swaminathan/article71787946.ece",
+          "publishedAt": "2026-12-07T15:28:51.000Z",
+          "publishedIst": "07 Dec, 08:58 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_7",
+          "headline": "Banks must set clear limits on AI agents: RBI Deputy Governor Swaminathan",
+          "keyPoints": [
+            "Says users must have the ability to restrict or revoke authority granted to agents."
+          ],
+          "summary": "Says users must have the ability to restrict or revoke authority granted to agents.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html",
+          "publishedAt": "2026-12-07T11:48:01.000Z",
+          "publishedIst": "07 Dec, 05:18 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_10",
+          "headline": "Rural sentiment improves, urban confidence stays flat, RBI surveys show",
+          "keyPoints": [
+            "RBI's November surveys showed rural consumer confidence improving while urban sentiment remained steady."
+          ],
+          "summary": "RBI's November surveys showed rural consumer confidence improving while urban sentiment remained steady.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rbi-surveys-rural-urban-consumer-confidence-inflation-expectations-november-126120700719_1.html",
+          "publishedAt": "2026-12-07T10:30:44.000Z",
+          "publishedIst": "07 Dec, 04:00 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_13",
+          "headline": "BofA India's trading head Vikas Jain urges RBI to ease banks' dollar burden",
+          "keyPoints": [
+            "RBI limits on banks' dollar holdings are driving up hedging costs for importers and long-term borrowers as record foreign equity inflows leave lenders with a surplus…"
+          ],
+          "summary": "RBI limits on banks' dollar holdings are driving up hedging costs for importers and long-term borrowers as record foreign equity inflows leave lenders with a surplus…",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt",
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/bofa-india-s-trading-head-vikas-jain-urges-rbi-to-ease-banks-dollar-burden-126120700581_1.html",
+          "publishedAt": "2026-12-07T09:06:07.000Z",
+          "publishedIst": "07 Dec, 02:36 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_17",
+          "headline": "Gold bonds deliver 166% return: SGB 2021-22 Series VIII opens for exit",
+          "keyPoints": [
+            "The RBI has set the early exit price at Rs 12,613 per gram, excluding the 2.5 per cent annual interest earned by investors."
+          ],
+          "summary": "The RBI has set the early exit price at Rs 12,613 per gram, excluding the 2.5 per cent annual interest earned by investors.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/gold-bonds-deliver-166-return-sgb-2021-22-series-viii-opens-for-exit-126120700326_1.html",
+          "publishedAt": "2026-12-07T06:21:06.000Z",
+          "publishedIst": "07 Dec, 11:51 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_33",
+          "headline": "Union Bank, IDFC First Bank eye dollar debt before RBI hedging window shuts, bankers say",
+          "keyPoints": [
+            "While Union Bank is set to tap a standard benchmark $500 million size, IDFC First could go for a lower amount of around $250 million to $400 million.",
+            "Union Bank last tapped the dollar bond market in August, when it raised $300 million each through 3-year and 5-year notes at a spread of 93 bps and 102 bps above Tre…"
+          ],
+          "summary": "While Union Bank is set to tap a standard benchmark $500 million size, IDFC First could go for a lower amount of around $250 million to $400 million.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "Private",
+            "PSU/Govt",
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/union-bank-idfc-first-bank-eye-dollar-debt-before-rbi-hedging-window-shuts-bankers-say/article71785677.ece",
+          "publishedAt": "2026-12-07T04:13:05.000Z",
+          "publishedIst": "07 Dec, 09:43 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "interest_rates",
+      "title": "Interest Rates & Pricing Radar",
+      "shortTitle": "Interest Rates",
+      "badge": "PRICING",
+      "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
+      "items": [
+        {
+          "id": "bs_finance_3",
+          "headline": "How should fixed deposit and debt fund investors tackle the rate hike?",
+          "keyPoints": [
+            "RBI's 50-basis-point rate hike calls for a rethink of fixed deposits and debt fund investment strategies."
+          ],
+          "summary": "RBI's 50-basis-point rate hike calls for a rethink of fixed deposits and debt fund investment strategies.",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/how-should-fixed-deposit-and-debt-fund-investors-tackle-the-rate-hike-126120701506_1.html",
+          "publishedAt": "2026-12-07T17:29:12.000Z",
+          "publishedIst": "07 Dec, 10:59 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_6",
+          "headline": "Rupee gains against dollar on softer greenback, RBI's surprise rate hike",
+          "keyPoints": [
+            "The rupee settled at 92.73 per dollar, supported by gains in domestic equities and expectations of higher foreign capital inflows following the RBI's 50 basis point…"
+          ],
+          "summary": "The rupee settled at 92.73 per dollar, supported by gains in domestic equities and expectations of higher foreign capital inflows following the RBI's 50 basis point…",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt",
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rupee-gains-against-dollar-on-softer-greenback-rbi-s-surprise-rate-hike-126120701115_1.html",
+          "publishedAt": "2026-12-07T13:28:31.000Z",
+          "publishedIst": "07 Dec, 06:58 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_44",
+          "headline": "₹50 lakh home loan: How RBI's 50 bps rate hike could increase your EMI and add ₹3.24 lakh to interest costs",
+          "keyPoints": [
+            "A borrower with a ₹50 lakh loan and 18 years remaining could pay ₹3.24 lakh more in interest if the lender passes on the entire hike.",
+            "A 50-basis-point increase in interest rates may appear small, but its impact can be significant for home loan borrowers over long repayment periods."
+          ],
+          "summary": "A borrower with a ₹50 lakh loan and 18 years remaining could pay ₹3.24 lakh more in interest if the lender passes on the entire hike.",
+          "branchImpact": "Dec 4 MPC rate-hike risk building—advise FD clients on tenure laddering & prep loan applicants for rate repricing.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/50-lakh-home-loan-how-rbis-50-bps-rate-hike-could-increase-your-emi-and-add-3-24-lakh-to-interest-costs-11796644899674.html",
+          "publishedAt": "2026-12-07T12:32:09.000Z",
+          "publishedIst": "07 Dec, 06:02 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_11",
+          "headline": "RBI may raise repo rate to 6.25% in February after recent hike: Poll",
+          "keyPoints": [
+            "Nearly 60% of economists expect another 25-basis-point increase, while persistent inflation and elevated crude oil prices pose risks of further monetary tightening."
+          ],
+          "summary": "Nearly 60% of economists expect another 25-basis-point increase, while persistent inflation and elevated crude oil prices pose risks of further monetary tightening.",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rbi-may-raise-repo-rate-to-6-25-in-february-after-recent-hike-poll-126120700632_1.html",
+          "publishedAt": "2026-12-07T09:44:02.000Z",
+          "publishedIst": "07 Dec, 03:14 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_20",
+          "headline": "Donald Trump calls for 'giant' rate cut ahead of US Federal Reserve meeting",
+          "keyPoints": [
+            "He emphasised that what the United States needs is not a small rate cut, but a substantial one.",
+            "The Consumer Price Index rose 0.6% in September and 0.4% in October, month-over-month."
+          ],
+          "summary": "He emphasised that what the United States needs is not a small rate cut, but a substantial one.",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/economy/donald-trump-calls-for-giant-rate-cut-ahead-of-us-federal-reserve-meeting-20049638.htm",
+          "publishedAt": "2026-12-07T09:31:21.000Z",
+          "publishedIst": "07 Dec, 03:01 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "Event: December 8",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_62",
+          "headline": "Home loan rates after RBI hike: Which banks are offering the cheapest loans now",
+          "keyPoints": [
+            "Explore how the Reserve Bank of India repo rate hike impacts your home loan EMIs, and view the latest lending rate revisions from major banks.",
+            "The Reserve Bank of India's decision to raise the repo rate by 50 basis points to 6% on December 4 could increase borrowing costs for home loan customers with floati…"
+          ],
+          "summary": "Explore how the Reserve Bank of India repo rate hike impacts your home loan EMIs, and view the latest lending rate revisions from major banks.",
+          "branchImpact": "Peer MCLR moving higher—pitch HDFC home/MSME balance transfers (BT) to rate-sensitive Tricity borrowers.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/home-loan-rates-after-rbi-hike-which-banks-offering-cheapest-loans-20049582.htm",
+          "publishedAt": "2026-12-07T08:15:39.000Z",
+          "publishedIst": "07 Dec, 01:45 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "bank_policies",
+      "title": "Bank Policies, Charges & Schemes",
+      "shortTitle": "Bank Policies",
+      "badge": "PRODUCTS",
+      "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
+      "items": [
+        {
+          "id": "mint_money_36",
+          "headline": "HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027: What customers need to know",
+          "keyPoints": [
+            "Under the revised guidelines, banks must send SMS alerts for electronic banking transactions above ₹500.",
+            "For transactions worth ₹500 or less, banks can decide whether they want to send SMS notifications."
+          ],
+          "summary": "Under the revised guidelines, banks must send SMS alerts for electronic banking transactions above ₹500.",
+          "branchImpact": "Brief PBs/Tellers ahead of Jan 1, 2027: guide walk-ins to HDFC MobileBanking & email alerts for UPI ≤ ₹500.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "HDFC",
+            "Private"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/hdfc-bank-icici-to-stop-sms-alerts-for-payments-up-to-rs-500-from-january-2027-what-customers-need-to-know-11796666015139.html",
+          "publishedAt": "2026-12-07T18:24:51.000Z",
+          "publishedIst": "07 Dec, 11:54 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Jan 20",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_57",
+          "headline": "AU Small Finance Bank Launches QIP To Raise Up To Rs 6,000 Crore: Sources",
+          "keyPoints": [
+            "The inidicative price of the QIP is expected to at Rs 950, reflecting a discount of 2.24%."
+          ],
+          "summary": "The inidicative price of the QIP is expected to at Rs 950, reflecting a discount of 2.24%.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/au-small-finance-bank-launches-qip-to-raise-up-to-rs-6-000-crore-sources-12430088#publisher=newsstand",
+          "publishedAt": "2026-12-07T17:58:52.000Z",
+          "publishedIst": "07 Dec, 11:28 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_50",
+          "headline": "New NFO: Nippon MF launches Nippon India Life Cycle Fund—Check schemes, offer period, minimum investment, other details",
+          "keyPoints": [
+            "Nippon India Mutual Fund launched Nippon India Life Cycle Fund, an open-ended target-date offering that automatically adjusts its asset mix as an investor's goal app…",
+            "The offer opens today, on 7 December and will close on 21 December 2026.“The product targets two common problems in goal-based investing: market corrections that hit…"
+          ],
+          "summary": "Nippon India Mutual Fund launched Nippon India Life Cycle Fund, an open-ended target-date offering that automatically adjusts its asset mix as an investor's goal app…",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/new-nfo-nippon-mf-launches-nippon-india-life-cycle-fund-check-schemes-offer-period-minimum-investment-other-details-11796627593507.html",
+          "publishedAt": "2026-12-07T08:09:32.000Z",
+          "publishedIst": "07 Dec, 01:39 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_63",
+          "headline": "Mirae Asset MF launches capital markets ETF and FOF: NFO dates, minimum investment",
+          "keyPoints": [
+            "Mirae Asset Mutual Fund has launched two new schemes focused on India's capital markets, offering investors exposure to companies operating across stock exchanges.",
+            "The NFO of the ETF will close on December 16, while the FOF will remain open until December 22."
+          ],
+          "summary": "Mirae Asset Mutual Fund has launched two new schemes focused on India's capital markets, offering investors exposure to companies operating across stock exchanges.",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/mirae-asset-mf-launches-capital-markets-etf-fof-nfo-dates-minimum-investment-20049487.htm",
+          "publishedAt": "2026-12-07T06:37:32.000Z",
+          "publishedIst": "07 Dec, 12:07 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 22",
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_65",
+          "headline": "Nippon India MF launches life cycle funds with 2036, 2051 targets: How they will work",
+          "keyPoints": [
+            "The New Fund Offer opens for subscription on December 7, and closes on December 21.",
+            "The open-ended schemes are designed around pre-determined investment horizons and an asset-allocation strategy that changes as the target maturity year approaches."
+          ],
+          "summary": "The New Fund Offer opens for subscription on December 7, and closes on December 21.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/nippon-india-mf-launches-life-cycle-funds-2036-2051-targets-how-they-will-work-20049447.htm",
+          "publishedAt": "2026-12-07T05:33:25.000Z",
+          "publishedIst": "07 Dec, 11:03 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance & Bancassurance Desk (TPP)",
+      "shortTitle": "Insurance (TPP)",
+      "badge": "LIFE · TERM · HEALTH · NON-LIFE",
+      "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
+      "items": [
+        {
+          "id": "mint_money_41",
+          "headline": "Top mutual funds to invest in: HDFC, ICICI Prudential and Nippon India schemes stand out for consistent 5-year returns",
+          "keyPoints": [
+            "HDFC Flexi Cap, Bandhan Large &amp; Mid Cap and Nippon India funds stood out for five-year performance.",
+            "Some higher-returning schemes, including Motilal Oswal Midcap, carried higher risk."
+          ],
+          "summary": "HDFC Flexi Cap, Bandhan Large &amp; Mid Cap and Nippon India funds stood out for five-year performance.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "HDFC",
+            "Private"
+          ],
+          "insuranceType": "Life",
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/top-mutual-funds-to-invest-in-hdfc-icici-prudential-and-nippon-india-schemes-stand-out-for-consistent-5-year-returns-11796657142425.html",
+          "publishedAt": "2026-12-07T15:50:09.000Z",
+          "publishedIst": "07 Dec, 09:20 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_26",
+          "headline": "IRDAI slaps ₹1.89 crore penalty on Generali Central Insurance Company",
+          "keyPoints": [
+            "The Authority found that the Insurer carried on business without an Appointed Actuary from 17th October 2025, when the previous Appointed Actuary demitted office.",
+            "The Authority has further noted that the engagement of the Consulting Actuary ended on October 31 2026."
+          ],
+          "summary": "The Authority found that the Insurer carried on business without an Appointed Actuary from 17th October 2025, when the previous Appointed Actuary demitted office.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "IRDAI / All",
+          "priority": "MEDIUM",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-189-crore-penalty-on-generali-central-insurance-company/article71788408.ece",
+          "publishedAt": "2026-12-07T16:20:27.000Z",
+          "publishedIst": "07 Dec, 09:50 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_40",
+          "headline": "ICICI Prudential announces Income Distribution cum Capital Withdrawal payouts for 5 MF schemes – check record dates",
+          "keyPoints": [
+            "The record dates for the distributions have been scheduled for December 7 and December 8, 2026.",
+            "The distribution amounts vary across schemes and investment plans, with separate payouts announced under the regular Quarterly IDCW and Direct Plan – Quarterly IDCW…"
+          ],
+          "summary": "The record dates for the distributions have been scheduled for December 7 and December 8, 2026.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "Private"
+          ],
+          "insuranceType": "Life",
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/icici-prudential-announces-income-distribution-cum-capital-withdrawal-payouts-for-5-mf-schemes-check-record-dates-11796657373579.html",
+          "publishedAt": "2026-12-07T16:08:52.000Z",
+          "publishedIst": "07 Dec, 09:38 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_42",
+          "headline": "NFO alert: ICICI Prudential Mutual Fund launches sector rotation long-short SIF – check minimum investment, closing date",
+          "keyPoints": [
+            "The new fund offer (NFO) opened on December 7, 2026, and will close on December 21, 2026, according to the fund house.",
+            "Minimum investment set at ₹10 lakh The minimum investment requirement is ₹10 lakh for first-time SIF investors, subject to applicable conditions."
+          ],
+          "summary": "The new fund offer (NFO) opened on December 7, 2026, and will close on December 21, 2026, according to the fund house.",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
+          "section": "insurance",
+          "bankCategories": [
+            "Private"
+          ],
+          "insuranceType": "Life",
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/nfo-alert-icici-prudential-mutual-fund-launches-sector-rotation-long-short-sif-check-minimum-investment-closing-date-11796653827133.html",
+          "publishedAt": "2026-12-07T15:04:34.000Z",
+          "publishedIst": "07 Dec, 08:34 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_finance_69",
+          "headline": "Exclusive | IRDAI may review insurers’ investment norms, consider gold ETFs and commodity derivatives",
+          "keyPoints": [
+            "Life insurers had earlier sought permission to invest 3-5% of their unit-linked insurance plan assets in gold ETFs.",
+            "What are the current investment limits for insurers?Under the current norms, life insurers are required to invest at least 50% of their funds in government and other…"
+          ],
+          "summary": "Life insurers had earlier sought permission to invest 3-5% of their unit-linked insurance plan assets in gold ETFs.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "IRDAI / All",
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Finance & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/market/exclusive-irdai-may-review-insurers-invest-norms-consider-gold-etfs-commodity-derivatives-20049537.htm",
+          "publishedAt": "2026-12-07T08:17:33.000Z",
+          "publishedIst": "07 Dec, 01:47 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_22",
+          "headline": "Crude oil fall could be India's biggest market trigger; S Naren favours banks and bonds",
+          "keyPoints": [
+            "A sustained decline in crude oil prices could become the biggest catalyst for Indian markets, according to S Naren.",
+            "He also expects banks to benefit from the current interest-rate environment and sees Indian bonds as an attractive investment over the next two years.\"We believe tha…"
+          ],
+          "summary": "A sustained decline in crude oil prices could become the biggest catalyst for Indian markets, according to S Naren.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "Private"
+          ],
+          "insuranceType": "Life",
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Economy & RBI",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/market/crude-oil-prices-decline-could-be-india-biggest-market-trigger-banks-bonds-finance-s-naren-icici-prudential-amc-macro-indicators-artificial-intelligence-alpha-article-20049427.htm",
+          "publishedAt": "2026-12-07T07:01:37.000Z",
+          "publishedIst": "07 Dec, 12:31 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "finance_macro",
+      "title": "Finance, Payments & International Banking",
+      "shortTitle": "Finance & Global",
+      "badge": "MACRO · GLOBAL",
+      "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
+      "items": [
+        {
+          "id": "ndtv_profit_56",
+          "headline": "Stocks To Watch Today: United Spirits, Punjab National Bank, LG Electronics, Wockhardt, Cyient & More",
+          "keyPoints": [
+            "Here's a look at stocks that are likely to be in focus during the trading session on Tuesday."
+          ],
+          "summary": "Here's a look at stocks that are likely to be in focus during the trading session on Tuesday.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-united-spirits-punjab-national-bank-lg-electronics-wockhardt-cyient-more-12431278#publisher=newsstand",
+          "publishedAt": "2026-12-07T18:30:01.000Z",
+          "publishedIst": "08 Dec, 12:00 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_37",
+          "headline": "International Mutual Funds: Edelweiss, HSBC reopen select schemes; SIP curbs continue in 35 funds",
+          "keyPoints": [
+            "Edelweiss Mutual Fund has reopened six international schemes for lump-sum investments, subject to a maximum investment limit of ₹25,000 per day per investor in each…",
+            "However, restrictions on existing systematic investment plans (SIPs) will continue in several schemes."
+          ],
+          "summary": "Edelweiss Mutual Fund has reopened six international schemes for lump-sum investments, subject to a maximum investment limit of ₹25,000 per day per investor in each…",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/international-mutual-funds-edelweiss-hsbc-reopen-select-schemes-sip-curbs-continue-in-35-funds-11796660981314.html",
+          "publishedAt": "2026-12-07T17:44:37.000Z",
+          "publishedIst": "07 Dec, 11:14 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 12",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_58",
+          "headline": "Gold, Silver Rates Highlights: Check 24K, 22K, 18K Gold Prices In Mumbai, Delhi Chennai, Hyderabad, Bengaluru",
+          "keyPoints": [
+            "Gold and silver prices rose last week as investors awaited the US Federal Reserve's policy decision amid mixed global economic data."
+          ],
+          "summary": "Gold and silver prices rose last week as investors awaited the US Federal Reserve's policy decision amid mixed global economic data.",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-december-7-mcx-open-higher-gold-rates-in-mumbai-delhi-chennai-hyderabad-bengaluru-and-kolkata-12427232#publisher=newsstand",
+          "publishedAt": "2026-12-07T17:28:22.000Z",
+          "publishedIst": "07 Dec, 10:58 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_24",
+          "headline": "Individual NRIs, overseas citizens can now invest in more categories of debt instruments",
+          "keyPoints": [
+            "The notification prescribes changes in the Foreign Exchange Management (debt instruments) Regulations.",
+            "It has replaced the term NRI or OCI with individual persons resident outside India, including NRIs and OCIs, in the schedule."
+          ],
+          "summary": "The notification prescribes changes in the Foreign Exchange Management (debt instruments) Regulations.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/individual-nris-overseas-citizens-can-now-invest-in-more-categories-of-debt-instruments/article71786995.ece",
+          "publishedAt": "2026-12-07T16:30:09.000Z",
+          "publishedIst": "07 Dec, 10:00 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_25",
+          "headline": "Central banks continued buying gold for the 7th consecutive month in October",
+          "keyPoints": [
+            "Total purchases of the precious metal this year increase to 268 tonne, with 101 tonne coming in September-October.",
+            "The 40 tonnes net purchase took the total buying by central banks to 268 tonnes, with the highest accumulation coming in September at 61 tonnes."
+          ],
+          "summary": "Total purchases of the precious metal this year increase to 268 tonne, with 101 tonne coming in September-October.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/markets/gold/central-banks-continued-buying-gold-for-the-7th-consecutive-month-in-october/article71786057.ece",
+          "publishedAt": "2026-12-07T16:24:07.000Z",
+          "publishedIst": "07 Dec, 09:54 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_39",
+          "headline": "Can employees earning over ₹25,000 rejoin EPS after withdrawing pension money and joining new job? Here's what EPFO says",
+          "keyPoints": [
+            "Under EPS rules, employees generally need to complete at least 10 years of eligible pensionable service to qualify for a monthly pension.",
+            "Those who leave employment before completing this period may be eligible to withdraw their pension benefits or obtain a Scheme Certificate."
+          ],
+          "summary": "Under EPS rules, employees generally need to complete at least 10 years of eligible pensionable service to qualify for a monthly pension.",
+          "branchImpact": "Retiree liquidity opening—pitch Tricity pensioners on HDFC Senior Citizen FD, annuity & regular-income bundling.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/can-employees-earning-over-25-000-rejoin-eps-after-withdrawing-pension-money-and-joining-new-job-heres-what-epfo-says-11796657636819.html",
+          "publishedAt": "2026-12-07T16:13:23.000Z",
+          "publishedIst": "07 Dec, 09:43 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    }
+  ],
+  "suppressedItems": [
+    {
+      "id": "mint_money_43",
+      "headline": "Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-can-the-recent-rebound-continue-key-levels-to-watch-as-fed-decision-us-inflation-data-loom-11796649870202.html",
+      "publishedIst": "07 Dec, 07:04 pm",
+      "sectionId": "interest_rates",
+      "sectionTitle": "Interest Rates",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "cnbc_pf_59",
+      "headline": "EPF vs NPS: Which retirement scheme can help you build a bigger corpus?",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/epf-vs-nps-which-retirement-scheme-can-help-you-build-a-bigger-corpus-2-20049835.htm",
+      "publishedIst": "07 Dec, 06:12 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "cnbc_pf_60",
+      "headline": "₹12,500 monthly in Post Office RD vs PPF: Which investment builds a bigger corpus in 15 years?",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/rs-12500-monthly-in-post-office-rd-vs-ppf-which-investment-builds-a-bigger-corpus-in-15-years-20049784.htm",
+      "publishedIst": "07 Dec, 05:23 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "bs_finance_8",
+      "headline": "NEFT transfer limit: How much can you send daily? Check RBI rules, fees",
+      "source": "Business Standard — Finance",
+      "url": "https://www.business-standard.com/finance/personal-finance/neft-transfer-limit-how-much-can-you-send-daily-check-rbi-rules-fees-126120700876_1.html",
+      "publishedIst": "07 Dec, 05:17 pm",
+      "sectionId": "rbi_regulatory",
+      "sectionTitle": "RBI & Regulatory",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_47",
+      "headline": "VPF vs fixed deposits: Where should salaried investors invest ₹1 lakh for better returns over 10, 20 and 30 years?",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
+      "publishedIst": "07 Dec, 04:45 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_48",
+      "headline": "Gold jewellery vs gold ETFs: Which is more cost-effective for investment? Compare charges, taxes and returns",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/gold-jewellery-vs-gold-etfs-which-is-more-cost-effective-for-investment-compare-charges-taxes-and-returns-11796638570671.html",
+      "publishedIst": "07 Dec, 04:12 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_55",
+      "headline": "Karnataka to return to OPS for pensioners? CM says awaiting committee report on NPS, will address pension schemes",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/karnataka-to-return-to-ops-for-pensioners-cm-says-awaiting-committee-report-on-nps-will-address-pension-schemes-11796606065460.html",
+      "publishedIst": "07 Dec, 07:48 am",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    }
+  ],
+  "sourceHealth": [
+    {
+      "id": "mint_money",
+      "name": "Livemint — Money & Personal Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 20,
+      "ms": 282
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 17,
+      "ms": 197
+    },
+    {
+      "id": "bl_money",
+      "name": "The Hindu BusinessLine — Money & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 60,
+      "verified24h": 11,
+      "ms": 212
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 10,
+      "ms": 434
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 4,
+      "ms": 209
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 3,
+      "ms": 381
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 3,
+      "ms": 567
+    },
+    {
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 50,
+      "verified24h": 2,
+      "ms": 195
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 1,
+      "ms": 264
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "WARN",
+      "httpStatus": 403,
+      "fetched": 0,
+      "verified24h": 0,
+      "ms": 156
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 207
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 311
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 637
+    },
+    {
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "tier": "Official Regulator",
+      "status": "WARN",
+      "httpStatus": 418,
+      "fetched": 0,
+      "verified24h": 0,
+      "ms": 879
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Official Regulator",
+      "status": "WARN",
+      "httpStatus": 418,
+      "fetched": 0,
+      "verified24h": 0,
+      "ms": 745
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1139
+    },
+    {
+      "id": "pib_india",
+      "name": "PIB (Govt of India)",
+      "tier": "Official Government",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 0,
+      "ms": 1432
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 2299
+    }
+  ]
+}
