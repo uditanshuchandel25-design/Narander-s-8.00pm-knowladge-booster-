@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-09",
-  "editionLabel": "Wed, 09 Dec, 2026, 06:30 am IST",
+  "editionLabel": "Wed, 09 Dec, 2026, 06:51 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-09T01:00:23.000Z",
+  "generatedAtUtc": "2026-12-09T01:21:01.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -13,13 +13,13 @@
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
     "keptSignals": 25,
-    "suppressedNoise": 6,
-    "timeSavedMinutes": 4,
-    "skippedHttpFetches": 6
+    "suppressedNoise": 7,
+    "timeSavedMinutes": 5,
+    "skippedHttpFetches": 7
   },
   "stats": {
     "totalItems": 25,
-    "suppressedCount": 6,
+    "suppressedCount": 7,
     "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
@@ -101,27 +101,27 @@
       "id": "huddle_2026-12-09_482db4",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Wed, 09 Dec, 2026, 06:30 am IST",
+      "updatedLabel": "Wed, 09 Dec, 2026, 06:51 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Wed, 09 Dec, 2026, 06:30 am IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Wed, 09 Dec, 2026, 06:30 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Money Market Operations as on December 07, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.\n\n2) *Competitor Counter:* Peer Counter: \"ICICI Bank to stop SMS alerts for these small-value transactions from January 7\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Credit card interest rates in 2026: Which banks offer the lowest rates? Compare Canara Bank, PNB, SBI, HDFC and Axis\"; (2) Flag RBI update \"RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns\" — The move aims to improve investment returns and potentially benefit policyholders.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Wed, 09 Dec, 2026, 06:51 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Wed, 09 Dec, 2026, 06:51 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Money Market Operations as on December 07, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.\n\n2) *Competitor Counter:* Peer Counter: \"ICICI Bank to stop SMS alerts for these small-value transactions from January 7\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Credit card interest rates in 2026: Which banks offer the lowest rates? Compare Canara Bank, PNB, SBI, HDFC and Axis\"; (2) Flag RBI update \"RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns\" — The move aims to improve investment returns and potentially benefit policyholders.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
       "id": "hdfc_note_2026-12-09_b70477",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Wed, 09 Dec, 2026, 06:30 am IST",
+      "updatedLabel": "Wed, 09 Dec, 2026, 06:51 am IST",
       "title": "Desk Note: Credit card interest rates in 2026: Which banks offer the lowest rat…",
-      "reason": "Direct HDFC Bank update auto-synced (Wed, 09 Dec, 2026, 06:30 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "reason": "Direct HDFC Bank update auto-synced (Wed, 09 Dec, 2026, 06:51 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
       "body": "*Team Desk Note — HDFC Bank Update (2026-12-09)*\nTopic: Credit card interest rates in 2026: Which banks offer the lowest rates? Compare Canara Bank, PNB, SBI, HDFC and Axis\n\n• Canara Bank offers the lowest standard credit card interest rate among major Indian banks at 2.50% monthly in 2026.\n• Furthermore, it is a given that most major banks and lending institutions charge between 2.50% and 3.75% per month on unpaid credit card balances.\n\n*Action at Counters:* Circulate internally at the 9:30 AM huddle so every counter gives uniform, accurate customer guidance.\nSource: Livemint — Money & Personal Finance"
     },
     {
       "id": "rbi_alert_2026-12-09_3ce37f",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Wed, 09 Dec, 2026, 06:30 am IST",
+      "updatedLabel": "Wed, 09 Dec, 2026, 06:51 am IST",
       "title": "Compliance Alert: RBI issues Draft Amendment Directions for ‘Disclosure of Inter…",
-      "reason": "Official RBI / regulatory directive auto-synced (Wed, 09 Dec, 2026, 06:30 am IST) — review & approve to brief branch operations staff.",
+      "reason": "Official RBI / regulatory directive auto-synced (Wed, 09 Dec, 2026, 06:51 am IST) — review & approve to brief branch operations staff.",
       "body": "*RBI Regulatory Watch (2026-12-09)*\nRBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’\n\n• Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks.\n• Reserve Bank of India (Non-Banking Financial Companies - Responsible Business Conduct) Fourth Amendment Directions, 2026.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
     }
   ],
@@ -134,7 +134,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "rbi_press_38",
+          "id": "rbi_press_22",
           "headline": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
           "keyPoints": [
             "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks.",
@@ -159,7 +159,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_39",
+          "id": "rbi_press_23",
           "headline": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period",
           "keyPoints": [
             "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of busine…",
@@ -184,7 +184,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_60",
+          "id": "rbi_notifications_1",
           "headline": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
           "keyPoints": [
             "Amendment to Schedule 1 to the Principal Regulation (i) In paragraph 1 of Schedule 1 to the Principal Regulation, the existing sub-paragraph B.",
@@ -211,7 +211,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_1",
+          "id": "bl_money_2",
           "headline": "RBI eases NRI rules for investing in debt instruments",
           "keyPoints": [
             "In Schedule 1B, governing NRIs and OCIs investing in Indian markets, the old regulation was unclear on funding payments.",
@@ -237,7 +237,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_2",
+          "id": "bl_money_3",
           "headline": "Household inflation expectations for next three months rise to 10%, RBI survey shows",
           "keyPoints": [
             "Households expect their inflation to inch up to 10 per cent in the next three months and stay at that levels (10.2%) next year.",
@@ -262,7 +262,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_13",
+          "id": "bs_finance_15",
           "headline": "RBI grants QCCP status to AMC Repo Clearing to boost corporate bond market",
           "keyPoints": [
             "The recognition will lower capital requirements for banks participating in tri-party repo transactions in corporate debt securities and support wider participation."
@@ -296,7 +296,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "rbi_press_41",
+          "id": "rbi_press_25",
           "headline": "Money Market Operations as on December 07, 2026",
           "keyPoints": [
             "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
@@ -321,7 +321,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_3",
+          "id": "bl_money_4",
           "headline": "South Indian Bank and Federal Bank raise deposit rates as RBI hikes repo",
           "keyPoints": [
             "The increase in rates come after ICICI Bank, and Bank of Maharashtra among other changed their rate cards to accommodate the new interest rates.",
@@ -347,7 +347,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_45",
+          "id": "mint_money_30",
           "headline": "US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates?",
           "keyPoints": [
             "Here's how a rate hike, the dollar's movement and the Fed's 2027 outlook could affect gold investors and domestic bullion prices.",
@@ -372,7 +372,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_25",
+          "id": "cnbc_pf_47",
           "headline": "Federal Bank hikes FD rates: Check revised interest rates for senior citizens, general depositors",
           "keyPoints": [
             "Following the revision, general depositors, including non-resident Indians, can earn interest of up to 7.15% per annum.",
@@ -398,7 +398,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_6",
+          "id": "bl_money_7",
           "headline": "Canara Bank hikes lending rate by 10 bps across maturities",
           "keyPoints": [
             "The revised marginal cost of funds-based lending rate (MCLR) across various tenors would be effective from December 12.",
@@ -423,7 +423,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_econ_21",
+          "id": "cnbc_econ_58",
           "headline": "RBI's new bond rules may keep bank deposit rates sticky, squeeze NBFCs: Banking veterans",
           "keyPoints": [
             "While the new route could help banks raise funds at a lower cost, it may increase competition for NBFCs and make retail fixed deposit rates stickier.",
@@ -459,7 +459,7 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "mint_money_55",
+          "id": "mint_money_40",
           "headline": "Credit card interest rates in 2026: Which banks offer the lowest rates? Compare Canara Bank, PNB, SBI, HDFC and Axis",
           "keyPoints": [
             "Canara Bank offers the lowest standard credit card interest rate among major Indian banks at 2.50% monthly in 2026.",
@@ -486,7 +486,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_35",
+          "id": "cnbc_pf_55",
           "headline": "ICICI Bank to stop SMS alerts for these small-value transactions from January 7",
           "keyPoints": [
             "However, email alerts will continue for transactions of all amounts, according to the bank's notification to customers.",
@@ -512,7 +512,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_27",
+          "id": "cnbc_pf_49",
           "headline": "New mutual fund NFOs flood market: Nisreen Mamaji suggests caution, flags portfolio overlap",
           "keyPoints": [
             "New mutual fund launches may look attractive, but do they offer anything missing from your existing portfolio?",
@@ -537,7 +537,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_28",
+          "id": "cnbc_pf_50",
           "headline": "Abakkus MF's first hybrid fund opens for subscription: Key details",
           "keyPoints": [
             "The new fund offer opened for subscription on December 8 and will close on December 22.",
@@ -572,7 +572,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "mint_money_42",
+          "id": "mint_money_27",
           "headline": "IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns",
           "keyPoints": [
             "The move aims to improve investment returns and potentially benefit policyholders.",
@@ -597,7 +597,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_26",
+          "id": "cnbc_pf_48",
           "headline": "Winter respiratory illnesses: What health insurance covers and what it may not pay for",
           "keyPoints": [
             "While most comprehensive health insurance policies cover medically necessary hospitalisation for respiratory illnesses, coverage is subject to policy conditions.",
@@ -622,7 +622,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_16",
+          "id": "bs_finance_18",
           "headline": "ICICI Prudential's sector rotation SIF opens: What investors should know",
           "keyPoints": [
             "The fund can shift across four sectors and use derivatives for limited short bets; the minimum investment is Rs 10 lakh."
@@ -656,7 +656,7 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "bl_money_8",
+          "id": "bl_money_9",
           "headline": "HDFC bank’s private and international banking chief Rakesh Singh resigns",
           "keyPoints": [
             "The first exit of the year was of Atanu Chakraborty, Former Part-time Chairman & Independent Director in February.",
@@ -681,7 +681,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_9",
+          "id": "bl_money_10",
           "headline": "HDFC Bank gains modestly despite senior banker’s exit",
           "keyPoints": [
             "HDFC Bank’s year-to-date loss narrowed to 11.93%, against the Nifty 50’s 0.44% decline.",
@@ -706,7 +706,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_30",
+          "id": "cnbc_pf_52",
           "headline": "HDFC AMC's new AIF crosses ₹1,800 crore at first close, Temasek among investors",
           "keyPoints": [
             "The fund has been anchored by Temasek and also received participation from institutional investors, including a bank, and several family offices.",
@@ -731,7 +731,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_37",
+          "id": "rbi_press_21",
           "headline": "State Government Securities - Full Auction Result",
           "keyPoints": [
             "The result of the auction of State Government Securities held on December 08, 2026 is as under: (Amount in ₹ Crore) ASSAM SGS 2037 BIHAR SGS 2044 BIHAR SGS 2051* CHH…"
@@ -755,7 +755,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_4",
+          "id": "bl_money_5",
           "headline": "slice raises $100 million led by Goodwater Capital and Neo Group Private Equity Fund",
           "keyPoints": [
             "Slice will use the fresh capital to strengthen cybersecurity, including advanced threat detection, ensuring safer banking for all customers.",
@@ -780,7 +780,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_43",
+          "id": "mint_money_28",
           "headline": "Bank offers ₹9,743 instead of ₹1.29 lakh after 33 years; Odisha's senior citizen wins case: Here's what happened",
           "keyPoints": [
             "An Odisha consumer commission ordered Union Bank of India to pay ₹1,59,471 to a customer after it paid him just ₹9,743 on an investment promised to mature at ₹1,29,4…",
@@ -810,7 +810,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_54",
+      "id": "mint_money_39",
       "headline": "An accident, a stalled claim and the case for fixing health insurance?",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/health-insurance-claim-delays-cashless-claims-india-why-reforms-are-needed-11796641516141.html",
@@ -821,7 +821,18 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "et_banking_11",
+      "id": "mint_money_26",
+      "headline": "8th Pay Commission: Will higher salaries increase NPS contributions & CGHS deductions for central government employees?",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-higher-salaries-increase-nps-contributions-cghs-deductions-for-central-government-employe-11796743121905.html",
+      "publishedIst": "08 Dec, 09:35 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "et_banking_12",
       "headline": "Consumer durable loan: How it works, who can apply and what you can buy?",
       "source": "Economic Times — Banking & Finance",
       "url": "https://economictimes.indiatimes.com/industry/banking/finance/consumer-durable-loan-how-it-works-who-can-apply-and-what-you-can-buy/articleshow/136560970.cms",
@@ -832,7 +843,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_46",
+      "id": "mint_money_31",
       "headline": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery?",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/gold-price-drop-in-2026-prices-fall-31-from-january-peak-in-india-should-investors-buy-now-or-wait-for-a-recovery-11796730126166.html",
@@ -843,7 +854,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_economy_24",
+      "id": "mint_economy_41",
       "headline": "India may extend government bond tax benefits to foreign corporate debt investors, report says: What’s in the works?",
       "source": "Livemint — Economy & Policy",
       "url": "https://www.livemint.com/economy/india-may-extend-government-bond-tax-benefits-to-foreign-corporate-debt-investors-report-says-what-s-in-the-works-11796725839211.html",
@@ -854,7 +865,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_47",
+      "id": "mint_money_32",
       "headline": "Can family pension affect your eligibility for a government job after a parent's death? Supreme Court clarifies",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/can-family-pension-affect-your-eligibility-for-a-government-job-after-a-parents-death-supreme-court-clarifies-11796726549381.html",
@@ -865,7 +876,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "bs_finance_15",
+      "id": "bs_finance_17",
       "headline": "Should you invest in RBI's new bank bonds? Rules, risks and eligibility",
       "source": "Business Standard — Finance",
       "url": "https://www.business-standard.com/finance/personal-finance/should-you-invest-in-rbi-s-new-bank-bonds-rules-risks-and-eligibility-126120800783_1.html",
@@ -884,18 +895,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 14,
-      "ms": 1274
-    },
-    {
-      "id": "cnbc_pf",
-      "name": "CNBC-TV18 — Personal Finance & Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 12,
-      "ms": 1157
+      "verified24h": 15,
+      "ms": 1134
     },
     {
       "id": "bl_money",
@@ -905,7 +906,17 @@
       "httpStatus": 200,
       "fetched": 60,
       "verified24h": 10,
-      "ms": 751
+      "ms": 995
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 10,
+      "ms": 1734
     },
     {
       "id": "bs_finance",
@@ -915,7 +926,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 6,
-      "ms": 794
+      "ms": 1063
     },
     {
       "id": "rbi_press",
@@ -925,7 +936,17 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 5,
-      "ms": 1326
+      "ms": 1165
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 5,
+      "ms": 1707
     },
     {
       "id": "cnbc_econ",
@@ -935,17 +956,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 4,
-      "ms": 995
-    },
-    {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 4,
-      "ms": 1333
+      "ms": 1778
     },
     {
       "id": "et_banking",
@@ -955,27 +966,7 @@
       "httpStatus": 200,
       "fetched": 50,
       "verified24h": 2,
-      "ms": 769
-    },
-    {
-      "id": "bs_banking",
-      "name": "Business Standard — Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 1,
-      "ms": 862
-    },
-    {
-      "id": "mint_economy",
-      "name": "Livemint — Economy & Policy",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 1,
-      "ms": 1006
+      "ms": 1025
     },
     {
       "id": "rbi_notifications",
@@ -985,17 +976,27 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 1,
-      "ms": 2267
+      "ms": 749
     },
     {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 16,
-      "verified24h": 0,
-      "ms": 918
+      "fetched": 35,
+      "verified24h": 1,
+      "ms": 1059
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 1,
+      "ms": 1433
     },
     {
       "id": "ndtv_profit",
@@ -1005,17 +1006,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 995
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 1159
+      "ms": 1244
     },
     {
       "id": "mint_insurance",
@@ -1025,7 +1016,17 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1248
+      "ms": 1251
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1467
     },
     {
       "id": "cnbc_global",
@@ -1035,7 +1036,17 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1330
+      "ms": 1553
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 1917
     },
     {
       "id": "sebi_official",
@@ -1045,7 +1056,7 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1549
+      "ms": 2182
     },
     {
       "id": "pib_india",
@@ -1055,7 +1066,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 1726
+      "ms": 2269
     }
   ]
 }
