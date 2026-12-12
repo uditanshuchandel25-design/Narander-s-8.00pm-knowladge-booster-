@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1797042347672_g3w5",
+    "timestampUtc": "2026-12-12T02:25:47.672Z",
+    "timestampIst": "12 Dec, 07:55 am IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-12: Kept 23 crisp net-new signals (~7 min read), suppressed 6 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1796974824770_ufpm",
     "timestampUtc": "2026-12-11T07:40:24.770Z",
     "timestampIst": "11 Dec, 01:10 pm IST",
@@ -709,14 +718,5 @@
     "department": "Interest Rates & Pricing Desk",
     "status": "OK",
     "detail": "Prompt: \"Show Bank of India MCLR and Dec 4 MPC rate outlook\" → matched 5 verified 24h items."
-  },
-  {
-    "id": "log_1795889726281_kuqy",
-    "timestampUtc": "2026-11-28T18:15:26.281Z",
-    "timestampIst": "28 Nov, 11:45 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Compliance & RBI Desk",
-    "status": "OK",
-    "detail": "Prompt: \"Summarize RBI KYC and money mule directions\" → matched 5 verified 24h items."
   }
 ]
