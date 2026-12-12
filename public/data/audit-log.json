@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1797059830698_vs4x",
+    "timestampUtc": "2026-12-12T07:17:10.698Z",
+    "timestampIst": "12 Dec, 12:47 pm IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-12: Kept 21 crisp net-new signals (~7 min read), suppressed 8 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1797059320373_gqn2",
     "timestampUtc": "2026-12-12T07:08:40.373Z",
     "timestampIst": "12 Dec, 12:38 pm IST",
@@ -709,14 +718,5 @@
     "department": "Global, Wealth & Macro Desk",
     "status": "OK",
     "detail": "Prompt: \"What is happening with BOJ or global central banks?\" → matched 5 verified 24h items."
-  },
-  {
-    "id": "log_1795889726300_k5z6",
-    "timestampUtc": "2026-11-28T18:15:26.300Z",
-    "timestampIst": "28 Nov, 11:45 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Insurance & Bancassurance (TPP) Desk",
-    "status": "OK",
-    "detail": "Prompt: \"Any IRDAI health insurance or term plan changes?\" → matched 5 verified 24h items."
   }
 ]
