@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-12",
-  "editionLabel": "Sat, 12 Dec, 2026, 12:47 pm IST",
+  "editionLabel": "Sat, 12 Dec, 2026, 01:15 pm IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-12T07:17:09.000Z",
+  "generatedAtUtc": "2026-12-12T07:45:18.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -13,20 +13,20 @@
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
     "keptSignals": 21,
-    "suppressedNoise": 8,
-    "timeSavedMinutes": 5,
-    "skippedHttpFetches": 8
+    "suppressedNoise": 5,
+    "timeSavedMinutes": 3,
+    "skippedHttpFetches": 5
   },
   "stats": {
     "totalItems": 21,
-    "suppressedCount": 8,
+    "suppressedCount": 5,
     "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
-    "highPriorityCount": 2,
+    "highPriorityCount": 4,
     "rbiCount": 6,
     "ratesCount": 6,
-    "hdfcCount": 2,
+    "hdfcCount": 4,
     "insuranceCount": 1,
     "pendingDraftsCount": 3
   },
@@ -80,14 +80,14 @@
       ]
     },
     {
-      "text": "PM Surya Ghar Yojana: How Households Can Get Up To Rs 78,000 In Solar Subsidy",
-      "takeaway": "The subsidy is released through direct bank transfer after the submitted information has cleared the verification process.",
+      "text": "HDFC Bank customers get duplicate transaction alerts: Bank answers key questions",
+      "takeaway": "Responding to CNBC-TV18, HDFC Bank confirmed that no money had been incorrectly debited from customers' accounts.",
       "effectiveTag": null,
       "section": "finance_macro",
-      "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/personal-finance/pm-surya-ghar-yojana-how-households-can-get-up-to-rs-78-000-in-solar-subsidy-12453137#publisher=newsstand",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/market/hdfc-bank-duplicate-transaction-alerts-november-2026-technical-glitch-debit-replacement-card-charges-reversed-clarification-20053280.htm",
       "bankCategories": [
-        "PSU/Govt"
+        "HDFC"
       ]
     }
   ],
@@ -103,27 +103,27 @@
       "id": "huddle_2026-12-12_342d96",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Sat, 12 Dec, 2026, 12:47 pm IST",
+      "updatedLabel": "Sat, 12 Dec, 2026, 01:15 pm IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 12 Dec, 2026, 12:47 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 12 Dec, 2026, 12:47 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?\" (Livemint — Money & Personal Finance) — The RBI’s 50-basis-point repo rate hike may lead banks to raise fixed deposit rates, but not immediately.\n\n2) *Competitor Counter:* Peer Counter: \"New NFO alert! DSP Mutual Fund launches DSP Contra Fund—Check offer period, minimum investment, benchmark, other details\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Zero forex markup to flight discounts: Credit card travel benefits to check before booking your next holiday\"; (2) Flag RBI update \"Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Tip of the Day: Group health insurance vs individual health insurance: Why your office cover may not be enough\" — Employer health insurance is useful, but it disappears when you leave your job.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 12 Dec, 2026, 01:15 pm IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 12 Dec, 2026, 01:15 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?\" (Livemint — Money & Personal Finance) — The RBI’s 50-basis-point repo rate hike may lead banks to raise fixed deposit rates, but not immediately.\n\n2) *Competitor Counter:* Peer Counter: \"New NFO alert! DSP Mutual Fund launches DSP Contra Fund—Check offer period, minimum investment, benchmark, other details\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Zero forex markup to flight discounts: Credit card travel benefits to check before booking your next holiday\"; (2) Flag RBI update \"Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Tip of the Day: Group health insurance vs individual health insurance: Why your office cover may not be enough\" — Employer health insurance is useful, but it disappears when you leave your job.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
       "id": "hdfc_note_2026-12-12_43b3d9",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Sat, 12 Dec, 2026, 12:47 pm IST",
+      "updatedLabel": "Sat, 12 Dec, 2026, 01:15 pm IST",
       "title": "Desk Note: Bank holiday today: Are SBI, HDFC branches closed today for second S…",
-      "reason": "Direct HDFC Bank update auto-synced (Sat, 12 Dec, 2026, 12:47 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "reason": "Direct HDFC Bank update auto-synced (Sat, 12 Dec, 2026, 01:15 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
       "body": "*Team Desk Note — HDFC Bank Update (2026-12-12)*\nTopic: Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar\n\n• Bank holiday today, 12 December 2026: Lenders, including the State Bank of India and HDFC Bank, will be closed in Shillong.\n• Notably, all public and private sector banks pan India will be closed on 12-13 December for second Saturday and Sunday holidays, respectively.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
       "id": "rbi_alert_2026-12-12_43b3d9",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Sat, 12 Dec, 2026, 12:47 pm IST",
+      "updatedLabel": "Sat, 12 Dec, 2026, 01:15 pm IST",
       "title": "Compliance Alert: Bank holiday today: Are SBI, HDFC branches closed today for se…",
-      "reason": "Official RBI / regulatory directive auto-synced (Sat, 12 Dec, 2026, 12:47 pm IST) — review & approve to brief branch operations staff.",
+      "reason": "Official RBI / regulatory directive auto-synced (Sat, 12 Dec, 2026, 01:15 pm IST) — review & approve to brief branch operations staff.",
       "body": "*RBI Regulatory Watch (2026-12-12)*\nBank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar\n\n• Bank holiday today, 12 December 2026: Lenders, including the State Bank of India and HDFC Bank, will be closed in Shillong.\n• Notably, all public and private sector banks pan India will be closed on 12-13 December for second Saturday and Sunday holidays, respectively.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html"
     }
   ],
@@ -136,7 +136,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_34",
+          "id": "mint_money_22",
           "headline": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
           "keyPoints": [
             "Bank holiday today, 12 December 2026: Lenders, including the State Bank of India and HDFC Bank, will be closed in Shillong.",
@@ -163,7 +163,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_11",
+          "id": "bl_money_34",
           "headline": "Legal experts flag RBI’s proposed trust norms for NBFCs as regulatory overreach",
           "keyPoints": [
             "The provision forms part of the RBI’s draft NBFC-Acquisition of Shareholding or Control Amendment Directions, 2026.",
@@ -188,7 +188,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_38",
+          "id": "mint_money_26",
           "headline": "Debt mutual funds in 2027: What higher interest rates and bond yields mean for investors and where they can invest now",
           "keyPoints": [
             "The central bank has raised the policy repo rate by 50 basis points to 6% to tackle persistent inflation, and the tightening cycle may not be over yet.",
@@ -214,7 +214,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_13",
+          "id": "bl_money_36",
           "headline": "Grievance redress: Banks to introduce “applicable timeline”, Complaint Management System",
           "keyPoints": [
             "The requirements are part in the Draft Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Seventh Amendment Directions, 2026.",
@@ -239,7 +239,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_30",
+          "id": "mint_money_18",
           "headline": "You may soon find it easier to raise, track and escalate complaints with banks as RBI proposes five key changes",
           "keyPoints": [
             "The RBI has proposed stricter rules for banks to handle customer complaints, including a 30-day resolution timeline where no specific deadline exists.",
@@ -264,7 +264,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_finance_24",
+          "id": "cnbc_finance_1",
           "headline": "Indian banks' tech budgets will have to swell significantly",
           "keyPoints": [
             "Banks are leading the spending surge, but new rules like the Reserve Bank of India guidelines on model risk management could add another layer of compliance costs.",
@@ -299,7 +299,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "mint_money_37",
+          "id": "mint_money_25",
           "headline": "FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?",
           "keyPoints": [
             "The RBI’s 50-basis-point repo rate hike may lead banks to raise fixed deposit rates, but not immediately.",
@@ -349,7 +349,32 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_5",
+          "id": "bs_finance_4",
+          "headline": "FD interest rates up to 8.25%: 15 banks offering the highest returns",
+          "keyPoints": [
+            "15 banks offer FD interest rates of up to 8.25% on deposits below Rs 3 crore.",
+            "Federal Bank: The revised rupee term deposit rates, effective December 8, offer general customers, including NRIs, up to 7.15%."
+          ],
+          "summary": "15 banks offer FD interest rates of up to 8.25% on deposits below Rs 3 crore.",
+          "branchImpact": "Rate-Cycle Advisory: Prep RMs to advise FD customers on laddering/tenure strategy and guide home-loan borrowers on EMI/tenure impact.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/fd-interest-rates-up-to-8-25-15-banks-offering-the-highest-returns-126121100734_1.html",
+          "publishedAt": "2026-12-11T12:59:48.000Z",
+          "publishedIst": "11 Dec, 06:29 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 8",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_16",
           "headline": "MCX gold, silver prices decline for another session; what explains the fall",
           "keyPoints": [
             "MCX February 2027 gold futures fell 1.62% to ₹1.26 lakh per 10 grams, while March 2027 silver futures declined 2.80% to ₹1.51 lakh per kg.",
@@ -374,32 +399,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_29",
-          "headline": "FD interest rates: 15 banks offering up to 8.25%; compare returns across 1, 3, 5 and 10-year deposits in December 2026",
-          "keyPoints": [
-            "As per data compiled by Paisabazaar as of 9 December 2026, Suryoday Small Finance Bank offers the highest rate.",
-            "Meanwhile, it is also essential to note that several banks have revised their FD rates following the Reserve Bank of India's (RBI) 4 December monetary policy decisio…"
-          ],
-          "summary": "As per data compiled by Paisabazaar as of 9 December 2026, Suryoday Small Finance Bank offers the highest rate.",
-          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/fd-interest-rates-15-banks-offering-up-to-8-25-compare-returns-across-1-3-5-and-10-year-deposits-in-december-2026-11797058195293.html",
-          "publishedAt": "2026-12-12T07:03:01.000Z",
-          "publishedIst": "12 Dec, 12:33 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_32",
+          "id": "mint_money_20",
           "headline": "₹75 lakh retirement corpus: How to split your money across SCSS, MIS and bank FDs for regular income: Experts explain",
           "keyPoints": [
             "A ₹75 lakh retirement corpus can generate regular income through SCSS, Post Office MIS and senior citizen fixed deposits.",
@@ -424,7 +424,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_44",
+          "id": "mint_money_30",
           "headline": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator",
           "keyPoints": [
             "Women depositors are eligible for an additional benefit of 5 bps, or 0.05 per cent.",
@@ -459,7 +459,7 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "cnbc_pf_4",
+          "id": "cnbc_pf_15",
           "headline": "Zero forex markup to flight discounts: Credit card travel benefits to check before booking your next holiday",
           "keyPoints": [
             "However, these benefits vary across cards, and travellers need to check the applicable conditions before using them.",
@@ -486,7 +486,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_47",
+          "id": "mint_money_33",
           "headline": "New NFO alert! DSP Mutual Fund launches DSP Contra Fund—Check offer period, minimum investment, benchmark, other details",
           "keyPoints": [
             "DSP Contra Fund: Key highlightsOffer period: The New Fund Offer (NFO) opened today, on 11 December and closes on 24 December 2026.",
@@ -521,7 +521,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "cnbc_pf_3",
+          "id": "cnbc_pf_14",
           "headline": "Tip of the Day: Group health insurance vs individual health insurance: Why your office cover may not be enough",
           "keyPoints": [
             "Employer health insurance is useful, but it disappears when you leave your job.",
@@ -556,7 +556,57 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "ndtv_profit_25",
+          "id": "cnbc_pf_12",
+          "headline": "HDFC Bank customers get duplicate transaction alerts: Bank answers key questions",
+          "keyPoints": [
+            "Responding to CNBC-TV18, HDFC Bank confirmed that no money had been incorrectly debited from customers' accounts.",
+            "It said the issue was limited to duplicate notifications for transactions carried out in November and that only some customers, not all."
+          ],
+          "summary": "Responding to CNBC-TV18, HDFC Bank confirmed that no money had been incorrectly debited from customers' accounts.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "HDFC"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/market/hdfc-bank-duplicate-transaction-alerts-november-2026-technical-glitch-debit-replacement-card-charges-reversed-clarification-20053280.htm",
+          "publishedAt": "2026-12-12T07:39:21.000Z",
+          "publishedIst": "12 Dec, 01:09 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_17",
+          "headline": "HDFC Bank customers receive duplicate debit alerts for November transactions; bank clarifies it was technical error",
+          "keyPoints": [
+            "While the bank asked customers to ignore the notifications, several users reported panic and raised concerns over the inconvenience.",
+            "The clarification prompted some customers to raise concerns about the panic caused by the duplicate alerts and the steps they took in response."
+          ],
+          "summary": "While the bank asked customers to ignore the notifications, several users reported panic and raised concerns over the inconvenience.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "HDFC"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/hdfc-bank-customers-receive-duplicate-debit-alerts-for-november-transactions-bank-clarifies-it-was-technical-error-11797059011903.html",
+          "publishedAt": "2026-12-12T07:36:06.000Z",
+          "publishedIst": "12 Dec, 01:06 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_46",
           "headline": "PM Surya Ghar Yojana: How Households Can Get Up To Rs 78,000 In Solar Subsidy",
           "keyPoints": [
             "The subsidy is released through direct bank transfer after the submitted information has cleared the verification process."
@@ -580,7 +630,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_26",
+          "id": "ndtv_profit_47",
           "headline": "Closed 30-Year Loan In 3 Years, Then Got Laid Off: Reddit User Shares How He Navigates Job Loss",
           "keyPoints": [
             "The Reddit user explained that he chose to prioritise repaying his home loan due to job insecurity and even paused his investments to do so."
@@ -604,7 +654,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_35",
+          "id": "mint_money_23",
           "headline": "Retire at 50, 55 or 60? EPFO explains when your PF account becomes inoperative and stops earning interest on savings",
           "keyPoints": [
             "EPFO has explained the rules governing inoperative PF accounts and how an employee's retirement age affects the interest earned on their accumulated savings.",
@@ -629,7 +679,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_global_28",
+          "id": "cnbc_global_48",
           "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
           "keyPoints": [
             "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
@@ -652,56 +702,6 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_36",
-          "headline": "Retired Air Force Sergeant to get higher pension after AFT resolves 48-year-old rank discrepancy",
-          "keyPoints": [
-            "The Armed Forces Tribunal (AFT) has directed the Principal Controller of Defence Accounts (Pensions) to award a higher pension to an Indian Air Force veteran who had…",
-            "The Air Force department acknowledged the request, stating that he was eligible for a revised pension based on the rank of Sergeant, with effect from January 2006."
-          ],
-          "summary": "The Armed Forces Tribunal (AFT) has directed the Principal Controller of Defence Accounts (Pensions) to award a higher pension to an Indian Air Force veteran who had…",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
-          "publishedAt": "2026-12-11T17:38:11.000Z",
-          "publishedIst": "11 Dec, 11:08 pm",
-          "withinStrict24h": true,
-          "effectiveTag": "w.e.f. Jan 20",
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_41",
-          "headline": "Canara Robeco Infrastructure Fund turns ₹10,000 monthly SIP into ₹1.31 crore in 21 years: Returns, risks explained",
-          "keyPoints": [
-            "However, its one-year SIP return was negative 11.41%.",
-            "The fund's Regular Plan delivered an annualised SIP return of 13.83% since its inception on December 2, 2005, according to its October 2026 factsheet."
-          ],
-          "summary": "However, its one-year SIP return was negative 11.41%.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/canara-robeco-infrastructure-fund-turns-10-000-monthly-sip-into-1-31-crore-in-21-years-returns-risks-explained-11797000906900.html",
-          "publishedAt": "2026-12-11T15:03:12.000Z",
-          "publishedIst": "11 Dec, 08:33 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -709,7 +709,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_46",
+      "id": "mint_money_32",
       "headline": "OYO parent Oravel Stays IPO and Atomberg Technologies IPO: Which mutual fund schemes received shares in anchor book?",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/oyo-parent-oravel-stays-ipo-and-atomberg-technologies-ipo-which-mutual-fund-schemes-received-shares-in-anchor-book-11796977205522.html",
@@ -720,18 +720,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "ndtv_profit_27",
-      "headline": "Rs 50 Lakh Home Loan: How Much Interest Can You Save Through Prepayments?",
-      "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/personal-finance/emi-equated-monthly-instalment-rs-50-lakh-home-loan-how-much-interest-can-you-save-through-prepayments-12439805#publisher=newsstand",
-      "publishedIst": "12 Dec, 10:00 am",
-      "sectionId": "rbi_regulatory",
-      "sectionTitle": "RBI & Regulatory",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_31",
+      "id": "mint_money_19",
       "headline": "Gold prices rebound but can momentum last? Here's what factors can impact rates and investors should keep in mind",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/gold-prices-rebound-can-momentum-last-what-investors-should-keep-in-mind-factors-impact-rates-oil-bonds-yields-inflation-11797042831830.html",
@@ -742,29 +731,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_39",
-      "headline": "Pradhan Mantri Viksit Bharat Rozgar Yojana: First time EPFO members to receive ₹15,000, check eligibility, how to claim",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/pradhan-mantri-viksit-bharat-rozgar-yojana-first-time-epfo-members-to-receive-15-000-check-eligibility-how-to-claim-11797003930599.html",
-      "publishedIst": "11 Dec, 09:23 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_40",
-      "headline": "PPF, Sukanya accounts: What income data of investors will CBDT share with DEA and why is govt reviewing it?",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/ppf-sukanya-accounts-what-income-data-of-investors-will-cbdt-share-with-dea-and-why-is-govt-reviewing-it-11797000880447.html",
-      "publishedIst": "11 Dec, 09:19 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_42",
+      "id": "mint_money_28",
       "headline": "Post Office MIS: Can you earn ₹10,000 every month? Check the maximum monthly income on a ₹15 lakh investment",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/post-office-mis-can-you-earn-10-000-every-month-check-the-maximum-monthly-income-on-a-15-lakh-investment-11796996761266.html",
@@ -775,7 +742,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "cnbc_pf_1",
+      "id": "cnbc_pf_13",
       "headline": "SIP vs PPF: Which gives better returns on ₹1,00,000 annual investment over 15 years?",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/sip-vs-ppf-which-gives-better-returns-on-rs-100000-annual-investment-over-15-years-20053059.htm",
@@ -786,7 +753,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_45",
+      "id": "mint_money_31",
       "headline": "Employee salary arrears and PF dues: Can retired workers claim interest on decades-old payments? What Supreme Court said",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/employee-salary-arrears-and-pf-dues-can-retired-workers-claim-interest-on-decades-old-payments-what-supreme-court-said-11796984608783.html",
@@ -805,8 +772,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 20,
-      "ms": 1372
+      "verified24h": 17,
+      "ms": 864
     },
     {
       "id": "bl_money",
@@ -815,38 +782,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 13,
-      "ms": 930
-    },
-    {
-      "id": "cnbc_pf",
-      "name": "CNBC-TV18 — Personal Finance & Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 7,
-      "ms": 826
-    },
-    {
-      "id": "cnbc_econ",
-      "name": "CNBC-TV18 — Economy & RBI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 3,
-      "ms": 923
-    },
-    {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 20,
-      "verified24h": 3,
-      "ms": 1120
+      "verified24h": 12,
+      "ms": 903
     },
     {
       "id": "bs_finance",
@@ -855,8 +792,38 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 3,
-      "ms": 1698
+      "verified24h": 6,
+      "ms": 723
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 5,
+      "ms": 866
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 4,
+      "ms": 825
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 2,
+      "ms": 971
     },
     {
       "id": "cnbc_finance",
@@ -866,7 +833,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 1,
-      "ms": 977
+      "ms": 722
     },
     {
       "id": "cnbc_global",
@@ -876,7 +843,7 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 1,
-      "ms": 1214
+      "ms": 982
     },
     {
       "id": "bs_banking",
@@ -886,7 +853,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 1,
-      "ms": 1826
+      "ms": 1460
     },
     {
       "id": "rbi_press",
@@ -896,17 +863,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 183
-    },
-    {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 0,
-      "ms": 466
+      "ms": 145
     },
     {
       "id": "rbi_notifications",
@@ -916,17 +873,17 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 807
+      "ms": 145
     },
     {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
-      "tier": "Official Regulator",
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 30,
+      "fetched": 50,
       "verified24h": 0,
-      "ms": 1112
+      "ms": 437
     },
     {
       "id": "mint_economy",
@@ -936,7 +893,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1213
+      "ms": 837
     },
     {
       "id": "mint_insurance",
@@ -946,7 +903,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1332
+      "ms": 865
     },
     {
       "id": "mc_business",
@@ -956,7 +913,17 @@
       "httpStatus": 200,
       "fetched": 15,
       "verified24h": 0,
-      "ms": 1387
+      "ms": 1136
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1552
     },
     {
       "id": "bs_insurance",
@@ -966,7 +933,7 @@
       "httpStatus": 200,
       "fetched": 16,
       "verified24h": 0,
-      "ms": 1830
+      "ms": 1648
     },
     {
       "id": "pib_india",
@@ -976,7 +943,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 2833
+      "ms": 1806
     }
   ]
 }
