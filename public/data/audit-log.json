@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1797124079048_huvx",
+    "timestampUtc": "2026-12-13T01:07:59.048Z",
+    "timestampIst": "13 Dec, 06:37 am IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-13: Kept 19 crisp net-new signals (~7 min read), suppressed 4 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1797061519684_7vsv",
     "timestampUtc": "2026-12-12T07:45:19.684Z",
     "timestampIst": "12 Dec, 01:15 pm IST",
@@ -709,14 +718,5 @@
     "department": "Huddle & Communications Desk",
     "status": "OK",
     "detail": "Prompt: \"Write a short morning huddle note on RBI ATM fee cap\" → matched 5 verified 24h items + queued approval draft."
-  },
-  {
-    "id": "log_1795889726320_pfyy",
-    "timestampUtc": "2026-11-28T18:15:26.320Z",
-    "timestampIst": "28 Nov, 11:45 pm IST",
-    "action": "COMMAND_QUERY",
-    "department": "Huddle & Communications Desk",
-    "status": "OK",
-    "detail": "Prompt: \"Draft a WhatsApp update for my team on HDFC UPI SMS rule\" → matched 5 verified 24h items + queued approval draft."
   }
 ]
