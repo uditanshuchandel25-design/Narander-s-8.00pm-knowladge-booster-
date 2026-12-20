@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-20",
-  "editionLabel": "Sun, 20 Dec, 2026, 08:43 pm IST",
+  "editionDate": "2026-12-21",
+  "editionLabel": "Mon, 21 Dec, 2026, 12:10 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-20T15:13:45.000Z",
+  "generatedAtUtc": "2026-12-20T18:40:02.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,22 +12,22 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 19,
-    "suppressedNoise": 2,
-    "timeSavedMinutes": 2,
-    "skippedHttpFetches": 2
+    "keptSignals": 16,
+    "suppressedNoise": 5,
+    "timeSavedMinutes": 3,
+    "skippedHttpFetches": 5
   },
   "stats": {
-    "totalItems": 19,
-    "suppressedCount": 2,
-    "estimatedReadMinutes": 7,
+    "totalItems": 16,
+    "suppressedCount": 5,
+    "estimatedReadMinutes": 6,
     "feedsOnline": 18,
     "feedsTotal": 18,
-    "highPriorityCount": 6,
+    "highPriorityCount": 4,
     "rbiCount": 6,
-    "ratesCount": 2,
-    "hdfcCount": 5,
-    "insuranceCount": 4,
+    "ratesCount": 1,
+    "hdfcCount": 3,
+    "insuranceCount": 2,
     "pendingDraftsCount": 3
   },
   "topFive": [
@@ -58,34 +58,34 @@
       ]
     },
     {
-      "text": "A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests",
-      "takeaway": "US stocks fell sharply during the fourth quarter of 2026 due to various factors such as Federal Reserve interest rate hikes, elevated inflation.",
+      "text": "Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to",
+      "takeaway": "Suryoday Small Finance Bank is offering fixed deposit (FD) interest rates of up to 8.25% per annum to general citizens on five-year tenures.",
       "effectiveTag": null,
       "section": "interest_rates",
-      "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/markets/a-1929-warning-signal-appears-on-wall-street-heres-what-history-suggests-12490636#publisher=newsstand",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/suryoday-small-finance-bank-fd-rates-earn-up-to-8-25-on-5-year-deposits-here-s-how-much-1-lakh-grows-to-11797763360188.html",
       "bankCategories": [
-        "International"
+        "Semi-Govt"
       ]
     },
     {
-      "text": "Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit",
-      "takeaway": "Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF.",
+      "text": "IRDAI set to release guidelines for Public Insurance Registry",
+      "takeaway": "In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders.",
       "effectiveTag": null,
       "section": "insurance",
-      "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-sail-suzlon-hdfc-life-tech-mahindra-mrf-and-bharat-dynamics-ask-profit-12484807#publisher=newsstand",
+      "source": "The Hindu BusinessLine — Money & Banking",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-set-to-release-guidelines-for-public-insurance-registry/article71837817.ece",
       "bankCategories": [
-        "HDFC"
+        "PSU/Govt"
       ]
     },
     {
-      "text": "Banks step up CD borrowings despite rising costs as liquidity tightens",
-      "takeaway": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY.",
+      "text": "DFS secretary asks banks to improve customer service at inclusion camps",
+      "takeaway": "DFS Secretary Sanjay Lohiya urged banks to prioritise customer service, resolve grievances and ensure rural customers do not have to make repeated visits to bank bra…",
       "effectiveTag": null,
       "section": "finance_macro",
       "source": "Business Standard — Finance",
-      "url": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
+      "url": "https://www.business-standard.com/finance/news/dfs-secretary-asks-banks-to-improve-customer-service-at-inclusion-camps-126122000529_1.html",
       "bankCategories": [
         "PSU/Govt"
       ]
@@ -93,38 +93,38 @@
   ],
   "morningHuddle": {
     "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
-    "salesHook": "Rate Pitch: \"A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests\" (NDTV Profit — Markets & Banking) — US stocks fell sharply during the fourth quarter of 2026 due to various factors such as Federal Reserve interest rate hikes, elevated inflation.",
-    "competitorCounter": "If clients cite peer rates (\"A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.",
+    "salesHook": "Rate Pitch: \"Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to\" (Livemint — Money & Personal Finance) — Suryoday Small Finance Bank is offering fixed deposit (FD) interest rates of up to 8.25% per annum to general citizens on five-year tenures.",
+    "competitorCounter": "If clients cite peer rates (\"Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.",
     "opsAlert": "Frontline Policy + Compliance: (1) Brief every PB/Teller on \"UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions\"; (2) Flag RBI update \"Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\" for strict counter & audit discipline.",
-    "tppFocus": "Insurance Desk (Life): \"Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit\" — Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF."
+    "tppFocus": "Insurance Desk (IRDAI / All): \"IRDAI set to release guidelines for Public Insurance Registry\" — In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders."
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-12-20_335df0",
+      "id": "huddle_2026-12-21_8acf32",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Sun, 20 Dec, 2026, 08:43 pm IST",
+      "updatedLabel": "Mon, 21 Dec, 2026, 12:10 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sun, 20 Dec, 2026, 08:43 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sun, 20 Dec, 2026, 08:43 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests\" (NDTV Profit — Markets & Banking) — US stocks fell sharply during the fourth quarter of 2026 due to various factors such as Federal Reserve interest rate hikes, elevated inflation.\n\n2) *Competitor Counter:* If clients cite peer rates (\"A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions\"; (2) Flag RBI update \"Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Life): \"Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit\" — Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Mon, 21 Dec, 2026, 12:10 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Mon, 21 Dec, 2026, 12:10 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to\" (Livemint — Money & Personal Finance) — Suryoday Small Finance Bank is offering fixed deposit (FD) interest rates of up to 8.25% per annum to general citizens on five-year tenures.\n\n2) *Competitor Counter:* If clients cite peer rates (\"Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions\"; (2) Flag RBI update \"Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"IRDAI set to release guidelines for Public Insurance Registry\" — In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
-      "id": "hdfc_note_2026-12-20_be8144",
+      "id": "hdfc_note_2026-12-21_be8144",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Sun, 20 Dec, 2026, 08:43 pm IST",
+      "updatedLabel": "Mon, 21 Dec, 2026, 12:10 am IST",
       "title": "Desk Note: Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top…",
-      "reason": "Direct HDFC Bank update auto-synced (Sun, 20 Dec, 2026, 08:43 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
-      "body": "*Team Desk Note — HDFC Bank Update (2026-12-20)*\nTopic: Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\n\n• While small finance banks continue to hold the top spots with rates above 8.50%, large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank.\n• Fixed deposit (FD) returns for senior citizens have climbed as high as 8.70% per annum after the Reserve Bank of India (RBI) raised the repo rate by 50 basis points…\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
+      "reason": "Direct HDFC Bank update auto-synced (Mon, 21 Dec, 2026, 12:10 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-21)*\nTopic: Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\n\n• While small finance banks continue to hold the top spots with rates above 8.50%, large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank.\n• Fixed deposit (FD) returns for senior citizens have climbed as high as 8.70% per annum after the Reserve Bank of India (RBI) raised the repo rate by 50 basis points…\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
-      "id": "rbi_alert_2026-12-20_be8144",
+      "id": "rbi_alert_2026-12-21_be8144",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Sun, 20 Dec, 2026, 08:43 pm IST",
+      "updatedLabel": "Mon, 21 Dec, 2026, 12:10 am IST",
       "title": "Compliance Alert: Senior citizen FD rates up to 8.70% after RBI repo hike: Compa…",
-      "reason": "Official RBI / regulatory directive auto-synced (Sun, 20 Dec, 2026, 08:43 pm IST) — review & approve to brief branch operations staff.",
-      "body": "*RBI Regulatory Watch (2026-12-20)*\nSenior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\n\n• While small finance banks continue to hold the top spots with rates above 8.50%, large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank.\n• Fixed deposit (FD) returns for senior citizens have climbed as high as 8.70% per annum after the Reserve Bank of India (RBI) raised the repo rate by 50 basis points…\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-up-to-8-70-after-rbi-repo-hike-compare-top-20-banks-including-sbi-hdfc-and-ujjivan-11797767374592.html"
+      "reason": "Official RBI / regulatory directive auto-synced (Mon, 21 Dec, 2026, 12:10 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-21)*\nSenior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan\n\n• While small finance banks continue to hold the top spots with rates above 8.50%, large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank.\n• Fixed deposit (FD) returns for senior citizens have climbed as high as 8.70% per annum after the Reserve Bank of India (RBI) raised the repo rate by 50 basis points…\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-up-to-8-70-after-rbi-repo-hike-compare-top-20-banks-including-sbi-hdfc-and-ujjivan-11797767374592.html"
     }
   ],
   "sections": [
@@ -136,7 +136,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_18",
+          "id": "mint_money_9",
           "headline": "Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
           "keyPoints": [
             "While small finance banks continue to hold the top spots with rates above 8.50%, large private and public sector lenders, including SBI, HDFC Bank, ICICI Bank.",
@@ -164,7 +164,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_25",
+          "id": "mint_money_16",
           "headline": "Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar",
           "keyPoints": [
             "The central bank's official holiday calendar for December 2026 lists 17 days of holidays across states, on occasion of various national, regional.",
@@ -191,7 +191,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_4",
+          "id": "rbi_press_1",
           "headline": "171 st Special SLBC Meeting for the State of Rajasthan",
           "keyPoints": [
             "During the proceedings, Governor emphasised that SLBC deliberations should be guided by public interest.",
@@ -211,13 +211,13 @@
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
           "publishedAt": "2026-12-19T17:25:00.000Z",
           "publishedIst": "19 Dec, 10:55 pm",
-          "withinStrict24h": true,
+          "withinStrict24h": false,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_5",
+          "id": "bl_money_18",
           "headline": "SBI Chief Setty tells public to be vigilant on increasing cyber fraud",
           "keyPoints": [
             "C Sreenivasulu Setty advises timely Re-KYC and enrolment in social security schemes.",
@@ -242,32 +242,32 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_35",
-          "headline": "RBI governor flags need to reach people outside formal financial system",
+          "id": "bl_money_17",
+          "headline": "Bank of Maharashtra cyber fraud exposes gaps in OTP, transaction approval systems",
           "keyPoints": [
-            "RBI Governor Sanjay Malhotra says financial inclusion efforts should focus on people without bank accounts or access to insurance, pension, KCC and MSME schemes.",
-            "He also underlined the need for empathy in the dealings of banks with their customers, the central bank said in a statement."
+            "The incident resulted in 1,113 transactions involving ₹92.54 crore being routed to beneficiary accounts across 57 banks.",
+            "Pune Police Commissioner Amitesh Kumar on Saturday said around ₹3.5 crore was siphoned off from the BCCI-linked account."
           ],
-          "summary": "RBI Governor Sanjay Malhotra says financial inclusion efforts should focus on people without bank accounts or access to insurance, pension, KCC and MSME schemes.",
-          "branchImpact": "RBI is closely reviewing MSME credit flow—prioritize Panchkula Industrial Area working-capital & CGTMSE files.",
+          "summary": "The incident resulted in 1,113 transactions involving ₹92.54 crore being routed to beneficiary accounts across 57 banks.",
+          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
           "section": "rbi_regulatory",
           "bankCategories": [
             "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "MEDIUM",
-          "source": "Business Standard — Finance",
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/news/rbi-governor-flags-need-to-reach-people-outside-formal-financial-system-126121900775_1.html",
-          "publishedAt": "2026-12-19T14:22:51.000Z",
-          "publishedIst": "19 Dec, 07:52 pm",
-          "withinStrict24h": false,
+          "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-cyber-fraud-exposes-gaps-in-otp-transaction-approval-systems/article71837799.ece",
+          "publishedAt": "2026-12-20T15:34:35.000Z",
+          "publishedIst": "20 Dec, 09:04 pm",
+          "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_6",
+          "id": "bl_money_19",
           "headline": "Cybersecurity incident at Bank of Maharashtra: ₹92.5 cr alleged siphoned off from 2 large a/cs",
           "keyPoints": [
             "An FIR was subsequently registered by the Pune Cyber Crime Cell, and a special team of 200 police personnel, including cyber specialists."
@@ -301,31 +301,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "ndtv_profit_31",
-          "headline": "A 1929 Warning Signal Appears On Wall Street: Here's What History Suggests",
-          "keyPoints": [
-            "US stocks fell sharply during the fourth quarter of 2026 due to various factors such as Federal Reserve interest rate hikes, elevated inflation."
-          ],
-          "summary": "US stocks fell sharply during the fourth quarter of 2026 due to various factors such as Federal Reserve interest rate hikes, elevated inflation.",
-          "branchImpact": "Global central bank moves impact forex & FCNR/NRE deposit conversations with Tricity NRI families.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "International"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "NDTV Profit — Markets & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/markets/a-1929-warning-signal-appears-on-wall-street-heres-what-history-suggests-12490636#publisher=newsstand",
-          "publishedAt": "2026-12-20T12:31:58.000Z",
-          "publishedIst": "20 Dec, 06:01 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_19",
+          "id": "mint_money_10",
           "headline": "Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to",
           "keyPoints": [
             "Suryoday Small Finance Bank is offering fixed deposit (FD) interest rates of up to 8.25% per annum to general citizens on five-year tenures.",
@@ -360,7 +336,7 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "mint_money_20",
+          "id": "mint_money_11",
           "headline": "UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions",
           "keyPoints": [
             "HDFC Bank, ICICI Bank and Airtel Payments Bank are changing SMS alert rules for small-value transactions from January 2027.",
@@ -396,57 +372,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "ndtv_profit_30",
-          "headline": "Buy, Sell Or Hold: SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF And Bharat Dynamics — Ask Profit",
-          "keyPoints": [
-            "Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF."
-          ],
-          "summary": "Market experts shared their insights on fundamentals and technical levels for key stocks like SAIL, Suzlon, HDFC Life, Tech Mahindra, MRF.",
-          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
-          "section": "insurance",
-          "bankCategories": [
-            "HDFC"
-          ],
-          "insuranceType": "Life",
-          "priority": "HIGH",
-          "source": "NDTV Profit — Markets & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-sail-suzlon-hdfc-life-tech-mahindra-mrf-and-bharat-dynamics-ask-profit-12484807#publisher=newsstand",
-          "publishedAt": "2026-12-20T14:30:01.000Z",
-          "publishedIst": "20 Dec, 08:00 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_27",
-          "headline": "Top 5 flexi-cap mutual funds reshuffle portfolios in November 2026: What they bought and sold",
-          "keyPoints": [
-            "HDFC Flexi Cap Fund delivered the highest five-year return of 18.36%, followed by ICICI Prudential Flexi Cap Fund at 15.49%.",
-            "Some of India's largest flexi-cap mutual funds made significant portfolio adjustments in November 2026, adding new companies."
-          ],
-          "summary": "HDFC Flexi Cap Fund delivered the highest five-year return of 18.36%, followed by ICICI Prudential Flexi Cap Fund at 15.49%.",
-          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
-          "section": "insurance",
-          "bankCategories": [
-            "HDFC",
-            "Private"
-          ],
-          "insuranceType": "Life",
-          "priority": "HIGH",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/top-5-flexi-cap-mutual-funds-reshuffle-portfolios-in-november-2026-what-they-bought-and-sold-11797690870694.html",
-          "publishedAt": "2026-12-19T14:54:45.000Z",
-          "publishedIst": "19 Dec, 08:24 pm",
-          "withinStrict24h": false,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_7",
+          "id": "bl_money_20",
           "headline": "IRDAI set to release guidelines for Public Insurance Registry",
           "keyPoints": [
             "In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders.",
@@ -471,7 +397,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_8",
+          "id": "bl_money_21",
           "headline": "Consumer forum settles ₹9.78 lakh health claim after 12 years; policyholder dies awaiting relief",
           "keyPoints": [
             "Commission orders IFFCO Tokyo General Insurance to pay ₹9,78,410 with 9% interest from December 4, 2014, plus ₹50,000 compensation for mental agony.",
@@ -506,32 +432,7 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "bs_finance_32",
-          "headline": "Banks step up CD borrowings despite rising costs as liquidity tightens",
-          "keyPoints": [
-            "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY.",
-            "At 8.32 per cent, the rate is 232 basis points (bps) above the policy repo rate of 6 per cent."
-          ],
-          "summary": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Business Standard — Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
-          "publishedAt": "2026-12-20T12:44:53.000Z",
-          "publishedIst": "20 Dec, 06:14 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bs_finance_33",
+          "id": "bs_finance_5",
           "headline": "DFS secretary asks banks to improve customer service at inclusion camps",
           "keyPoints": [
             "DFS Secretary Sanjay Lohiya urged banks to prioritise customer service, resolve grievances and ensure rural customers do not have to make repeated visits to bank bra…",
@@ -556,7 +457,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_9",
+          "id": "bl_money_22",
           "headline": "Mutual funds add ₹8.65 lakh cr in 2026, eye ₹100 lakh cr AUM in next year",
           "keyPoints": [
             "The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies…",
@@ -581,7 +482,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_11",
+          "id": "bl_money_23",
           "headline": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
           "keyPoints": [
             "Pune Cyber fraudsters allegedly siphoned off Rs 92 crore from Bank of Maharashtra by exploiting vulnerabilities in its online banking system.",
@@ -606,7 +507,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_21",
+          "id": "mint_money_12",
           "headline": "Keralam govt sanctions ₹1,092 crore for December welfare pension, to start disbursals from Monday — All we know",
           "keyPoints": [
             "The state has also approved ₹27.49 crore to clear five months of incentives owed to pension distributors.",
@@ -631,7 +532,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_13",
+          "id": "bl_money_25",
           "headline": "PSBs' profit set to top ₹2 lakh crore in FY27 on record earnings, cleaner balance sheets",
           "keyPoints": [
             "The 12 public sector banks posted a combined net profit of ₹1.10 lakh crore in the first half of FY27.",
@@ -654,12 +555,70 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
+        },
+        {
+          "id": "et_banking_2",
+          "headline": "BlackRock sees opportunities beyond AI buildout as electrification gains momentum",
+          "keyPoints": [
+            "Markets have priced in much planned spending, but AI demand and its economic returns remain uncertain.",
+            "Hyperscaler spending estimates through 2030 nearly tripled to six trillion dollars, while token use cannot measure value."
+          ],
+          "summary": "Markets have priced in much planned spending, but AI demand and its economic returns remain uncertain.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Economic Times — Banking & Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/blackrock-sees-opportunities-beyond-ai-buildout-as-electrification-gains-momentum/articleshow/136891529.cms",
+          "publishedAt": "2026-12-20T07:25:11.000Z",
+          "publishedIst": "20 Dec, 12:55 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
     }
   ],
   "suppressedItems": [
+    {
+      "id": "ndtv_profit_26",
+      "headline": "Gold Slips Nearly 2% Ahead Of Christmas Week: Is The Dip A Buying Chance Or A Warning?",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/markets/gold-slips-nearly-2-ahead-of-christmas-week-is-the-dip-a-buying-chance-or-a-warning-12491378#publisher=newsstand",
+      "publishedIst": "20 Dec, 10:22 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "ndtv_profit_27",
+      "headline": "Bank of Maharashtra Rs 92.5 Crore Cyber Heist: Is Your Account Safe? What Customers Should Know",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand",
+      "publishedIst": "20 Dec, 09:31 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_8",
+      "headline": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
+      "publishedIst": "20 Dec, 08:50 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
     {
       "id": "cnbc_finance_28",
       "headline": "RBI to conduct ₹1 trillion 28-day VRR auction on December 21 amid liquidity deficit",
@@ -672,7 +631,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "bs_finance_34",
+      "id": "bs_finance_6",
       "headline": "New tax rules, banking norms, and labour laws: What changed in 2026?",
       "source": "Business Standard — Finance",
       "url": "https://www.business-standard.com/economy/news/new-tax-rules-banking-norms-and-labour-laws-what-changed-in-2026-126121900425_1.html",
@@ -685,34 +644,24 @@
   ],
   "sourceHealth": [
     {
-      "id": "bl_money",
-      "name": "The Hindu BusinessLine — Money & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 60,
-      "verified24h": 13,
-      "ms": 1271
-    },
-    {
       "id": "mint_money",
       "name": "Livemint — Money & Personal Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 10,
-      "ms": 1307
+      "verified24h": 9,
+      "ms": 1368
     },
     {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
+      "id": "bl_money",
+      "name": "The Hindu BusinessLine — Money & Banking",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 4,
-      "ms": 2196
+      "fetched": 60,
+      "verified24h": 9,
+      "ms": 1403
     },
     {
       "id": "et_banking",
@@ -722,17 +671,17 @@
       "httpStatus": 200,
       "fetched": 50,
       "verified24h": 3,
-      "ms": 869
+      "ms": 942
     },
     {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 200,
+      "fetched": 35,
       "verified24h": 2,
-      "ms": 1324
+      "ms": 1361
     },
     {
       "id": "ndtv_profit",
@@ -742,7 +691,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 2,
-      "ms": 1434
+      "ms": 1498
     },
     {
       "id": "rbi_press",
@@ -752,7 +701,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 1,
-      "ms": 1194
+      "ms": 656
     },
     {
       "id": "cnbc_econ",
@@ -762,7 +711,17 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 1,
-      "ms": 2273
+      "ms": 1367
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 1,
+      "ms": 1552
     },
     {
       "id": "rbi_notifications",
@@ -772,27 +731,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 1296
-    },
-    {
-      "id": "bs_banking",
-      "name": "Business Standard — Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 1305
-    },
-    {
-      "id": "mint_economy",
-      "name": "Livemint — Economy & Policy",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 1326
+      "ms": 1223
     },
     {
       "id": "cnbc_pf",
@@ -802,27 +741,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 0,
-      "ms": 1412
-    },
-    {
-      "id": "cnbc_global",
-      "name": "CNBC Global — Central Banks & Intl Finance",
-      "tier": "International Trusted Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 1556
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 1640
+      "ms": 1326
     },
     {
       "id": "mint_insurance",
@@ -832,17 +751,37 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1663
+      "ms": 1466
     },
     {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 16,
+      "fetched": 35,
       "verified24h": 0,
-      "ms": 2073
+      "ms": 1482
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1653
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1744
     },
     {
       "id": "sebi_official",
@@ -852,7 +791,17 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 2102
+      "ms": 2032
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 2055
     },
     {
       "id": "pib_india",
@@ -862,7 +811,17 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 2889
+      "ms": 2089
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 2246
     }
   ]
 }
