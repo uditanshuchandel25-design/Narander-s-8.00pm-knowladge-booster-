@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-22",
-  "editionLabel": "Tue, 22 Dec, 2026, 12:24 am IST",
+  "editionLabel": "Tue, 22 Dec, 2026, 03:39 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-21T18:54:16.000Z",
+  "generatedAtUtc": "2026-12-21T22:09:14.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,22 +12,22 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 26,
-    "suppressedNoise": 7,
+    "keptSignals": 24,
+    "suppressedNoise": 8,
     "timeSavedMinutes": 5,
-    "skippedHttpFetches": 7
+    "skippedHttpFetches": 8
   },
   "stats": {
-    "totalItems": 26,
-    "suppressedCount": 7,
+    "totalItems": 24,
+    "suppressedCount": 8,
     "estimatedReadMinutes": 7,
-    "feedsOnline": 18,
+    "feedsOnline": 16,
     "feedsTotal": 18,
-    "highPriorityCount": 4,
+    "highPriorityCount": 1,
     "rbiCount": 6,
-    "ratesCount": 6,
+    "ratesCount": 5,
     "hdfcCount": 1,
-    "insuranceCount": 6,
+    "insuranceCount": 5,
     "pendingDraftsCount": 3
   },
   "topFive": [
@@ -43,46 +43,47 @@
       ]
     },
     {
-      "text": "34 th Meeting of the FSDC Sub-Committee",
-      "takeaway": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting.",
+      "text": "Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar",
+      "takeaway": "Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.",
       "effectiveTag": null,
       "section": "rbi_regulatory",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html",
       "bankCategories": [
-        "PSU/Govt",
-        "Semi-Govt"
+        "HDFC",
+        "Private",
+        "PSU/Govt"
       ]
     },
     {
-      "text": "Money Market Operations as on December 20, 2026",
-      "takeaway": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-      "effectiveTag": null,
+      "text": "PNB FD rates revised: How much interest can general and senior citizens earn now",
+      "takeaway": "Punjab National Bank updated its fixed deposit interest rates, offering up to 7% for general customers and higher for seniors starting December 18.",
+      "effectiveTag": "w.e.f. Dec 18",
       "section": "interest_rates",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/pnb-fixed-deposit-interest-rates-revised-how-much-general-senior-citizens-earn-now-20058263.htm",
       "bankCategories": [
         "PSU/Govt"
       ]
     },
     {
-      "text": "Aditya Birla SL Pension Fund launches NPS Swasthya with ₹30 lakh health cover; eligibility and benefits explained",
-      "takeaway": "Subscribers can choose four cover options and withdraw up to 25% of their contributions for eligible medical expenses.",
-      "effectiveTag": null,
+      "text": "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
+      "takeaway": "The commission also ordered the companies to restore his monthly pension to ₹1,864, from the ₹1,801 he had been receiving, and pay ₹5,000 towards litigation costs.",
+      "effectiveTag": "w.e.f. July 20",
       "section": "insurance",
       "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/aditya-birla-sl-pension-fund-launches-nps-swasthya-with-30-lakh-health-cover-eligibility-and-benefits-explained-11797871576054.html",
+      "url": "https://www.livemint.com/money/bel-retiree-gets-63-less-than-promised-pension-consumer-court-orders-sbi-life-bel-to-pay-10-years-dues-11797848944172.html",
       "bankCategories": [
-        "Semi-Govt"
+        "PSU/Govt"
       ]
     },
     {
-      "text": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-      "takeaway": "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022.",
+      "text": "Right Company, Wrong Price: What Cisco's 25-Year Wait Tells Us About The AI Stock Boom",
+      "takeaway": "While global AI capex has already surpassed the inflation-adjusted peak of the 1990s telecom boom as a share of US GDP (2.2% today versus 1% at the dot-com peak).",
       "effectiveTag": null,
       "section": "finance_macro",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/markets/right-company-wrong-price-what-ciscos-25-year-wait-tells-us-about-the-ai-stock-boom-12494916#publisher=newsstand",
       "bankCategories": [
         "PSU/Govt"
       ]
@@ -90,38 +91,38 @@
   ],
   "morningHuddle": {
     "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
-    "salesHook": "Rate Pitch: \"Money Market Operations as on December 20, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
+    "salesHook": "Rate Pitch: \"PNB FD rates revised: How much interest can general and senior citizens earn now\" (CNBC-TV18 — Personal Finance & Insurance) — Punjab National Bank updated its fixed deposit interest rates, offering up to 7% for general customers and higher for seniors starting December 18.",
     "competitorCounter": "Peer Counter: \"Tata AIA Life launches Business Cycle Fund\" (The Hindu BusinessLine — Money & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
-    "opsAlert": "Compliance Check: \"34 th Meeting of the FSDC Sub-Committee\" (RBI Press Releases) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
-    "tppFocus": "Insurance Desk (Health): \"Aditya Birla SL Pension Fund launches NPS Swasthya with ₹30 lakh health cover; eligibility and benefits explained\" — Subscribers can choose four cover options and withdraw up to 25% of their contributions for eligible medical expenses."
+    "opsAlert": "Compliance Check: \"Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
+    "tppFocus": "Insurance Desk (Life): \"BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues\" — The commission also ordered the companies to restore his monthly pension to ₹1,864, from the ₹1,801 he had been receiving, and pay ₹5,000 towards litigation costs."
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-12-22_141459",
+      "id": "huddle_2026-12-22_7fcc5a",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Tue, 22 Dec, 2026, 12:24 am IST",
+      "updatedLabel": "Tue, 22 Dec, 2026, 03:39 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Tue, 22 Dec, 2026, 12:24 am IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Tue, 22 Dec, 2026, 12:24 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Money Market Operations as on December 20, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.\n\n2) *Competitor Counter:* Peer Counter: \"Tata AIA Life launches Business Cycle Fund\" (The Hindu BusinessLine — Money & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"34 th Meeting of the FSDC Sub-Committee\" (RBI Press Releases) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Aditya Birla SL Pension Fund launches NPS Swasthya with ₹30 lakh health cover; eligibility and benefits explained\" — Subscribers can choose four cover options and withdraw up to 25% of their contributions for eligible medical expenses.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Tue, 22 Dec, 2026, 03:39 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Tue, 22 Dec, 2026, 03:39 am IST\n\n1) *Sales Hook:* Rate Pitch: \"PNB FD rates revised: How much interest can general and senior citizens earn now\" (CNBC-TV18 — Personal Finance & Insurance) — Punjab National Bank updated its fixed deposit interest rates, offering up to 7% for general customers and higher for seniors starting December 18.\n\n2) *Competitor Counter:* Peer Counter: \"Tata AIA Life launches Business Cycle Fund\" (The Hindu BusinessLine — Money & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Life): \"BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues\" — The commission also ordered the companies to restore his monthly pension to ₹1,864, from the ₹1,801 he had been receiving, and pay ₹5,000 towards litigation costs.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
       "id": "hdfc_note_2026-12-22_b448c1",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Tue, 22 Dec, 2026, 12:24 am IST",
+      "updatedLabel": "Tue, 22 Dec, 2026, 03:39 am IST",
       "title": "Desk Note: Bank holidays this week: SBI, HDFC branches to be shut on THESE four…",
-      "reason": "Direct HDFC Bank update auto-synced (Tue, 22 Dec, 2026, 12:24 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "reason": "Direct HDFC Bank update auto-synced (Tue, 22 Dec, 2026, 03:39 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
       "body": "*Team Desk Note — HDFC Bank Update (2026-12-22)*\nTopic: Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar\n\n• Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.\n• According to Reserve Bank of India's rules, all scheduled and non-scheduled banks observe listed holidays and mandatory closure on second and fourth Saturdays and ev…\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
-      "id": "rbi_alert_2026-12-22_b0e56e",
+      "id": "rbi_alert_2026-12-22_b448c1",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Tue, 22 Dec, 2026, 12:24 am IST",
-      "title": "Compliance Alert: 34 th Meeting of the FSDC Sub-Committee",
-      "reason": "Official RBI / regulatory directive auto-synced (Tue, 22 Dec, 2026, 12:24 am IST) — review & approve to brief branch operations staff.",
-      "body": "*RBI Regulatory Watch (2026-12-22)*\n34 th Meeting of the FSDC Sub-Committee\n\n• Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting.\n• The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability.\n\n*Branch Ops Check:* Brief Personal Bankers & Tellers in morning huddle; verify Re-KYC and documentation completeness before closure.\nOfficial Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+      "updatedLabel": "Tue, 22 Dec, 2026, 03:39 am IST",
+      "title": "Compliance Alert: Bank holidays this week: SBI, HDFC branches to be shut on THES…",
+      "reason": "Official RBI / regulatory directive auto-synced (Tue, 22 Dec, 2026, 03:39 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-22)*\nBank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar\n\n• Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.\n• According to Reserve Bank of India's rules, all scheduled and non-scheduled banks observe listed holidays and mandatory closure on second and fourth Saturdays and ev…\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html"
     }
   ],
   "sections": [
@@ -133,58 +134,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "rbi_press_64",
-          "headline": "34 th Meeting of the FSDC Sub-Committee",
-          "keyPoints": [
-            "Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting.",
-            "The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability."
-          ],
-          "summary": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting.",
-          "branchImpact": "Brief Personal Bankers & Tellers in morning huddle; verify Re-KYC and documentation completeness before closure.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt",
-            "Semi-Govt"
-          ],
-          "insuranceType": null,
-          "priority": "HIGH",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
-          "publishedAt": "2026-12-21T19:50:00.000Z",
-          "publishedIst": "22 Dec, 01:20 am",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Official Regulatory Update",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "rbi_press_67",
-          "headline": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-          "keyPoints": [
-            "The feedback received on the draft directions has been examined and has been suitably incorporated in the final Directions.",
-            "Some suggestions were for regulatory changes, which were outside the scope of this consolidation exercise."
-          ],
-          "summary": "The feedback received on the draft directions has been examined and has been suitably incorporated in the final Directions.",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "HIGH",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-          "publishedAt": "2026-12-21T17:40:00.000Z",
-          "publishedIst": "21 Dec, 11:10 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Official Regulatory Update",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_61",
+          "id": "mint_money_62",
           "headline": "Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar",
           "keyPoints": [
             "Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves.",
@@ -236,7 +186,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_36",
+          "id": "cnbc_pf_35",
           "headline": "Bank of Maharashtra cyber fraud: Money stolen from account? Know your refund rights",
           "keyPoints": [
             "New RBI directions effective January 1, 2027, clarify customer liability and bank compensation rules.",
@@ -284,6 +234,56 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_5",
+          "headline": "New direction mandates RBI approval for non-banks to short-sell GSecs",
+          "keyPoints": [
+            "Master directions of RBI replaced 23 circulars pertaining to secondary market transactions of government securities.",
+            "Approved entities can short sell two per cent of the standing stock of the liquid Gsec or ₹500 crore, whichever is higher."
+          ],
+          "summary": "Master directions of RBI replaced 23 circulars pertaining to secondary market transactions of government securities.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/new-direction-mandates-rbi-approval-for-non-banks-to-short-sell-gsecs/article71842350.ece",
+          "publishedAt": "2026-12-21T16:13:07.000Z",
+          "publishedIst": "21 Dec, 09:43 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_7",
+          "headline": "BharatPe secures RBI's final approval for Payment Aggregator Licences",
+          "keyPoints": [
+            "BharatPe also receives authorisation to operate as PA-Online post merger of its wholly owned subsidiary which was earlier operating as RBI Authorised PA-Online entit…",
+            "This regulatory approval empowers the financial technology leader to register new business partners, process transactions across diverse payment methods."
+          ],
+          "summary": "BharatPe also receives authorisation to operate as PA-Online post merger of its wholly owned subsidiary which was earlier operating as RBI Authorised PA-Online entit…",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/bharatpe-secures-rbis-final-approval-for-payment-aggregator-licences/article71840622.ece",
+          "publishedAt": "2026-12-21T15:57:21.000Z",
+          "publishedIst": "21 Dec, 09:27 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -296,56 +296,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "rbi_press_68",
-          "headline": "Money Market Operations as on December 20, 2026",
-          "keyPoints": [
-            "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-            "MSF # Sun, 20/12/2026 1 Mon, 21/12/2026 3,202.00 6.25 4."
-          ],
-          "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "HIGH",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229",
-          "publishedAt": "2026-12-21T12:10:00.000Z",
-          "publishedIst": "21 Dec, 05:40 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Official Regulatory Update",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "ndtv_profit_41",
-          "headline": "US Stock Market Today: Nasdaq Spikes 1%, Dow Jumps 300 Points As Tech Rebound Extends",
-          "keyPoints": [
-            "Wall Street extended last week's recovery on Monday, with technology stocks leading gains as investors weighed AI spending concerns."
-          ],
-          "summary": "Wall Street extended last week's recovery on Monday, with technology stocks leading gains as investors weighed AI spending concerns.",
-          "branchImpact": "Global central bank moves impact forex & FCNR/NRE deposit conversations with Tricity NRI families.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "International"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "NDTV Profit — Markets & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/markets/us-stock-market-today-nasdaq-spikes-1-dow-jumps-300-points-as-tech-rebound-extends-12495438#publisher=newsstand",
-          "publishedAt": "2026-12-21T15:42:51.000Z",
-          "publishedIst": "21 Dec, 09:12 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "cnbc_pf_29",
+          "id": "cnbc_pf_28",
           "headline": "PNB FD rates revised: How much interest can general and senior citizens earn now",
           "keyPoints": [
             "Punjab National Bank updated its fixed deposit interest rates, offering up to 7% for general customers and higher for seniors starting December 18.",
@@ -370,7 +321,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_35",
+          "id": "cnbc_pf_34",
           "headline": "MCX gold, silver trade lower: What is driving prices and where could they head next",
           "keyPoints": [
             "Gold and silver prices traded marginally lower on the MCX as investors awaited US inflation data and assessed the Federal Reserve interest rate outlook.",
@@ -395,7 +346,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_37",
+          "id": "cnbc_pf_36",
           "headline": "Fixed deposit interest rate revisions: Should you lock in now or wait for more hikes",
           "keyPoints": [
             "Among large banks, State Bank of India raised FD rates by up to 30 basis points, effective December 15.",
@@ -420,7 +371,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_60",
+          "id": "mint_money_61",
           "headline": "Gold prices today: Yellow metal steadies as Dollar weakens ahead of Christmas, US Inflation data - what analysts say",
           "keyPoints": [
             "Gold traded near $3,656 an ounce on Monday after briefly rising, following a nearly 2% weekly loss.",
@@ -442,6 +393,31 @@
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_24",
+          "headline": "Rupee rises 14 paise to 92.24 against US dollar during early trade",
+          "keyPoints": [
+            "The rupee is expected to trade lower amid rising crude oil prices, a stronger US dollar on Fed rate-hike expectations, according to forex traders.",
+            "However, FII inflows may support the rupee at lower levels, they added."
+          ],
+          "summary": "The rupee is expected to trade lower amid rising crude oil prices, a stronger US dollar on Fed rate-hike expectations, according to forex traders.",
+          "branchImpact": "Global tightening bias persists—key context for Tricity NRI clients evaluating FCNR(B)/NRE deposit lock-ins.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rupee-rises-14-paise-to-92-24-against-us-dollar-during-early-trade-126122100146_1.html",
+          "publishedAt": "2026-12-21T04:33:38.000Z",
+          "publishedIst": "21 Dec, 10:03 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         }
       ],
@@ -480,7 +456,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_32",
+          "id": "cnbc_pf_31",
           "headline": "No proposal to waive farmers' loans under consideration, Finance Ministry tells Lok Sabha",
           "keyPoints": [
             "It also shared state-wise Kisan Credit Card outstanding data, with the total rising to ₹10.20 lakh crore in 2024-25.",
@@ -515,32 +491,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "mint_money_47",
-          "headline": "Aditya Birla SL Pension Fund launches NPS Swasthya with ₹30 lakh health cover; eligibility and benefits explained",
-          "keyPoints": [
-            "Subscribers can choose four cover options and withdraw up to 25% of their contributions for eligible medical expenses.",
-            "The offering combines a family floater super top-up health insurance policy with the flexibility to withdraw a portion of NPS contributions for eligible medical expe…"
-          ],
-          "summary": "Subscribers can choose four cover options and withdraw up to 25% of their contributions for eligible medical expenses.",
-          "branchImpact": "Lead with HDFC ERGO cashless hospital network, claim transparency & family floater upgrades for walk-in and HNI clients.",
-          "section": "insurance",
-          "bankCategories": [
-            "Semi-Govt"
-          ],
-          "insuranceType": "Health",
-          "priority": "MEDIUM",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/aditya-birla-sl-pension-fund-launches-nps-swasthya-with-30-lakh-health-cover-eligibility-and-benefits-explained-11797871576054.html",
-          "publishedAt": "2026-12-21T16:57:05.000Z",
-          "publishedIst": "21 Dec, 10:27 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_53",
+          "id": "mint_money_54",
           "headline": "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years' dues",
           "keyPoints": [
             "The commission also ordered the companies to restore his monthly pension to ₹1,864, from the ₹1,801 he had been receiving, and pay ₹5,000 towards litigation costs.",
@@ -565,7 +516,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_55",
+          "id": "mint_money_56",
           "headline": "Insurance mis-selling: A game of cat and mouse",
           "keyPoints": [
             "Until 2023, Irdai capped what a seller could earn on each policy, but in that year it removed the caps in favour of a ceiling on each insurer’s overall expenses.",
@@ -590,7 +541,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_21",
+          "id": "bs_finance_20",
           "headline": "From health to home cover: What India's insurance habits revealed in 2026",
           "keyPoints": [
             "Nine in 10 Indians surveyed know about health insurance, but only two in 10 own a policy.",
@@ -615,7 +566,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_22",
+          "id": "bs_finance_21",
           "headline": "One hospital bill could expose the holes in your corporate health cover",
           "keyPoints": [
             "Employer health insurance: Should you buy a ₹10 lakh personal cover as well?",
@@ -640,7 +591,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_34",
+          "id": "cnbc_pf_33",
           "headline": "Tata AIA's new ULIP fund to invest across sectors and market caps; key details explained",
           "keyPoints": [
             "Tata AIA Life Insurance launched the Business Cycle Growth Fund, an actively managed ULIP focusing on equities based on economic conditions.",
@@ -675,12 +626,12 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "rbi_press_65",
-          "headline": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
+          "id": "ndtv_profit_40",
+          "headline": "Right Company, Wrong Price: What Cisco's 25-Year Wait Tells Us About The AI Stock Boom",
           "keyPoints": [
-            "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022."
+            "While global AI capex has already surpassed the inflation-adjusted peak of the 1990s telecom boom as a share of US GDP (2.2% today versus 1% at the dot-com peak)."
           ],
-          "summary": "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022.",
+          "summary": "While global AI capex has already surpassed the inflation-adjusted peak of the 1990s telecom boom as a share of US GDP (2.2% today versus 1% at the dot-com peak).",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
@@ -688,24 +639,71 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
-          "publishedAt": "2026-12-21T19:10:00.000Z",
-          "publishedIst": "22 Dec, 12:40 am",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/right-company-wrong-price-what-ciscos-25-year-wait-tells-us-about-the-ai-stock-boom-12494916#publisher=newsstand",
+          "publishedAt": "2026-12-21T21:37:40.000Z",
+          "publishedIst": "22 Dec, 03:07 am",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_66",
-          "headline": "Auction of Government of India Dated Securities",
+          "id": "ndtv_profit_41",
+          "headline": "Gold And Silver Rate On December 21 Highlights: Check City-wise 18K, 24K, 22K Gold Prices In Mumbai, Hyderabad, Bengaluru, Kochi, Delhi",
           "keyPoints": [
-            "GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above.",
-            "The result will be announced on the same day and payment by successful bidders will have to be made on December 28, 2026 (Monday)."
+            "Gold prices fell around 1% on Friday, slipping to nearly $3,650 an ounce and their lowest level in two weeks."
           ],
-          "summary": "GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above.",
+          "summary": "Gold prices fell around 1% on Friday, slipping to nearly $3,650 an ounce and their lowest level in two weeks.",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-21-check-18k-24k-22k-check-city-wise-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commod-12491977#publisher=newsstand",
+          "publishedAt": "2026-12-21T17:56:11.000Z",
+          "publishedIst": "21 Dec, 11:26 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_43",
+          "headline": "Buy, Sell Or Hold: Bank Of Maharashtra, Belrise Industries, Ujjivan SFB, Oravel Stays & More — Ask Profit",
+          "keyPoints": [
+            "Market experts shared their insights on fundamentals and technical levels for key stocks like Bank of Maharashtra, PG Electroplast, Oravel Stays."
+          ],
+          "summary": "Market experts shared their insights on fundamentals and technical levels for key stocks like Bank of Maharashtra, PG Electroplast, Oravel Stays.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-bank-of-maharashtra-belrise-industries-ujjivan-sfb-oravel-stays-more-ask-profit-12496268#publisher=newsstand",
+          "publishedAt": "2026-12-21T17:45:56.000Z",
+          "publishedIst": "21 Dec, 11:15 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_44",
+          "headline": "India Inc's Cyber Scare: Ransomware Hits Shree Renuka Sugars; Welspun Flags Server Breach",
+          "keyPoints": [
+            "Ransomware attack at Shree Renuka Sugars and third-party server breach at Welspun Living follow separate cyber incidents at Bank of India and Bank of Maharashtra."
+          ],
+          "summary": "Ransomware attack at Shree Renuka Sugars and third-party server breach at Welspun Living follow separate cyber incidents at Bank of India and Bank of Maharashtra.",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
@@ -713,14 +711,14 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
-          "publishedAt": "2026-12-21T17:55:00.000Z",
-          "publishedIst": "21 Dec, 11:25 pm",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/business/india-incs-cyber-scare-ransomware-hits-shree-renuka-sugars-welspun-flags-server-breach-12496168#publisher=newsstand",
+          "publishedAt": "2026-12-21T17:31:56.000Z",
+          "publishedIst": "21 Dec, 11:01 pm",
           "withinStrict24h": true,
-          "effectiveTag": "w.e.f. Dec 22, 2026",
-          "signalReason": "Official Regulatory Update",
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
@@ -772,55 +770,6 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "ndtv_profit_42",
-          "headline": "Gold And Silver Rate Live On December 21: Check City-wise 18K, 24K, 22K Gold Prices In Mumbai, Hyderabad, Bengaluru, Kochi, Delhi",
-          "keyPoints": [
-            "Gold prices fell around 1% on Friday, slipping to nearly $3,650 an ounce and their lowest level in two weeks."
-          ],
-          "summary": "Gold prices fell around 1% on Friday, slipping to nearly $3,650 an ounce and their lowest level in two weeks.",
-          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "International"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "NDTV Profit — Markets & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-21-check-18k-24k-22k-check-city-wise-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commod-12491977#publisher=newsstand",
-          "publishedAt": "2026-12-21T14:43:08.000Z",
-          "publishedIst": "21 Dec, 08:13 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_10",
-          "headline": "Bajaj AMC joins ONDC to widen fund reach",
-          "keyPoints": [
-            "Bajaj AMC has appointed Cybrilla as its technology service provider to handle seller-side integration and enable transactions through the network.",
-            "All of the company’s mutual fund schemes will be available through participating buyer applications empanelled with it."
-          ],
-          "summary": "Bajaj AMC has appointed Cybrilla as its technology service provider to handle seller-side integration and enable transactions through the network.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/bajaj-amc-joins-ondc-to-widen-fund-reach/article71840959.ece",
-          "publishedAt": "2026-12-21T13:39:30.000Z",
-          "publishedIst": "21 Dec, 07:09 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -828,7 +777,18 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_52",
+      "id": "ndtv_profit_42",
+      "headline": "NPS With Health Insurance? What The New Rs 30 Lakh 'NPS Swasthya' Cover Offers",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/personal-finance/nps-with-health-insurance-what-the-new-rs-30-lakh-nps-swasthya-cover-offers-12496301#publisher=newsstand",
+      "publishedIst": "21 Dec, 11:26 pm",
+      "sectionId": "insurance",
+      "sectionTitle": "Insurance (TPP)",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_53",
       "headline": "Bank FD vs Post Office TD: Where will your ₹5 lakh investment grow faster? Interest rate comparison",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/bank-fd-vs-post-office-td-where-will-your-rs-5-lakh-investment-grow-faster-interest-rate-comparison-11797849448876.html",
@@ -839,7 +799,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_45",
+      "id": "mint_money_47",
       "headline": "PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html",
@@ -850,7 +810,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_46",
+      "id": "mint_money_48",
       "headline": "Mutual funds in 2026: Which category emerged as the biggest winner for investors this year? Check top-performing funds",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/mutual-funds-in-2026-which-category-emerged-as-the-biggest-winner-for-investors-this-year-check-top-performing-funds-11797874143737.html",
@@ -861,7 +821,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "cnbc_pf_26",
+      "id": "cnbc_pf_25",
       "headline": "Index Funds vs Active Mutual Funds: Are you paying more for returns you could get cheaper?",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/index-funds-vs-active-mutual-funds-returns-costs-20058433.htm",
@@ -872,7 +832,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_49",
+      "id": "mint_money_50",
       "headline": "CM Kamal Yojana status check online before 1st instalment release date: Step-by-step guide to get ₹10,000 from Yogi Govt",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-status-check-online-before-1st-instalment-release-date-step-by-step-guide-to-get-10-000-from-yogi-govt-11797855794318.html",
@@ -883,7 +843,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_58",
+      "id": "mint_money_59",
       "headline": "Can SIPs make you crorepati? AMFI CEO Venkat Chalasani shares importance of early, and disciplined long-term investing",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/can-sips-make-you-crorepati-amfi-ceo-venkat-chalasani-shares-importance-of-early-and-disciplined-long-term-investing-11797836821343.html",
@@ -894,7 +854,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_59",
+      "id": "mint_money_60",
       "headline": "CM Kamal Yojana 1st installment date: When will UP women get ₹10,000 amount in their bank account? Check details here",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/cm-kamal-yojana-1st-installment-date-when-will-up-women-get-rs-10-000-amount-in-their-bank-account-check-details-here-11797833371765.html",
@@ -913,8 +873,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 17,
-      "ms": 452
+      "verified24h": 16,
+      "ms": 763
     },
     {
       "id": "mint_money",
@@ -923,8 +883,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 17,
-      "ms": 711
+      "verified24h": 16,
+      "ms": 1121
     },
     {
       "id": "cnbc_pf",
@@ -934,7 +894,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 15,
-      "ms": 672
+      "ms": 914
     },
     {
       "id": "bs_finance",
@@ -944,17 +904,17 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 6,
-      "ms": 561
+      "ms": 803
     },
     {
-      "id": "rbi_press",
-      "name": "RBI Press Releases",
-      "tier": "Official Regulator",
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 10,
+      "fetched": 20,
       "verified24h": 5,
-      "ms": 1292
+      "ms": 991
     },
     {
       "id": "et_banking",
@@ -964,17 +924,7 @@
       "httpStatus": 200,
       "fetched": 50,
       "verified24h": 2,
-      "ms": 453
-    },
-    {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 20,
-      "verified24h": 2,
-      "ms": 668
+      "ms": 725
     },
     {
       "id": "cnbc_econ",
@@ -984,7 +934,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 2,
-      "ms": 687
+      "ms": 1104
     },
     {
       "id": "cnbc_finance",
@@ -994,77 +944,27 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 2,
-      "ms": 939
-    },
-    {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 16,
-      "verified24h": 0,
-      "ms": 557
-    },
-    {
-      "id": "mint_economy",
-      "name": "Livemint — Economy & Policy",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 599
-    },
-    {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 607
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 932
-    },
-    {
-      "id": "cnbc_global",
-      "name": "CNBC Global — Central Banks & Intl Finance",
-      "tier": "International Trusted Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 1047
-    },
-    {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
-      "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 1127
+      "ms": 1132
     },
     {
       "id": "rbi_notifications",
       "name": "RBI Notifications",
       "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 10,
+      "status": "WARN",
+      "httpStatus": 418,
+      "fetched": 0,
       "verified24h": 0,
-      "ms": 1231
+      "ms": 723
+    },
+    {
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "tier": "Official Regulator",
+      "status": "WARN",
+      "httpStatus": 418,
+      "fetched": 0,
+      "verified24h": 0,
+      "ms": 787
     },
     {
       "id": "bs_banking",
@@ -1074,7 +974,67 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1344
+      "ms": 795
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 871
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 880
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1056
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1131
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1205
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1850
     },
     {
       "id": "pib_india",
@@ -1084,7 +1044,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 2098
+      "ms": 1910
     }
   ]
 }
