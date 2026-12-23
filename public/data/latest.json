@@ -1,8 +1,8 @@
 {
   "editionDate": "2026-12-23",
-  "editionLabel": "Wed, 23 Dec, 2026, 02:37 pm IST",
+  "editionLabel": "Wed, 23 Dec, 2026, 10:04 pm IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-23T09:07:37.000Z",
+  "generatedAtUtc": "2026-12-23T16:34:25.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,28 +12,28 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 26,
-    "suppressedNoise": 14,
-    "timeSavedMinutes": 9,
-    "skippedHttpFetches": 14
+    "keptSignals": 23,
+    "suppressedNoise": 13,
+    "timeSavedMinutes": 8,
+    "skippedHttpFetches": 13
   },
   "stats": {
-    "totalItems": 26,
-    "suppressedCount": 14,
+    "totalItems": 23,
+    "suppressedCount": 13,
     "estimatedReadMinutes": 7,
     "feedsOnline": 18,
     "feedsTotal": 18,
-    "highPriorityCount": 6,
+    "highPriorityCount": 7,
     "rbiCount": 6,
-    "ratesCount": 6,
-    "hdfcCount": 2,
+    "ratesCount": 4,
+    "hdfcCount": 4,
     "insuranceCount": 3,
     "pendingDraftsCount": 3
   },
   "topFive": [
     {
-      "text": "Christmas, New Year credit card offers: Cashback, discounts and rewards from banks",
-      "takeaway": "Federal Bank, AU Small Finance Bank and HDFC Bank offer different benefits across their credit card portfolios.",
+      "text": "Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders",
+      "takeaway": "Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026.",
       "effectiveTag": "w.e.f. Dec 21",
       "section": "bank_policies",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
@@ -67,61 +67,64 @@
       ]
     },
     {
-      "text": "IRDAI slaps ₹1 crore penalty on ICICI Lombard General Insurance",
-      "takeaway": "The penalty was imposed after an onsite inspection conducted during September 2019.",
+      "text": "ICICI Prudential Life’s annuity business grows 80.5% in Keralam in H1 FY27",
+      "takeaway": "The assets under management (AUM) in the State stood at ₹17,209.80 crore as of September 30.",
       "effectiveTag": null,
       "section": "insurance",
       "source": "The Hindu BusinessLine — Money & Banking",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-1-crore-penalty-on-icici-lombard-general-insurance/article71439113.ece",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/icici-prudential-lifes-annuity-business-grows-805-in-keralam-in-h1-fy27/article71848796.ece",
       "bankCategories": [
         "Private"
       ]
     },
     {
-      "text": "Defence Mutual Funds returns comparison: HDFC Defence Fund vs Motilal Oswal Nifty India Defence and more - Check winner",
-      "takeaway": "Defence Mutual Funds performance: Defence mutual fund schemes have delivered double-digit returns in 2026.",
+      "text": "Senior citizen FD rates: Which banks offer up to 8.75%? Compare five-year returns at Suryoday, SBI, HDFC and others",
+      "takeaway": "Jana and Equitas Small Finance Bank offer up to 8.75% on senior citizen FDs, while Suryoday offers 8.50% on five-year deposits.",
       "effectiveTag": null,
       "section": "finance_macro",
       "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/defence-mutual-funds-returns-comparison-hdfc-defence-fund-vs-motilal-oswal-nifty-india-defence-and-more-check-winner-11798014533951.html",
+      "url": "https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-which-banks-offer-up-to-8-75-compare-five-year-returns-at-suryoday-sbi-hdfc-and-others-11798034495563.html",
       "bankCategories": [
-        "HDFC"
+        "HDFC",
+        "Private",
+        "PSU/Govt",
+        "Semi-Govt"
       ]
     }
   ],
   "morningHuddle": {
     "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
     "salesHook": "Rate Pitch: \"Money Market Operations as on December 22, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
-    "competitorCounter": "Peer Counter: \"Bank of India launches 700-day Samriddhi FD offering up to 7.80% interest: Check rates and eligibility\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
-    "opsAlert": "Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Christmas, New Year credit card offers: Cashback, discounts and rewards from banks\"; (2) Flag RBI update \"91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\" for strict counter & audit discipline.",
-    "tppFocus": "Insurance Desk (Non-Life): \"IRDAI slaps ₹1 crore penalty on ICICI Lombard General Insurance\" — The penalty was imposed after an onsite inspection conducted during September 2019."
+    "competitorCounter": "Peer Counter: \"Financial Services brands take the fun route to win consumer mindspace\" (The Hindu BusinessLine — Money & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
+    "opsAlert": "Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders\"; (2) Flag RBI update \"91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\" for strict counter & audit discipline.",
+    "tppFocus": "Insurance Desk (Life): \"ICICI Prudential Life’s annuity business grows 80.5% in Keralam in H1 FY27\" — The assets under management (AUM) in the State stood at ₹17,209.80 crore as of September 30."
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-12-23_374d79",
+      "id": "huddle_2026-12-23_798109",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Wed, 23 Dec, 2026, 02:37 pm IST",
+      "updatedLabel": "Wed, 23 Dec, 2026, 10:04 pm IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Wed, 23 Dec, 2026, 02:37 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Wed, 23 Dec, 2026, 02:37 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"Money Market Operations as on December 22, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.\n\n2) *Competitor Counter:* Peer Counter: \"Bank of India launches 700-day Samriddhi FD offering up to 7.80% interest: Check rates and eligibility\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Christmas, New Year credit card offers: Cashback, discounts and rewards from banks\"; (2) Flag RBI update \"91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Non-Life): \"IRDAI slaps ₹1 crore penalty on ICICI Lombard General Insurance\" — The penalty was imposed after an onsite inspection conducted during September 2019.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Wed, 23 Dec, 2026, 10:04 pm IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Wed, 23 Dec, 2026, 10:04 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"Money Market Operations as on December 22, 2026\" (RBI Press Releases) — (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.\n\n2) *Competitor Counter:* Peer Counter: \"Financial Services brands take the fun route to win consumer mindspace\" (The Hindu BusinessLine — Money & Banking) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Frontline Policy + Compliance: (1) Brief every PB/Teller on \"Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders\"; (2) Flag RBI update \"91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\" for strict counter & audit discipline.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Life): \"ICICI Prudential Life’s annuity business grows 80.5% in Keralam in H1 FY27\" — The assets under management (AUM) in the State stood at ₹17,209.80 crore as of September 30.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
-      "id": "hdfc_note_2026-12-23_c10aed",
+      "id": "hdfc_note_2026-12-23_32325e",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Wed, 23 Dec, 2026, 02:37 pm IST",
-      "title": "Desk Note: Christmas, New Year credit card offers: Cashback, discounts and rewa…",
-      "reason": "Direct HDFC Bank update auto-synced (Wed, 23 Dec, 2026, 02:37 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
-      "body": "*Team Desk Note — HDFC Bank Update (2026-12-23)*\nTopic: Christmas, New Year credit card offers: Cashback, discounts and rewards from banks [w.e.f. Dec 21]\n\n• Federal Bank, AU Small Finance Bank and HDFC Bank offer different benefits across their credit card portfolios.\n• Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026.\n\n*Action at Counters:* Circulate internally at the 9:30 AM huddle so every counter gives uniform, accurate customer guidance.\nSource: CNBC-TV18 — Personal Finance & Insurance"
+      "updatedLabel": "Wed, 23 Dec, 2026, 10:04 pm IST",
+      "title": "Desk Note: Christmas, New Year offers: Cashback, discounts and rewards from ban…",
+      "reason": "Direct HDFC Bank update auto-synced (Wed, 23 Dec, 2026, 10:04 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-23)*\nTopic: Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders [w.e.f. Dec 21]\n\n• Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026.\n• Under the campaign, customers can earn 10X Reward Points if their total credit card spending exceeds ₹10,000 in a day.\n\n*Action at Counters:* Circulate internally at the 9:30 AM huddle so every counter gives uniform, accurate customer guidance.\nSource: CNBC-TV18 — Personal Finance & Insurance"
     },
     {
       "id": "rbi_alert_2026-12-23_d5bda9",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Wed, 23 Dec, 2026, 02:37 pm IST",
+      "updatedLabel": "Wed, 23 Dec, 2026, 10:04 pm IST",
       "title": "Compliance Alert: 91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "reason": "Official RBI / regulatory directive auto-synced (Wed, 23 Dec, 2026, 02:37 pm IST) — review & approve to brief branch operations staff.",
+      "reason": "Official RBI / regulatory directive auto-synced (Wed, 23 Dec, 2026, 10:04 pm IST) — review & approve to brief branch operations staff.",
       "body": "*RBI Regulatory Watch (2026-12-23)*\n91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\n\n• Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II.\n• Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245"
     }
   ],
@@ -134,7 +137,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "rbi_press_40",
+          "id": "rbi_press_2",
           "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
           "keyPoints": [
             "Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II.",
@@ -151,40 +154,15 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-          "publishedAt": "2026-12-23T08:25:00.000Z",
-          "publishedIst": "23 Dec, 01:55 pm",
+          "publishedAt": "2026-12-23T13:55:00.000Z",
+          "publishedIst": "23 Dec, 07:25 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_press_45",
-          "headline": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
-          "keyPoints": [
-            "Accordingly, the Reserve Bank has today issued the following Amendment Directions:.",
-            "Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026."
-          ],
-          "summary": "Accordingly, the Reserve Bank has today issued the following Amendment Directions:.",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "HIGH",
-          "source": "RBI Press Releases",
-          "sourceTier": "Official Regulator",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
-          "publishedAt": "2026-12-22T10:05:00.000Z",
-          "publishedIst": "22 Dec, 03:35 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Official Regulatory Update",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "rbi_notifications_67",
+          "id": "rbi_notifications_74",
           "headline": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
           "keyPoints": [
             "Control Functions: Compliance and Internal Audit AA.1 General 116A.",
@@ -201,15 +179,15 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-          "publishedAt": "2026-12-22T10:05:00.000Z",
-          "publishedIst": "22 Dec, 03:35 pm",
-          "withinStrict24h": true,
+          "publishedAt": "2026-12-22T15:35:00.000Z",
+          "publishedIst": "22 Dec, 09:05 pm",
+          "withinStrict24h": false,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "rbi_notifications_68",
+          "id": "rbi_notifications_75",
           "headline": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
           "keyPoints": [
             "At present, certain governance requirements applicable to All India Financial Institutions (AIFIs) are part of the respective statutes.",
@@ -226,47 +204,22 @@
           "source": "RBI Notifications",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-          "publishedAt": "2026-12-22T10:05:00.000Z",
-          "publishedIst": "22 Dec, 03:35 pm",
-          "withinStrict24h": true,
+          "publishedAt": "2026-12-22T15:35:00.000Z",
+          "publishedIst": "22 Dec, 09:05 pm",
+          "withinStrict24h": false,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_finance_85",
-          "headline": "Bank of Maharashtra fraud probe finds links to IP addresses flagged at Nov security meet: Report",
+          "id": "bl_money_59",
+          "headline": "RBI’s control function overhaul may be costly for small banks",
           "keyPoints": [
-            "The Bank of Maharashtra cyber fraud probe has found that some IP addresses used in the attack originated from China and Hong Kong and were among those flagged by cen…",
-            "Internet Protocol addresses used in the cyberattack on the Bank of Maharashtra, in which ₹92.52 crore was siphoned off."
+            "The RBI merged risk management, internal audit, and compliance into a single control function to strengthen the independence of its leaders from business activities.",
+            "Small and mid-sized banks may find it challenging to overhaul their top management in accordance with the banking regulator’s new norms, said experts."
           ],
-          "summary": "The Bank of Maharashtra cyber fraud probe has found that some IP addresses used in the attack originated from China and Hong Kong and were among those flagged by cen…",
-          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "CNBC-TV18 — Finance & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/business/finance/bank-of-maharashtra-cyberattack-flagged-ip-addresses-china-hong-kong-20059463.htm",
-          "publishedAt": "2026-12-23T07:54:11.000Z",
-          "publishedIst": "23 Dec, 01:24 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_51",
-          "headline": "₹645-crore IDFC fraud: ED files chargesheet against Chandigarh jewellery firm",
-          "keyPoints": [
-            "The agency alleged that the funds were routed through shell entities before being converted into cash and allegedly returned to the scam’s mastermind.",
-            "The prosecution complaint (chargesheet) claimed that Rs 332.37 crore of the Rs 645 crore embezzled government funds were transferred to Sawan Jewellers."
-          ],
-          "summary": "The agency alleged that the funds were routed through shell entities before being converted into cash and allegedly returned to the scam’s mastermind.",
-          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
+          "summary": "The RBI merged risk management, internal audit, and compliance into a single control function to strengthen the independence of its leaders from business activities.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
           "section": "rbi_regulatory",
           "bankCategories": [
             "PSU/Govt"
@@ -275,9 +228,59 @@
           "priority": "STANDARD",
           "source": "The Hindu BusinessLine — Money & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/645-crore-idfc-fraud-ed-files-chargesheet-against-chandigarh-jewellery-firm/article71846815.ece",
-          "publishedAt": "2026-12-22T22:53:55.000Z",
-          "publishedIst": "23 Dec, 04:23 am",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-control-function-overhaul-may-be-costly-for-small-banks/article71849647.ece",
+          "publishedAt": "2026-12-23T16:30:38.000Z",
+          "publishedIst": "23 Dec, 10:00 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_20",
+          "headline": "Bank Holidays 2027: Check complete RBI holiday calendar, dates and city-wise list",
+          "keyPoints": [
+            "Bank customers should check the 2027 holiday calendar before visiting branches, as closures vary by city and state.",
+            "January 2, 2027 – New Year's Day celebrations/Mannam Jayanthi: Banks will remain closed in Aizawl, Kochi and Thiruvananthapuram."
+          ],
+          "summary": "Bank customers should check the 2027 holiday calendar before visiting branches, as closures vary by city and state.",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/bank-holidays-2027-rbi-calendar-dates-city-wise-list-20059770.htm",
+          "publishedAt": "2026-12-23T13:48:18.000Z",
+          "publishedIst": "23 Dec, 07:18 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_8",
+          "headline": "RBI rejects bids for two T-bills as liquidity crunch pushes yields higher",
+          "keyPoints": [
+            "The RBI accepted bids worth only ₹3,625 crore against scheduled borrowing of ₹23,000 crore as investors sought higher yields amid a liquidity deficit of over ₹3.5 tr…",
+            "Market participants said the government, which is sitting on cash balances of around ₹8 trillion, was unwilling to borrow at the higher yields demanded by investors."
+          ],
+          "summary": "The RBI accepted bids worth only ₹3,625 crore against scheduled borrowing of ₹23,000 crore as investors sought higher yields amid a liquidity deficit of over ₹3.5 tr…",
+          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/rbi-rejects-bids-for-two-t-bills-as-liquidity-crunch-pushes-yields-higher-126122301119_1.html",
+          "publishedAt": "2026-12-23T13:46:44.000Z",
+          "publishedIst": "23 Dec, 07:16 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -294,7 +297,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "rbi_press_43",
+          "id": "rbi_press_5",
           "headline": "Money Market Operations as on December 22, 2026",
           "keyPoints": [
             "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A.",
@@ -311,40 +314,40 @@
           "source": "RBI Press Releases",
           "sourceTier": "Official Regulator",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-          "publishedAt": "2026-12-23T03:30:00.000Z",
-          "publishedIst": "23 Dec, 09:00 am",
+          "publishedAt": "2026-12-23T09:00:00.000Z",
+          "publishedIst": "23 Dec, 02:30 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Official Regulatory Update",
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_63",
-          "headline": "RBI imposes ₹2.92 crore penalty on Canara Bank",
+          "id": "mint_money_36",
+          "headline": "PNB's 444-day Special FD: Check interest rates for general, senior and super-senior citizens",
           "keyPoints": [
-            "For non-compliance with its directions on ‘Interest Rate on Advances’, ‘Interest Rate on Deposits.",
-            "Examination of the Risk Assessment Report, the scrutiny report and all related correspondences pertaining to the same revealed, inter alia."
+            "Punjab National Bank is offering interest of up to 7.45% on its 444-day Special Fixed Deposit scheme; rates vary according to the depositor's age.",
+            "The deposit offers interest rates of up to 7.45% per annum, depending on the depositor's age category."
           ],
-          "summary": "For non-compliance with its directions on ‘Interest Rate on Advances’, ‘Interest Rate on Deposits.",
+          "summary": "Punjab National Bank is offering interest of up to 7.45% on its 444-day Special Fixed Deposit scheme; rates vary according to the depositor's age.",
           "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
           "section": "interest_rates",
           "bankCategories": [
             "PSU/Govt"
           ],
           "insuranceType": null,
-          "priority": "MEDIUM",
-          "source": "The Hindu BusinessLine — Money & Banking",
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-imposes-292-crore-penalty-on-canara-bank/article66843026.ece",
-          "publishedAt": "2026-12-22T10:29:14.000Z",
-          "publishedIst": "22 Dec, 03:59 pm",
+          "url": "https://www.livemint.com/money/personal-finance/pnbs-444-day-special-fd-check-interest-rates-for-general-senior-and-super-senior-citizens-11798039675943.html",
+          "publishedAt": "2026-12-23T16:16:06.000Z",
+          "publishedIst": "23 Dec, 09:46 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
+          "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_6",
+          "id": "mint_money_48",
           "headline": "Gold rate on December 23: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
           "keyPoints": [
             "Gold prices edged higher across major jewellery brands on December 23, with Malabar Gold &amp; Diamonds and Kalyan Jewellers revising their 22-carat rates upwards.",
@@ -369,7 +372,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_9",
+          "id": "mint_money_50",
           "headline": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal",
           "keyPoints": [
             "Gold prices remained below ₹1.24 lakh on MCX amid rising crude oil prices and persistent inflation concerns.",
@@ -392,56 +395,6 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_15",
-          "headline": "PNB revises FD rates: New 680-day fixed deposit offers 7% interest, up to 7.5% for senior citizens",
-          "keyPoints": [
-            "The revised rates, applicable to deposits below ₹3 crore, came into effect on December 18.",
-            "The new 680-day FD is among the key highlights of the revision, offering an interest rate of 7% to general customers and 7.5% to senior citizens."
-          ],
-          "summary": "The revised rates, applicable to deposits below ₹3 crore, came into effect on December 18.",
-          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/pnb-revises-fd-rates-new-680-day-fixed-deposit-offers-7-interest-up-to-7-5-for-senior-citizens-11797946084621.html",
-          "publishedAt": "2026-12-22T14:36:36.000Z",
-          "publishedIst": "22 Dec, 08:06 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_24",
-          "headline": "Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now",
-          "keyPoints": [
-            "Gold prices have historically struggled during periods of rising US real interest rates, delivering returns of 2% or less in seven of eight periods since 1983.",
-            "Gold investors may face losses in 2027 as the US Federal Reserve continues its rate-hiking cycle."
-          ],
-          "summary": "Gold prices have historically struggled during periods of rising US real interest rates, delivering returns of 2% or less in seven of eight periods since 1983.",
-          "branchImpact": "Global tightening bias persists—key context for Tricity NRI clients evaluating FCNR(B)/NRE deposit lock-ins.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "International"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/gold-delivered-returns-of-2-or-less-in-7-of-8-us-fed-rate-hike-cycles-what-does-history-reveal-heres-what-to-do-now-11797926274981.html",
-          "publishedAt": "2026-12-22T08:57:44.000Z",
-          "publishedIst": "22 Dec, 02:27 pm",
-          "withinStrict24h": false,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -454,13 +407,13 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "cnbc_pf_76",
-          "headline": "Christmas, New Year credit card offers: Cashback, discounts and rewards from banks",
+          "id": "cnbc_pf_35",
+          "headline": "Christmas, New Year offers: Cashback, discounts and rewards from banks and lenders",
           "keyPoints": [
-            "Federal Bank, AU Small Finance Bank and HDFC Bank offer different benefits across their credit card portfolios.",
-            "Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026."
+            "Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026.",
+            "Under the campaign, customers can earn 10X Reward Points if their total credit card spending exceeds ₹10,000 in a day."
           ],
-          "summary": "Federal Bank, AU Small Finance Bank and HDFC Bank offer different benefits across their credit card portfolios.",
+          "summary": "Federal Bank credit card offersFederal Bank has announced a special reward points campaign for its credit cardholders from December 21 to December 31, 2026.",
           "branchImpact": "Circulate internally at the 9:30 AM huddle so every counter gives uniform, accurate customer guidance.",
           "section": "bank_policies",
           "bankCategories": [
@@ -473,71 +426,71 @@
           "source": "CNBC-TV18 — Personal Finance & Insurance",
           "sourceTier": "Tier-1 Financial Media",
           "url": "https://www.cnbctv18.com/personal-finance/christmas-new-year-credit-card-offers-federal-bank-au-small-finance-bank-hdfc-bank-20059120.htm",
-          "publishedAt": "2026-12-22T17:20:41.000Z",
-          "publishedIst": "22 Dec, 10:50 pm",
+          "publishedAt": "2026-12-23T13:04:40.000Z",
+          "publishedIst": "23 Dec, 06:34 pm",
           "withinStrict24h": true,
           "effectiveTag": "w.e.f. Dec 21",
-          "signalReason": "Net-New Banking/Policy Signal",
+          "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_18",
-          "headline": "Bank of India launches 700-day Samriddhi FD offering up to 7.80% interest: Check rates and eligibility",
+          "id": "cnbc_pf_26",
+          "headline": "HDFC Mutual Fund launches capital markets ETF, NFO to open on December 24",
           "keyPoints": [
-            "The scheme offers different interest rates for regular customers, senior citizens and super senior citizens.",
-            "The highest interest rate of 7.80% is available to super senior citizens investing in non-callable deposits of ₹1 crore to below ₹3 crore."
+            "The NFO opens on December 24, 2026, with a minimum investment of ₹500.",
+            "Its universe is drawn from the BSE 1000 Index and comprised 23 constituents as of November 30, 2026."
           ],
-          "summary": "The scheme offers different interest rates for regular customers, senior citizens and super senior citizens.",
-          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
-          "section": "bank_policies",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/bank-of-india-launches-700-day-samriddhi-fd-offering-up-to-7-80-interest-check-rates-and-eligibility-11797943565273.html",
-          "publishedAt": "2026-12-22T12:56:07.000Z",
-          "publishedIst": "22 Dec, 06:26 pm",
-          "withinStrict24h": true,
-          "effectiveTag": "w.e.f. Dec 21, 2026",
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_21",
-          "headline": "New NFO alert! Motilal Oswal Mutual Fund launches Nifty Energy Index—Check offer period, minimum investment and more",
-          "keyPoints": [
-            "The “very high risk” category scheme aims to provide investors exposure to India's listed energy companies, from oil.",
-            "The Government's Draft National Electricity Policy 2026 targets 2,000 kWh per person by 2030 and over 4,000kWh by 2047, spanning domestic exploration."
-          ],
-          "summary": "The “very high risk” category scheme aims to provide investors exposure to India's listed energy companies, from oil.",
+          "summary": "The NFO opens on December 24, 2026, with a minimum investment of ₹500.",
           "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
           "section": "bank_policies",
           "bankCategories": [
-            "PSU/Govt"
+            "HDFC"
           ],
           "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
+          "priority": "HIGH",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/new-nfo-alert-motilal-oswal-mutual-fund-launches-nifty-energy-index-check-offer-period-minimum-investment-and-more-11797936115086.html",
-          "publishedAt": "2026-12-22T11:04:27.000Z",
-          "publishedIst": "22 Dec, 04:34 pm",
+          "url": "https://www.cnbctv18.com/personal-finance/hdfc-mutual-fund-launches-capital-markets-etf-nfo-details-investment-20059548.htm",
+          "publishedAt": "2026-12-23T09:09:48.000Z",
+          "publishedIst": "23 Dec, 02:39 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_79",
-          "headline": "Bank of India launches Samriddhi Fixed Deposit: Interest rates, tenure explained",
+          "id": "bl_money_63",
+          "headline": "Financial Services brands take the fun route to win consumer mindspace",
           "keyPoints": [
-            "The scheme offers interest rates of up to 7% per annum for general customers, 7.50% for senior citizens and 7.65% for super senior citizens under the callable catego…",
-            "The revised fixed deposit rates, including the new special scheme, came into effect on December 21."
+            "The CheQAU Credit Card campaign featuring Vishy and Shastri is the latest example of bold and memorable advertising by the sector.",
+            "Selling it, apparently, doesn’t have to be."
           ],
-          "summary": "The scheme offers interest rates of up to 7% per annum for general customers, 7.50% for senior citizens and 7.65% for super senior citizens under the callable catego…",
+          "summary": "The CheQAU Credit Card campaign featuring Vishy and Shastri is the latest example of bold and memorable advertising by the sector.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/companies/financial-services-brands-take-the-fun-route-to-win-consumer-mindspace/article71849614.ece",
+          "publishedAt": "2026-12-23T15:09:15.000Z",
+          "publishedIst": "23 Dec, 08:39 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_24",
+          "headline": "Canara Bank, Bank of India new rules: SMS alerts, cheque book changes from January 1",
+          "keyPoints": [
+            "While Canara Bank is revising the thresholds for SMS alerts on electronic banking transactions.",
+            "The revised policy means customers may not receive SMS alerts for credit transactions of ₹500 or below and debit transactions of ₹200 or below."
+          ],
+          "summary": "While Canara Bank is revising the thresholds for SMS alerts on electronic banking transactions.",
           "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
           "section": "bank_policies",
           "bankCategories": [
@@ -547,37 +500,12 @@
           "priority": "STANDARD",
           "source": "CNBC-TV18 — Personal Finance & Insurance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/personal-finance/bank-of-india-launches-samriddhi-fixed-deposit-fd-calculator-interest-rates-tenure-20058933.htm",
-          "publishedAt": "2026-12-22T10:17:50.000Z",
-          "publishedIst": "22 Dec, 03:47 pm",
+          "url": "https://www.cnbctv18.com/personal-finance/canara-bank-bank-of-india-new-rules-sms-alerts-cheque-book-changes-jan-1-20059614.htm",
+          "publishedAt": "2026-12-23T09:55:05.000Z",
+          "publishedIst": "23 Dec, 03:25 pm",
           "withinStrict24h": true,
-          "effectiveTag": null,
+          "effectiveTag": "w.e.f. Jan 1",
           "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "cnbc_pf_80",
-          "headline": "NPS investments: Key changes in 2026 and developments to watch in 2027",
-          "keyPoints": [
-            "In 2026, PFRDA introduced major NPS reforms, including higher lump-sum withdrawals up to 80 percent, revised investment fees, the NPS Sanchay scheme.",
-            "The minimum annuity requirement has consequently been reduced from 40% to 20%."
-          ],
-          "summary": "In 2026, PFRDA introduced major NPS reforms, including higher lump-sum withdrawals up to 80 percent, revised investment fees, the NPS Sanchay scheme.",
-          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
-          "section": "bank_policies",
-          "bankCategories": [
-            "Semi-Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "CNBC-TV18 — Personal Finance & Insurance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/personal-finance/nps-investments-changes-2026-developments-to-watch-in-2027-20055664.htm",
-          "publishedAt": "2026-12-22T08:29:17.000Z",
-          "publishedIst": "22 Dec, 01:59 pm",
-          "withinStrict24h": false,
-          "effectiveTag": "w.e.f. Apr 1",
-          "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         }
       ],
@@ -591,77 +519,78 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "bl_money_57",
-          "headline": "IRDAI slaps ₹1 crore penalty on ICICI Lombard General Insurance",
+          "id": "bl_money_62",
+          "headline": "ICICI Prudential Life’s annuity business grows 80.5% in Keralam in H1 FY27",
           "keyPoints": [
-            "The penalty was imposed after an onsite inspection conducted during September 2019.",
-            "IRDAI’s commitment The insurer has been directed to place the oOrder before its Board and submit an aAction tTaken rReport (ATR)within the stipulated period."
+            "The assets under management (AUM) in the State stood at ₹17,209.80 crore as of September 30.",
+            "It reported a sum assured of over ₹78,938 crore."
           ],
-          "summary": "The penalty was imposed after an onsite inspection conducted during September 2019.",
-          "branchImpact": "TPP Sales Hook (Non-Life): Cross-sell fire/shop/commercial/motor protection to Panchkula Industrial Area MSME & auto loan customers.",
+          "summary": "The assets under management (AUM) in the State stood at ₹17,209.80 crore as of September 30.",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
           "section": "insurance",
           "bankCategories": [
             "Private"
           ],
-          "insuranceType": "Non-Life",
+          "insuranceType": "Life",
           "priority": "MEDIUM",
           "source": "The Hindu BusinessLine — Money & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-1-crore-penalty-on-icici-lombard-general-insurance/article71439113.ece",
-          "publishedAt": "2026-12-22T14:05:45.000Z",
-          "publishedIst": "22 Dec, 07:35 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Net-New Banking/Policy Signal",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_62",
-          "headline": "IRDAI bars Edelweiss Life, Pramerica Life from opening new offices for six months",
-          "keyPoints": [
-            "The Authority will continue to take appropriate supervisory and enforcement action wherever regulatory non-compliance is observed.",
-            "The action followed off-site monitoring, examination of submissions made by the insurers and subsequent enforcement proceedings."
-          ],
-          "summary": "The Authority will continue to take appropriate supervisory and enforcement action wherever regulatory non-compliance is observed.",
-          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
-          "section": "insurance",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": "IRDAI / All",
-          "priority": "MEDIUM",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-bars-edelweiss-life-pramerica-life-from-opening-new-offices-for-six-months/article71373815.ece",
-          "publishedAt": "2026-12-22T10:32:45.000Z",
-          "publishedIst": "22 Dec, 04:02 pm",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/icici-prudential-lifes-annuity-business-grows-805-in-keralam-in-h1-fy27/article71848796.ece",
+          "publishedAt": "2026-12-23T15:28:06.000Z",
+          "publishedIst": "23 Dec, 08:58 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_34",
-          "headline": "Motor insurance in 2027: New rules, premium rates and claims explained",
+          "id": "cnbc_pf_22",
+          "headline": "ICICI Life launches dollar-denominated equity fund for NRIs: Check key features",
           "keyPoints": [
-            "Policy disclosures, changing repair costs and AI-led claims could reshape motor insurance decisions for car and two-wheeler owners in 2027.",
-            "People should review their motor insurance policies, as regulatory changes in 2027 bring greater transparency to premiums and coverage choices."
+            "ICICI Life Insurance launched the ICICI Life India Leaders Advantage Fund, enabling Non-Resident Indians to invest in US dollars via GIFT City through a ULIP offerin…",
+            "The fund provides exposure to more than 160 leading large- and mid-cap companies across 11 sectors, covering around 85% of India's investable equity market."
           ],
-          "summary": "Policy disclosures, changing repair costs and AI-led claims could reshape motor insurance decisions for car and two-wheeler owners in 2027.",
-          "branchImpact": "TPP Sales Hook (Non-Life): Cross-sell fire/shop/commercial/motor protection to Panchkula Industrial Area MSME & auto loan customers.",
+          "summary": "ICICI Life Insurance launched the ICICI Life India Leaders Advantage Fund, enabling Non-Resident Indians to invest in US dollars via GIFT City through a ULIP offerin…",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
+          "section": "insurance",
+          "bankCategories": [
+            "Private",
+            "International"
+          ],
+          "insuranceType": "Life",
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/icici-life-launches-dollar-denominated-equity-fund-nris-gift-city-features-20059600.htm",
+          "publishedAt": "2026-12-23T10:06:42.000Z",
+          "publishedIst": "23 Dec, 03:36 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Dec 15, 2026",
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_pf_25",
+          "headline": "Tata AIA launches new ULIP fund tracking S&P Global 100 Index: Key details",
+          "keyPoints": [
+            "Another 0-30% can be invested in cash, money market instruments, bank deposits and mutual funds.",
+            "NFO dates and NAVThe New Fund Opportunity period will run from December 24 to December 31, 2026."
+          ],
+          "summary": "Another 0-30% can be invested in cash, money market instruments, bank deposits and mutual funds.",
+          "branchImpact": "Competitor passive NFO open—position HDFC AMC index/flexi-cap SIPs during HNI wealth reviews.",
           "section": "insurance",
           "bankCategories": [
             "PSU/Govt"
           ],
-          "insuranceType": "Non-Life",
+          "insuranceType": "Life",
           "priority": "STANDARD",
-          "source": "Business Standard — Finance",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/personal-finance/motor-insurance-in-2027-new-rules-premium-rates-and-claims-explained-126122200675_1.html",
-          "publishedAt": "2026-12-22T09:44:48.000Z",
-          "publishedIst": "22 Dec, 03:14 pm",
+          "url": "https://www.cnbctv18.com/personal-finance/tata-aia-launches-new-ulip-fund-tracking-sp-global-100-index-key-details-20059599.htm",
+          "publishedAt": "2026-12-23T09:31:14.000Z",
+          "publishedIst": "23 Dec, 03:01 pm",
           "withinStrict24h": true,
-          "effectiveTag": null,
+          "effectiveTag": "w.e.f. Dec 24",
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         }
@@ -676,7 +605,35 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "mint_money_2",
+          "id": "mint_money_38",
+          "headline": "Senior citizen FD rates: Which banks offer up to 8.75%? Compare five-year returns at Suryoday, SBI, HDFC and others",
+          "keyPoints": [
+            "Jana and Equitas Small Finance Bank offer up to 8.75% on senior citizen FDs, while Suryoday offers 8.50% on five-year deposits.",
+            "For those willing to lock in their money for five years, Suryoday Small Finance Bank offers 8.50%."
+          ],
+          "summary": "Jana and Equitas Small Finance Bank offer up to 8.75% on senior citizen FDs, while Suryoday offers 8.50% on five-year deposits.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "HDFC",
+            "Private",
+            "PSU/Govt",
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-which-banks-offer-up-to-8-75-compare-five-year-returns-at-suryoday-sbi-hdfc-and-others-11798034495563.html",
+          "publishedAt": "2026-12-23T14:38:50.000Z",
+          "publishedIst": "23 Dec, 08:08 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_44",
           "headline": "Defence Mutual Funds returns comparison: HDFC Defence Fund vs Motilal Oswal Nifty India Defence and more - Check winner",
           "keyPoints": [
             "Defence Mutual Funds performance: Defence mutual fund schemes have delivered double-digit returns in 2026.",
@@ -701,88 +658,38 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_46",
-          "headline": "Indian Bank restores netbanking services",
+          "id": "bl_money_60",
+          "headline": "NaBFID raises $1 billion loan led by Citi to fund India’s clean energy projects",
           "keyPoints": [
-            "Indian Bank’s mobile banking app (INDSMART) was functional providing uninterrupted services to customers.",
-            "The public sector lender had also shared similar responses to customers who took to social media on Tuesday."
+            "The financing, backed by a World Bank Group agency guarantee, will help mobilise international private capital for energy-transition investments.",
+            "The National Bank for Financing Infrastructure and Development (NaBFID) on Wednesday announced that it is raising USD 1 billion in a term loan led by foreign lender…"
           ],
-          "summary": "Indian Bank’s mobile banking app (INDSMART) was functional providing uninterrupted services to customers.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "summary": "The financing, backed by a World Bank Group agency guarantee, will help mobilise international private capital for energy-transition investments.",
+          "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
           "section": "finance_macro",
           "bankCategories": [
-            "PSU/Govt"
+            "International"
           ],
           "insuranceType": null,
           "priority": "STANDARD",
           "source": "The Hindu BusinessLine — Money & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/info-tech/indian-bank-restores-netbanking-services/article71844419.ece",
-          "publishedAt": "2026-12-23T08:55:37.000Z",
-          "publishedIst": "23 Dec, 02:25 pm",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/nabfid-raises-1-billion-loan-led-by-citi-to-fund-indias-clean-energy-projects/article71849863.ece",
+          "publishedAt": "2026-12-23T16:27:53.000Z",
+          "publishedIst": "23 Dec, 09:57 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_47",
-          "headline": "India court sets aside order for Franklin Templeton to refund ₹500 crore to investors",
+          "id": "cnbc_pf_18",
+          "headline": "SEBI revises rules for clearing corporations: What changes for your money?",
           "keyPoints": [
-            "Securities Appellate Tribunal (SAT), in an oral order also revised total penalties of ₹5 crore for various Franklin Templeton entities to ₹50 lakh.",
-            "A spokesperson for the asset manager said they are waiting for a written copy of the final order and that their commitment to India remains steadfast."
+            "In a circular dated December 23, 2026, the market regulator introduced a revised framework for the deployment of funds held by clearing corporations.",
+            "Under the revised framework, clearing corporations can additionally invest their own funds and Core SGF corpus in three categories of instruments:Open-ended gilt mut…"
           ],
-          "summary": "Securities Appellate Tribunal (SAT), in an oral order also revised total penalties of ₹5 crore for various Franklin Templeton entities to ₹50 lakh.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/india-court-sets-aside-order-for-franklin-templeton-to-refund-500-crore-to-investors/article71848206.ece",
-          "publishedAt": "2026-12-23T08:54:32.000Z",
-          "publishedIst": "23 Dec, 02:24 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bs_finance_28",
-          "headline": "UP's CM Kamal Yojana for women: Terms set for second Rs 10,000 instalment",
-          "keyPoints": [
-            "Beneficiaries must choose a business, complete skill training and secure bank loan approval to receive the remaining assistance.",
-            "Uttar Pradesh launched the Mukhyamantri Karmashil Atmanirbhar Mahila Labh Yojana, popularly known as the CM Kamal Yojana."
-          ],
-          "summary": "Beneficiaries must choose a business, complete skill training and secure bank loan approval to receive the remaining assistance.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Business Standard — Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.business-standard.com/finance/personal-finance/up-s-cm-kamal-yojana-for-women-terms-set-for-second-rs-10-000-instalment-126122300538_1.html",
-          "publishedAt": "2026-12-23T08:22:51.000Z",
-          "publishedIst": "23 Dec, 01:52 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "cnbc_pf_71",
-          "headline": "Indian Bank restores internet banking after security maintenance; here's what happened",
-          "keyPoints": [
-            "Indian Bank has restored its retail and corporate internet banking services after a temporary disruption that lasted several days.",
-            "The disruption was part of a precautionary security maintenance exercise to strengthen its digital banking infrastructure and protect customers against potential cyb…"
-          ],
-          "summary": "Indian Bank has restored its retail and corporate internet banking services after a temporary disruption that lasted several days.",
+          "summary": "In a circular dated December 23, 2026, the market regulator introduced a revised framework for the deployment of funds held by clearing corporations.",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
@@ -792,22 +699,22 @@
           "priority": "STANDARD",
           "source": "CNBC-TV18 — Personal Finance & Insurance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/personal-finance/indian-bank-internet-banking-outage-fourth-day-what-is-affected-what-customers-can-do-20059452.htm",
-          "publishedAt": "2026-12-23T08:02:54.000Z",
-          "publishedIst": "23 Dec, 01:32 pm",
+          "url": "https://www.cnbctv18.com/market/sebi-clearing-corporations-investment-rules-funds-20059835.htm",
+          "publishedAt": "2026-12-23T16:05:13.000Z",
+          "publishedIst": "23 Dec, 09:35 pm",
           "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
+          "effectiveTag": "w.e.f. Dec 23, 2026",
+          "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_69",
-          "headline": "Gold, silver prices rise on MCX after sharp fall: Can the recovery sustain",
+          "id": "mint_money_37",
+          "headline": "Top 10 MFs: This pharma mutual fund tops 20-year SIP returns chart with 18.42% annualised gains",
           "keyPoints": [
-            "Gold and silver prices on the MCX traded higher on Wednesday, recovering marginally from recent selling pressure as investors awaited key US inflation data and monit…",
-            "MCX February 5, 2027 gold futures were trading at ₹1.24 lakh per 10 grams, up 0.21%."
+            "Investors who remained invested through systematic investment plans (SIPs) for two decades have seen some mutual funds deliver annualised returns of more than 16%.",
+            "Nippon India Pharma Fund leads the list with an annualised SIP return of 18.42% over 20 years."
           ],
-          "summary": "Gold and silver prices on the MCX traded higher on Wednesday, recovering marginally from recent selling pressure as investors awaited key US inflation data and monit…",
+          "summary": "Investors who remained invested through systematic investment plans (SIPs) for two decades have seen some mutual funds deliver annualised returns of more than 16%.",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
@@ -815,11 +722,36 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "source": "Livemint — Money & Personal Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-rise-on-mcx-after-sharp-fall-can-recovery-sustain-20059519.htm",
-          "publishedAt": "2026-12-23T07:58:37.000Z",
-          "publishedIst": "23 Dec, 01:28 pm",
+          "url": "https://www.livemint.com/money/personal-finance/top-10-mfs-this-pharma-mutual-fund-tops-20-year-sip-returns-chart-with-18-42-annualised-gains-11798034519162.html",
+          "publishedAt": "2026-12-23T15:46:39.000Z",
+          "publishedIst": "23 Dec, 09:16 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bl_money_61",
+          "headline": "IIFL Finance gets Bombay High Court stay on ₹9,292-crore penalty proceedings",
+          "keyPoints": [
+            "The interim order provides relief to the non-bank lender while its pending appeal before tax authorities remains under consideration.",
+            "IIFL Finance founder and managing director Nirmal Jain said the company believes the facts and law support its position in the penalty case."
+          ],
+          "summary": "The interim order provides relief to the non-bank lender while its pending appeal before tax authorities remains under consideration.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "The Hindu BusinessLine — Money & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/iifl-finance-gets-bombay-high-court-stay-on-9292-crore-penalty-proceedings/article71849912.ece",
+          "publishedAt": "2026-12-23T15:39:30.000Z",
+          "publishedIst": "23 Dec, 09:09 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -831,7 +763,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_10",
+      "id": "mint_money_51",
       "headline": "Personal loan EMI comparison: Borrowing ₹5 lakh for 5 years? Check interest rates and processing fees of 22 lenders",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/personal-loan-emi-comparison-borrowing-5-lakh-for-5-years-check-interest-rates-and-processing-fees-of-22-lenders-11797989890824.html",
@@ -842,7 +774,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_12",
+      "id": "mint_money_53",
       "headline": "Where did ₹1 lakh invested at the start of 2026 stand at 2026-end? A look at equity, gold, silver and fixed deposits",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/where-did-1-lakh-invested-at-the-start-of-2026-stand-at-2026-end-a-look-at-equity-gold-silver-and-fixed-deposits-11797953893399.html",
@@ -853,7 +785,84 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_1",
+      "id": "mint_insurance_55",
+      "headline": "Small repair: Should I claim and lose my no-claim bonus?",
+      "source": "Livemint — Insurance",
+      "url": "https://www.livemint.com/insurance/small-repair-should-i-claim-and-lose-my-no-claim-bonus-11797918713904.html",
+      "publishedIst": "23 Dec, 09:36 pm",
+      "sectionId": "insurance",
+      "sectionTitle": "Insurance (TPP)",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "rbi_press_1",
+      "headline": "Treasury Bills: Full Auction Result",
+      "source": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+      "publishedIst": "23 Dec, 09:10 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "cnbc_pf_19",
+      "headline": "₹1,50,000 in SIP vs PPF vs FD in 2026: Which investment delivered the highest returns?",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/150000-sip-vs-ppf-vs-fd-returns-2026-20059815.htm",
+      "publishedIst": "23 Dec, 08:24 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "ndtv_profit_79",
+      "headline": "Rupee At 88 By End-2027? Ionic Wealth Sees The Currency Firming After Its Slide To 97",
+      "source": "NDTV Profit — Markets & Banking",
+      "url": "https://www.ndtvprofit.com/markets/rupee-at-88-by-end-2027-ionic-wealth-sees-the-currency-firming-after-its-slide-to-97-12504994#publisher=newsstand",
+      "publishedIst": "23 Dec, 07:44 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "bl_money_64",
+      "headline": "India trims treasury bill sale as RBI rejects long tenor bids",
+      "source": "The Hindu BusinessLine — Money & Banking",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/india-trims-treasury-bill-sale-as-rbi-rejects-long-tenor-bids/article71848302.ece",
+      "publishedIst": "23 Dec, 07:14 pm",
+      "sectionId": "rbi_regulatory",
+      "sectionTitle": "RBI & Regulatory",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "rbi_press_3",
+      "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+      "source": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+      "publishedIst": "23 Dec, 05:30 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_40",
+      "headline": "Year-ender 2026: Buying a home or starting a business? 5 financial changes every woman should know before 2027",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/yearender-2026-buying-a-home-or-starting-a-business-5-financial-changes-every-woman-should-know-before-2027-11798022165004.html",
+      "publishedIst": "23 Dec, 04:16 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_43",
       "headline": "Growth or capital protection? Where should mutual fund investors focus amid inflation, rates, trade deals and 2027 polls",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/growth-or-capital-protection-where-should-mutual-fund-investors-focus-amid-inflation-rates-trade-deals-and-2027-polls-11798011996656.html",
@@ -864,7 +873,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_5",
+      "id": "mint_money_47",
       "headline": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-can-bullion-rebound-to-5-000-what-ubs-morgan-stanley-goldman-world-bank-and-others-expect-11798003997715.html",
@@ -875,18 +884,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "rbi_press_41",
-      "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "source": "RBI Press Releases",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "publishedIst": "23 Dec, 12:00 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "cnbc_pf_72",
+      "id": "cnbc_pf_31",
       "headline": "Planning a trip abroad? You can now buy six foreign currencies through Bharat Connect apps",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/planning-trip-abroad-you-can-buy-six-foreign-currencies-via-bharat-connect-apps-20059394.htm",
@@ -897,7 +895,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "cnbc_pf_74",
+      "id": "cnbc_pf_33",
       "headline": "Himachal Pradesh pensioners to get arrears in Jan 2027: Who qualifies and how much will be paid",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/himachal-pradesh-pensioners-arrears-in-jan-2027-who-qualifies-how-much-paid-20059312.htm",
@@ -906,86 +904,19 @@
       "sectionTitle": "Finance & Global",
       "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
       "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_13",
-      "headline": "Where did mutual fund, SIP investors invest in 2026? How flexi, small and mid-cap funds attracted equity inflows",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/where-did-mutual-fund-sip-investors-invest-in-2026-how-flexi-small-and-mid-cap-funds-attracted-equity-inflows-11797955976041.html",
-      "publishedIst": "22 Dec, 09:54 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "cnbc_pf_77",
-      "headline": "₹1,00,000 in FD vs Gold vs SCSS in 2026: Which investment delivered the highest returns?",
-      "source": "CNBC-TV18 — Personal Finance & Insurance",
-      "url": "https://www.cnbctv18.com/personal-finance/100000-fd-vs-gold-vs-scss-returns-2026-20059143.htm",
-      "publishedIst": "22 Dec, 09:38 pm",
-      "sectionId": "interest_rates",
-      "sectionTitle": "Interest Rates",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_16",
-      "headline": "Can unmarried daughter get 'family pension' despite siblings' objections? Tripura High Court answers in key ruling",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/can-unmarried-daughter-get-family-pension-despite-siblings-objections-tripura-high-court-answers-in-key-ruling-11797947133962.html",
-      "publishedIst": "22 Dec, 07:32 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_17",
-      "headline": "Does transferring NRO funds to an NRE account attract TCS?",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/does-transferring-nro-funds-to-an-nre-account-attract-tcs-11797830642715.html",
-      "publishedIst": "22 Dec, 06:48 pm",
-      "sectionId": "finance_macro",
-      "sectionTitle": "Finance & Global",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "mint_money_19",
-      "headline": "Have you unknowingly taken a loan? How to check if someone has borrowed money in your name",
-      "source": "Livemint — Money & Personal Finance",
-      "url": "https://www.livemint.com/money/personal-finance/have-you-unknowingly-taken-a-loan-how-to-check-if-someone-has-borrowed-money-in-your-name-11797940721451.html",
-      "publishedIst": "22 Dec, 06:03 pm",
-      "sectionId": "interest_rates",
-      "sectionTitle": "Interest Rates",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "cnbc_pf_78",
-      "headline": "PNB 444-day Special FD: How much will ₹5 lakh, ₹10 lakh and ₹20 lakh earn?",
-      "source": "CNBC-TV18 — Personal Finance & Insurance",
-      "url": "https://www.cnbctv18.com/personal-finance/pnb-444-day-special-fd-interest-rates-returns-calculator-20059008.htm",
-      "publishedIst": "22 Dec, 05:18 pm",
-      "sectionId": "interest_rates",
-      "sectionTitle": "Interest Rates",
-      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)",
-      "isExecutiveSignal": false
-    },
-    {
-      "id": "et_banking_37",
-      "headline": "India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners?",
-      "source": "Economic Times — Banking & Finance",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/indias-push-to-insure-every-vehicle-what-stricter-compliance-could-mean-for-two-wheeler-owners/articleshow/136922096.cms",
-      "publishedIst": "22 Dec, 02:42 pm",
-      "sectionId": "insurance",
-      "sectionTitle": "Insurance (TPP)",
-      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
-      "isExecutiveSignal": false
     }
   ],
   "sourceHealth": [
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 18,
+      "ms": 949
+    },
     {
       "id": "mint_money",
       "name": "Livemint — Money & Personal Finance",
@@ -993,8 +924,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 24,
-      "ms": 6232
+      "verified24h": 18,
+      "ms": 947
     },
     {
       "id": "bl_money",
@@ -1003,28 +934,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 21,
-      "ms": 6508
-    },
-    {
-      "id": "cnbc_pf",
-      "name": "CNBC-TV18 — Personal Finance & Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 14,
-      "ms": 6639
-    },
-    {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 8,
-      "ms": 6379
+      "verified24h": 15,
+      "ms": 1013
     },
     {
       "id": "rbi_press",
@@ -1034,17 +945,37 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 6,
-      "ms": 7981
+      "ms": 258
     },
     {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 4,
-      "ms": 6505
+      "fetched": 35,
+      "verified24h": 6,
+      "ms": 803
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 5,
+      "ms": 1307
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 3,
+      "ms": 994
     },
     {
       "id": "bs_banking",
@@ -1054,17 +985,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 2,
-      "ms": 6377
-    },
-    {
-      "id": "rbi_notifications",
-      "name": "RBI Notifications",
-      "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 10,
-      "verified24h": 2,
-      "ms": 6625
+      "ms": 834
     },
     {
       "id": "cnbc_econ",
@@ -1074,27 +995,27 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 2,
-      "ms": 6676
+      "ms": 929
     },
     {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 10,
+      "verified24h": 2,
+      "ms": 1197
+    },
+    {
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 2,
-      "ms": 6758
-    },
-    {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 20,
-      "verified24h": 2,
-      "ms": 6580
+      "fetched": 50,
+      "verified24h": 1,
+      "ms": 724
     },
     {
       "id": "mint_economy",
@@ -1104,27 +1025,17 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 1,
-      "ms": 6239
+      "ms": 951
     },
     {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
-      "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
-      "verified24h": 0,
-      "ms": 4133
-    },
-    {
-      "id": "bs_insurance",
-      "name": "Business Standard — Insurance",
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 16,
-      "verified24h": 0,
-      "ms": 5962
+      "fetched": 35,
+      "verified24h": 1,
+      "ms": 965
     },
     {
       "id": "mc_business",
@@ -1134,7 +1045,7 @@
       "httpStatus": 200,
       "fetched": 15,
       "verified24h": 0,
-      "ms": 6024
+      "ms": 1169
     },
     {
       "id": "cnbc_global",
@@ -1144,17 +1055,17 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 5995
+      "ms": 1238
     },
     {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 35,
+      "fetched": 16,
       "verified24h": 0,
-      "ms": 6188
+      "ms": 1586
     },
     {
       "id": "pib_india",
@@ -1164,7 +1075,17 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 6881
+      "ms": 1639
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 2106
     }
   ]
 }
