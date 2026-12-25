@@ -1,0 +1,901 @@
+{
+  "editionDate": "2026-12-26",
+  "editionLabel": "Sat, 26 Dec, 2026, 01:27 am IST",
+  "scheduledSlot": "8:00 PM IST Daily Brief",
+  "generatedAtUtc": "2026-12-25T19:57:34.000Z",
+  "profile": {
+    "name": "Narendra",
+    "role": "Branch Manager",
+    "organization": "HDFC Bank",
+    "location": "Panchkula (Tricity)"
+  },
+  "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
+  "editorAgent": {
+    "agentName": "Senior BM Signal Editor",
+    "keptSignals": 19,
+    "suppressedNoise": 4,
+    "timeSavedMinutes": 3,
+    "skippedHttpFetches": 3
+  },
+  "stats": {
+    "totalItems": 19,
+    "suppressedCount": 4,
+    "estimatedReadMinutes": 7,
+    "feedsOnline": 18,
+    "feedsTotal": 18,
+    "highPriorityCount": 3,
+    "rbiCount": 6,
+    "ratesCount": 2,
+    "hdfcCount": 2,
+    "insuranceCount": 4,
+    "pendingDraftsCount": 3
+  },
+  "topFive": [
+    {
+      "text": "EPFO new rules in 2026: PF withdrawal, minimum balance, auto-settlement – 7 changes you should know",
+      "takeaway": "EPFO introduced several PF rule changes in 2026, including raising the auto-settlement limit to 500,000 rupees, launching WhatsApp services.",
+      "effectiveTag": null,
+      "section": "bank_policies",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/epfo-new-rules-in-2026-pf-withdrawal-minimum-balance-auto-settlement-7-changes-you-should-know-20060776.htm",
+      "bankCategories": [
+        "Semi-Govt"
+      ]
+    },
+    {
+      "text": "RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?",
+      "takeaway": "Here's what is already effective and what will change from the New Year in 2027.",
+      "effectiveTag": null,
+      "section": "rbi_regulatory",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/rbi-banking-rulebook-2026-8-key-updates-on-digital-fraud-upi-sms-alerts-atms-and-fds-whats-in-store-for-new-year-11798191232164.html",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "RBI Bulletin – December 2026",
+      "takeaway": "The Bulletin includes three speeches, four articles and current statistics.",
+      "effectiveTag": null,
+      "section": "interest_rates",
+      "source": "RBI Press Releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Your health insurance may cover ₹10 lakh, but choosing the wrong hospital room could cost you more",
+      "takeaway": "Here's how proportionate deductions work and what to check before buying a policy.",
+      "effectiveTag": null,
+      "section": "insurance",
+      "source": "CNBC-TV18 — Personal Finance & Insurance",
+      "url": "https://www.cnbctv18.com/personal-finance/health-insurance-room-rent-limit-proportionate-deduction-hospital-bill-20060775.htm",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
+      "text": "Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison",
+      "takeaway": "Pharma mutual funds performance returns: Pharma stocks have remained resilient in 2026, even as the markets witnessed high volatility.",
+      "effectiveTag": null,
+      "section": "finance_macro",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/pharma-mutual-funds-performance-sbi-healthcare-hdfc-pharma-nippon-india-pharma-and-more-returns-comparison-11798201658175.html",
+      "bankCategories": [
+        "HDFC",
+        "PSU/Govt"
+      ]
+    }
+  ],
+  "morningHuddle": {
+    "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
+    "salesHook": "Rate Pitch: \"RBI Bulletin – December 2026\" (RBI Press Releases) — The Bulletin includes three speeches, four articles and current statistics.",
+    "competitorCounter": "Peer Counter: \"EPFO new rules in 2026: PF withdrawal, minimum balance, auto-settlement – 7 changes you should know\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.",
+    "opsAlert": "Compliance Check: \"RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
+    "tppFocus": "Insurance Desk (Health): \"Your health insurance may cover ₹10 lakh, but choosing the wrong hospital room could cost you more\" — Here's how proportionate deductions work and what to check before buying a policy."
+  },
+  "pendingDrafts": [
+    {
+      "id": "huddle_2026-12-26_03a277",
+      "department": "Branch Leadership · Huddle",
+      "channel": "WhatsApp / Team Huddle",
+      "updatedLabel": "Sat, 26 Dec, 2026, 01:27 am IST",
+      "title": "9:30 AM Panchkula Morning Huddle Brief",
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 26 Dec, 2026, 01:27 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 26 Dec, 2026, 01:27 am IST\n\n1) *Sales Hook:* Rate Pitch: \"RBI Bulletin – December 2026\" (RBI Press Releases) — The Bulletin includes three speeches, four articles and current statistics.\n\n2) *Competitor Counter:* Peer Counter: \"EPFO new rules in 2026: PF withdrawal, minimum balance, auto-settlement – 7 changes you should know\" (CNBC-TV18 — Personal Finance & Insurance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (Health): \"Your health insurance may cover ₹10 lakh, but choosing the wrong hospital room could cost you more\" — Here's how proportionate deductions work and what to check before buying a policy.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+    },
+    {
+      "id": "hdfc_note_2026-12-26_ff17a4",
+      "department": "Frontline Ops & Customer Desk",
+      "channel": "Internal PB / RM Brief",
+      "updatedLabel": "Sat, 26 Dec, 2026, 01:27 am IST",
+      "title": "Desk Note: Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon…",
+      "reason": "Direct HDFC Bank update auto-synced (Sat, 26 Dec, 2026, 01:27 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-26)*\nTopic: Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison\n\n• Pharma mutual funds performance returns: Pharma stocks have remained resilient in 2026, even as the markets witnessed high volatility.\n• The Nifty Pharma index has jumped 38% in 2026 so far, compared with a 3.3% decline in the benchmark Nifty 50 index.\n\n*Action at Counters:* Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.\nSource: Livemint — Money & Personal Finance"
+    },
+    {
+      "id": "rbi_alert_2026-12-26_48ea0f",
+      "department": "Compliance & Audit Desk",
+      "channel": "Branch Ops / RM Checklist",
+      "updatedLabel": "Sat, 26 Dec, 2026, 01:27 am IST",
+      "title": "Compliance Alert: RBI banking rulebook 2026: 8 key updates on digital fraud, UPI…",
+      "reason": "Official RBI / regulatory directive auto-synced (Sat, 26 Dec, 2026, 01:27 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-26)*\nRBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?\n\n• Here's what is already effective and what will change from the New Year in 2027.\n• The Reserve Bank of India (RBI) introduced several banking and customer-protection changes during 2026.\n\n*Branch Ops Check:* Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.\nOfficial Link: https://www.livemint.com/money/personal-finance/rbi-banking-rulebook-2026-8-key-updates-on-digital-fraud-upi-sms-alerts-atms-and-fds-whats-in-store-for-new-year-11798191232164.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rbi_regulatory",
+      "title": "RBI Guidelines & Regulatory Alerts",
+      "shortTitle": "RBI & Regulatory",
+      "badge": "COMPLIANCE",
+      "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
+      "items": [
+        {
+          "id": "mint_money_18",
+          "headline": "RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?",
+          "keyPoints": [
+            "Here's what is already effective and what will change from the New Year in 2027.",
+            "The Reserve Bank of India (RBI) introduced several banking and customer-protection changes during 2026."
+          ],
+          "summary": "Here's what is already effective and what will change from the New Year in 2027.",
+          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/rbi-banking-rulebook-2026-8-key-updates-on-digital-fraud-upi-sms-alerts-atms-and-fds-whats-in-store-for-new-year-11798191232164.html",
+          "publishedAt": "2026-12-25T10:25:46.000Z",
+          "publishedIst": "25 Dec, 03:55 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_22",
+          "headline": "Failed UPI transactions to earn customers ₹100 per day: RBI makes automatic compensation mandatory",
+          "keyPoints": [
+            "The compensation will be credited automatically, without customers having to file a complaint or claim.",
+            "The Reserve Bank of India (RBI) has introduced new customer protection rules requiring banks and payment service providers to compensate customers for delays in reve…"
+          ],
+          "summary": "The compensation will be credited automatically, without customers having to file a complaint or claim.",
+          "branchImpact": "Audit branch loan-closure title deed release TAT (RBI mandates 30-day return); zero tolerance for misplaced collateral documents.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/failed-upi-transactions-to-earn-customers-100-per-day-rbi-makes-automatic-compensation-mandatory-11798177431204.html",
+          "publishedAt": "2026-12-25T05:48:11.000Z",
+          "publishedIst": "25 Dec, 11:18 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_12",
+          "headline": "Failed UPI, card payments? RBI mandates ₹100 daily compensation for delays",
+          "keyPoints": [
+            "If banks delay refunds beyond these limits, customers will get ₹100 a day as compensation, without having to file a complaint.",
+            "Under the revised framework, customers will be entitled to compensation of ₹100 per day if a failed transaction is not reversed within the prescribed time limit."
+          ],
+          "summary": "If banks delay refunds beyond these limits, customers will get ₹100 a day as compensation, without having to file a complaint.",
+          "branchImpact": "Audit branch loan-closure title deed release TAT (RBI mandates 30-day return); zero tolerance for misplaced collateral documents.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "MEDIUM",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/news/new-rbi-rules-100-daily-compensation-delayed-digital-payment-reversals-126122500111_1.html",
+          "publishedAt": "2026-12-25T04:11:23.000Z",
+          "publishedIst": "25 Dec, 09:41 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_14",
+          "headline": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+          "keyPoints": [
+            "The central bank issued the Payment Systems – Miscellaneous Directions, 2026, on Thursday, with the new directions coming into effect immediately.",
+            "RBI sets limits for offline payments and UPI LiteUnder the revised directions, the RBI has capped the maximum value of an individual offline payment transaction at ₹…"
+          ],
+          "summary": "The central bank issued the Payment Systems – Miscellaneous Directions, 2026, on Thursday, with the new directions coming into effect immediately.",
+          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
+          "publishedAt": "2026-12-25T17:17:53.000Z",
+          "publishedIst": "25 Dec, 10:47 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_32",
+          "headline": "Bank Of Maharashtra Cyber Fraud: Pune Police Question 30 People, Examine 60,000 Accounts",
+          "keyPoints": [
+            "The alleged fraud involved 1,113 transactions across 57 banks after cybercriminals tampered with the bank's maker-checker system and OTP facility."
+          ],
+          "summary": "The alleged fraud involved 1,113 transactions across 57 banks after cybercriminals tampered with the bank's maker-checker system and OTP facility.",
+          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-60-000-accounts-12513057#publisher=newsstand",
+          "publishedAt": "2026-12-25T16:00:33.000Z",
+          "publishedIst": "25 Dec, 09:30 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_8",
+          "headline": "Cyber fraud in 2026: New tricks, rising losses and lessons for 2027",
+          "keyPoints": [
+            "Scammers used fake investments, digital arrests, AI-generated impersonation and UPI fraud to exploit people.",
+            "Thakur said banks placed liens on approximately 29.17 per cent of the Rs 10,178.97 crore reported lost between January and June 2026."
+          ],
+          "summary": "Scammers used fake investments, digital arrests, AI-generated impersonation and UPI fraud to exploit people.",
+          "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/cyber-fraud-in-2026-new-tricks-rising-losses-and-lessons-for-2027-126122500468_1.html",
+          "publishedAt": "2026-12-25T11:05:06.000Z",
+          "publishedIst": "25 Dec, 04:35 pm",
+          "withinStrict24h": true,
+          "effectiveTag": "w.e.f. Jan 1, 2027",
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "interest_rates",
+      "title": "Interest Rates & Pricing Radar",
+      "shortTitle": "Interest Rates",
+      "badge": "PRICING",
+      "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
+      "items": [
+        {
+          "id": "rbi_press_41",
+          "headline": "RBI Bulletin – December 2026",
+          "keyPoints": [
+            "The Bulletin includes three speeches, four articles and current statistics.",
+            "Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes; III."
+          ],
+          "summary": "The Bulletin includes three speeches, four articles and current statistics.",
+          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "RBI Press Releases",
+          "sourceTier": "Official Regulator",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+          "publishedAt": "2026-12-24T18:20:00.000Z",
+          "publishedIst": "24 Dec, 11:50 pm",
+          "withinStrict24h": false,
+          "effectiveTag": null,
+          "signalReason": "Official Regulatory Update",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_20",
+          "headline": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+          "keyPoints": [
+            "Gold could rally in 2027 as rising government debt and currency debasement erode purchasing power, supporting demand.",
+            "Gold delivered strong calendar-year returns in 2025, rising 62.90% and 144.82%, respectively, with silver outperforming gold."
+          ],
+          "summary": "Gold could rally in 2027 as rising government debt and currency debasement erode purchasing power, supporting demand.",
+          "branchImpact": "Global tightening bias persists—key context for Tricity NRI clients evaluating FCNR(B)/NRE deposit lock-ins.",
+          "section": "interest_rates",
+          "bankCategories": [
+            "International"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html",
+          "publishedAt": "2026-12-25T08:19:27.000Z",
+          "publishedIst": "25 Dec, 01:49 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "bank_policies",
+      "title": "Bank Policies, Charges & Schemes",
+      "shortTitle": "Bank Policies",
+      "badge": "PRODUCTS",
+      "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
+      "items": [
+        {
+          "id": "cnbc_pf_35",
+          "headline": "EPFO new rules in 2026: PF withdrawal, minimum balance, auto-settlement – 7 changes you should know",
+          "keyPoints": [
+            "EPFO introduced several PF rule changes in 2026, including raising the auto-settlement limit to 500,000 rupees, launching WhatsApp services.",
+            "The Employees' Provident Fund Organisation has introduced several changes to provident fund rules and services in 2026."
+          ],
+          "summary": "EPFO introduced several PF rule changes in 2026, including raising the auto-settlement limit to 500,000 rupees, launching WhatsApp services.",
+          "branchImpact": "Retiree liquidity opening—pitch Tricity pensioners on HDFC Senior Citizen FD, annuity & regular-income bundling.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/epfo-new-rules-in-2026-pf-withdrawal-minimum-balance-auto-settlement-7-changes-you-should-know-20060776.htm",
+          "publishedAt": "2026-12-25T12:45:39.000Z",
+          "publishedIst": "25 Dec, 06:15 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_finance_10",
+          "headline": "Are credit card rewards making you spend more than you should?",
+          "keyPoints": [
+            "A study published in the Journal of Banking & Finance in March 2026, based on data from a US financial institution.",
+            "Assess spending milestones in advance The American Express Platinum Travel Credit Card, for instance."
+          ],
+          "summary": "A study published in the Journal of Banking & Finance in March 2026, based on data from a US financial institution.",
+          "branchImpact": "Card volumes up 31.8% YoY on smaller tickets—push HDFC co-brand/UPI RuPay credit cards to active CASA holders.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/are-credit-card-rewards-making-you-spend-more-than-you-should-126122500277_1.html",
+          "publishedAt": "2026-12-25T07:42:01.000Z",
+          "publishedIst": "25 Dec, 01:12 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance & Bancassurance Desk (TPP)",
+      "shortTitle": "Insurance (TPP)",
+      "badge": "LIFE · TERM · HEALTH · NON-LIFE",
+      "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
+      "items": [
+        {
+          "id": "cnbc_pf_36",
+          "headline": "Your health insurance may cover ₹10 lakh, but choosing the wrong hospital room could cost you more",
+          "keyPoints": [
+            "Here's how proportionate deductions work and what to check before buying a policy.",
+            "Suppose your health insurance policy allows you to occupy a hospital room costing up to ₹5,000 a day."
+          ],
+          "summary": "Here's how proportionate deductions work and what to check before buying a policy.",
+          "branchImpact": "Lead with HDFC ERGO cashless hospital network, claim transparency & family floater upgrades for walk-in and HNI clients.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "Health",
+          "priority": "MEDIUM",
+          "source": "CNBC-TV18 — Personal Finance & Insurance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.cnbctv18.com/personal-finance/health-insurance-room-rent-limit-proportionate-deduction-hospital-bill-20060775.htm",
+          "publishedAt": "2026-12-25T12:02:50.000Z",
+          "publishedIst": "25 Dec, 05:32 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_23",
+          "headline": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
+          "keyPoints": [
+            "Making the right financial decisions is all about knowing when to do the right things.",
+            "Swati Jain, CEO Wealth, Arihant Capital Markets, said that the chronology should be to protect first, then invest, and then diversify."
+          ],
+          "summary": "Making the right financial decisions is all about knowing when to do the right things.",
+          "branchImpact": "Pitch pure-protection term cover to salaried & MSME loan borrowers during onboarding and annual reviews.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "Term",
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/5-money-things-to-do-at-right-time-buying-gold-term-insurance-health-insurance-sip-investment-credit-card-shopping-11798174140525.html",
+          "publishedAt": "2026-12-25T05:09:43.000Z",
+          "publishedIst": "25 Dec, 10:39 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "bs_banking_30",
+          "headline": "BOI halts fund transfers after cyber scare; SBI Life flags security event",
+          "keyPoints": [
+            "The Bank of India (BOI) on Thursday temporarily suspended fund transfers and beneficiary addition services across its digital banking platforms after detecting an at…",
+            "Separately, SBI Life Insurance Company reported a suspected security event affecting one of its internet-facing applications after detecting an unusually high volume…"
+          ],
+          "summary": "The Bank of India (BOI) on Thursday temporarily suspended fund transfers and beneficiary addition services across its digital banking platforms after detecting an at…",
+          "branchImpact": "Align HDFC Life / HDFC ERGO pitch with latest IRDAI rules and emphasize claim-settlement reliability.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "Life",
+          "priority": "MEDIUM",
+          "source": "Business Standard — Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html",
+          "publishedAt": "2026-12-25T03:38:37.000Z",
+          "publishedIst": "25 Dec, 09:08 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_25",
+          "headline": "Insurance premiums, Bima Sugam and hospital bills: Nilesh Sathe explains",
+          "keyPoints": [
+            "Bima Sugam was envisioned as a digital marketplace where customers could buy insurance directly, without the cost of distributor commissions.",
+            "However, concerns over its pricing and ownership structure have raised questions about whether it can deliver on that promise."
+          ],
+          "summary": "Bima Sugam was envisioned as a digital marketplace where customers could buy insurance directly, without the cost of distributor commissions.",
+          "branchImpact": "TPP Sales Hook (Non-Life): Cross-sell fire/shop/commercial/motor protection to Panchkula Industrial Area MSME & auto loan customers.",
+          "section": "insurance",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": "Non-Life",
+          "priority": "MEDIUM",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/insurance-premiums-bima-sugam-and-hospital-bills-nilesh-sathe-explains-11798086283345.html",
+          "publishedAt": "2026-12-25T03:30:19.000Z",
+          "publishedIst": "25 Dec, 09:00 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    },
+    {
+      "id": "finance_macro",
+      "title": "Finance, Payments & International Banking",
+      "shortTitle": "Finance & Global",
+      "badge": "MACRO · GLOBAL",
+      "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
+      "items": [
+        {
+          "id": "mint_money_16",
+          "headline": "Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison",
+          "keyPoints": [
+            "Pharma mutual funds performance returns: Pharma stocks have remained resilient in 2026, even as the markets witnessed high volatility.",
+            "The Nifty Pharma index has jumped 38% in 2026 so far, compared with a 3.3% decline in the benchmark Nifty 50 index."
+          ],
+          "summary": "Pharma mutual funds performance returns: Pharma stocks have remained resilient in 2026, even as the markets witnessed high volatility.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "HDFC",
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/pharma-mutual-funds-performance-sbi-healthcare-hdfc-pharma-nippon-india-pharma-and-more-returns-comparison-11798201658175.html",
+          "publishedAt": "2026-12-25T12:33:31.000Z",
+          "publishedIst": "25 Dec, 06:03 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_26",
+          "headline": "7 days left for New Year: Christmas brings 3-day bank closure; 2 more holidays in select states next week in December",
+          "keyPoints": [
+            "Bank holiday today: With the New Year approaching, SBI, HDFC Bank, ICICI Bank and other banks across India will remain closed for three days from 25 December due to…",
+            "Banks will also observe two more state-specific holidays next week in December."
+          ],
+          "summary": "Bank holiday today: With the New Year approaching, SBI, HDFC Bank, ICICI Bank and other banks across India will remain closed for three days from 25 December due to…",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "HDFC",
+            "Private",
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "HIGH",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/7-days-left-for-new-year-christmas-brings-3-day-bank-closure-2-more-holidays-in-select-states-next-week-in-december-11798158782433.html",
+          "publishedAt": "2026-12-25T01:53:11.000Z",
+          "publishedIst": "25 Dec, 07:23 am",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_13",
+          "headline": "Canara Bank e-Passbook app to discontinue from this date; What it means for customers and & how to check your statements",
+          "keyPoints": [
+            "Canara Bank hikes MCLR by 10 bps across tenures: Check revised lending ratesMeanwhile, Canara Bank has increased its marginal cost of funds-based lending rates (MCLR…",
+            "The one-year MCLR, which is used as a benchmark for pricing several retail loans, including home, personal and auto loans, has been raised from 8.90% to 9%."
+          ],
+          "summary": "Canara Bank hikes MCLR by 10 bps across tenures: Check revised lending ratesMeanwhile, Canara Bank has increased its marginal cost of funds-based lending rates (MCLR…",
+          "branchImpact": "Peer MCLR moving higher—pitch HDFC home/MSME balance transfers (BT) to rate-sensitive Tricity borrowers.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/canara-bank-e-passbook-app-to-discontinue-from-this-date-what-it-means-for-customers-and-how-to-check-your-state-11798215494991.html",
+          "publishedAt": "2026-12-25T18:11:27.000Z",
+          "publishedIst": "25 Dec, 11:41 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_31",
+          "headline": "Bank Of Baroda Denies Fresh Data Leak After Hacker Claims 5TB Breach",
+          "keyPoints": [
+            "The claims relate to an incident reported in July 2026."
+          ],
+          "summary": "The claims relate to an incident reported in July 2026.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/business/bank-of-baroda-denies-fresh-data-leak-after-hacker-claims-5tb-breach-12513258#publisher=newsstand",
+          "publishedAt": "2026-12-25T17:27:31.000Z",
+          "publishedIst": "25 Dec, 10:57 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_15",
+          "headline": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
+          "keyPoints": [
+            "The revised deadline for submitting applications is June 28, 2027.",
+            "According to the ministry, the Employees' Provident Fund Organisation (EPFO) has received 15 applications under the scheme, covering a total corpus of ₹6,470 crore."
+          ],
+          "summary": "The revised deadline for submitting applications is June 28, 2027.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html",
+          "publishedAt": "2026-12-25T16:37:30.000Z",
+          "publishedIst": "25 Dec, 10:07 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        }
+      ],
+      "emptyNotice": null
+    }
+  ],
+  "suppressedItems": [
+    {
+      "id": "rbi_press_39",
+      "headline": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "keyPoints": [
+        "Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec.",
+        "Foreign Exchange Reserves* Item As on December 18, 2026 Variation over Week End-March 2026 Year ₹ Cr."
+      ],
+      "summary": "Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec.",
+      "branchImpact": "Useful talking point for Tricity NRI families, foreign remittances, and FCNR/NRE deposit discussions.",
+      "section": "finance_macro",
+      "bankCategories": [
+        "PSU/Govt",
+        "International"
+      ],
+      "insuranceType": null,
+      "priority": "STANDARD",
+      "source": "RBI Press Releases",
+      "sourceTier": "Official Regulator",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "publishedIst": "25 Dec, 10:30 pm",
+      "withinStrict24h": true,
+      "effectiveTag": null,
+      "signalReason": "Suppressed (routine / non-bank / basic explainer you already know)",
+      "isExecutiveSignal": false,
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (routine / non-bank / basic explainer you already know)"
+    },
+    {
+      "id": "mint_money_19",
+      "headline": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/banking-cyber-attack-in-india-list-of-banks-hit-by-so-far-is-your-bank-affected-check-here-tips-to-keep-money-safe-11798177252846.html",
+      "publishedIst": "25 Dec, 02:40 pm",
+      "sectionId": "rbi_regulatory",
+      "sectionTitle": "RBI & Regulatory",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "bs_finance_11",
+      "headline": "Is your mutual fund portfolio drifting? Review these 5 factors before 2027",
+      "source": "Business Standard — Finance",
+      "url": "https://www.business-standard.com/finance/personal-finance/is-your-mutual-fund-portfolio-drifting-review-these-5-factors-before-2027-126122500231_1.html",
+      "publishedIst": "25 Dec, 12:14 pm",
+      "sectionId": "finance_macro",
+      "sectionTitle": "Finance & Global",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    },
+    {
+      "id": "mint_money_28",
+      "headline": "Does your homemaker wife need term insurance? Why only breadwinner’s life cover may not be enough to protect the family",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/personal-finance/does-your-homemaker-wife-need-term-insurance-why-only-breadwinner-s-life-cover-may-not-be-enough-to-protect-the-family-11798134204780.html",
+      "publishedIst": "24 Dec, 11:32 pm",
+      "sectionId": "insurance",
+      "sectionTitle": "Insurance (TPP)",
+      "suppressedReason": "Suppressed (general commentary / Q&A explainer)",
+      "isExecutiveSignal": false
+    }
+  ],
+  "sourceHealth": [
+    {
+      "id": "mint_money",
+      "name": "Livemint — Money & Personal Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 16,
+      "ms": 505
+    },
+    {
+      "id": "bl_money",
+      "name": "The Hindu BusinessLine — Money & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 60,
+      "verified24h": 6,
+      "ms": 369
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 6,
+      "ms": 415
+    },
+    {
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 4,
+      "ms": 575
+    },
+    {
+      "id": "cnbc_pf",
+      "name": "CNBC-TV18 — Personal Finance & Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 4,
+      "ms": 629
+    },
+    {
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 10,
+      "verified24h": 3,
+      "ms": 954
+    },
+    {
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 2,
+      "ms": 527
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 10,
+      "verified24h": 0,
+      "ms": 135
+    },
+    {
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 50,
+      "verified24h": 0,
+      "ms": 401
+    },
+    {
+      "id": "bs_insurance",
+      "name": "Business Standard — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 16,
+      "verified24h": 0,
+      "ms": 415
+    },
+    {
+      "id": "mint_economy",
+      "name": "Livemint — Economy & Policy",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 457
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 494
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 599
+    },
+    {
+      "id": "cnbc_global",
+      "name": "CNBC Global — Central Banks & Intl Finance",
+      "tier": "International Trusted Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 638
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 692
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 874
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1228
+    },
+    {
+      "id": "pib_india",
+      "name": "PIB (Govt of India)",
+      "tier": "Official Government",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 20,
+      "verified24h": 0,
+      "ms": 2586
+    }
+  ]
+}
