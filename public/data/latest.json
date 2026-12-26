@@ -1,8 +1,8 @@
 {
-  "editionDate": "2026-12-26",
-  "editionLabel": "Sat, 26 Dec, 2026, 09:10 pm IST",
+  "editionDate": "2026-12-27",
+  "editionLabel": "Sun, 27 Dec, 2026, 12:28 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2026-12-26T15:40:23.000Z",
+  "generatedAtUtc": "2026-12-26T18:58:28.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -20,7 +20,7 @@
   "stats": {
     "totalItems": 12,
     "suppressedCount": 1,
-    "estimatedReadMinutes": 4,
+    "estimatedReadMinutes": 5,
     "feedsOnline": 18,
     "feedsTotal": 18,
     "highPriorityCount": 1,
@@ -45,14 +45,14 @@
       ]
     },
     {
-      "text": "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings",
-      "takeaway": "Government-backed options, including SSY and PPF, have remained popular on account of their relatively low-risk nature and predictable returns.",
+      "text": "Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More",
+      "takeaway": "Gold prices jumped during the last trading session as the US dollar weakened, even as bullion remained on track for a third consecutive weekly decline amid persisten…",
       "effectiveTag": null,
       "section": "interest_rates",
       "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-what-parents-want-on-sukanya-samriddhi-ppf-and-small-savings-12515302#publisher=newsstand",
+      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-on-dec-26-check-city-wise-18k-22k-24k-gold-prices-in-delhi-mumbai-hyderabad-chennai-bengaluru-kochi-more-12513564#publisher=newsstand",
       "bankCategories": [
-        "Semi-Govt"
+        "International"
       ]
     },
     {
@@ -67,6 +67,17 @@
       ]
     },
     {
+      "text": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
+      "takeaway": "An RBI study finds customers still face refund delays, recovery calls and incorrect credit records even after repaying loans or closing accounts.",
+      "effectiveTag": null,
+      "section": "rbi_regulatory",
+      "source": "Livemint — Money & Personal Finance",
+      "url": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
+      "bankCategories": [
+        "PSU/Govt"
+      ]
+    },
+    {
       "text": "Extra time to repay gold loans? Lenders approach RBI for 2-year extension as falling prices trigger margin calls",
       "takeaway": "Under the blueprint submitted to the regulator, cash-strapped borrowers would be able to buy more time on their loans by making a partial payment.",
       "effectiveTag": null,
@@ -76,53 +87,42 @@
       "bankCategories": [
         "PSU/Govt"
       ]
-    },
-    {
-      "text": "RBI Rejected It In 2023. Now CRED Gets Nod To Fully Own Its Lending Arm",
-      "takeaway": "CRED has received RBI approval to acquire the remaining 74.78% stake in Newtap Finance.",
-      "effectiveTag": null,
-      "section": "rbi_regulatory",
-      "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/business/rbi-rejected-it-in-2023-now-cred-gets-nod-to-fully-own-its-lending-arm-12515625#publisher=newsstand",
-      "bankCategories": [
-        "PSU/Govt"
-      ]
     }
   ],
   "morningHuddle": {
     "title": "Next-Day 9:30 AM Panchkula Branch Huddle Playbook",
-    "salesHook": "Rate Pitch: \"Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings\" (NDTV Profit — Markets & Banking) — Government-backed options, including SSY and PPF, have remained popular on account of their relatively low-risk nature and predictable returns.",
-    "competitorCounter": "If clients cite peer rates (\"Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.",
+    "salesHook": "Rate Pitch: \"Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More\" (NDTV Profit — Markets & Banking) — Gold prices jumped during the last trading session as the US dollar weakened, even as bullion remained on track for a third consecutive weekly decline amid persisten…",
+    "competitorCounter": "If clients cite peer rates (\"Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.",
     "opsAlert": "Compliance Check: \"Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.",
     "tppFocus": "Wealth & NRI Talking Point: \"How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster\" — equip RMs for HNI, treasury, and NRI client conversations."
   },
   "pendingDrafts": [
     {
-      "id": "huddle_2026-12-26_155628",
+      "id": "huddle_2026-12-27_f329c0",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Sat, 26 Dec, 2026, 09:10 pm IST",
+      "updatedLabel": "Sun, 27 Dec, 2026, 12:28 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 26 Dec, 2026, 09:10 pm IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 26 Dec, 2026, 09:10 pm IST\n\n1) *Sales Hook:* Rate Pitch: \"Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings\" (NDTV Profit — Markets & Banking) — Government-backed options, including SSY and PPF, have remained popular on account of their relatively low-risk nature and predictable returns.\n\n2) *Competitor Counter:* If clients cite peer rates (\"Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Wealth & NRI Talking Point: \"How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster\" — equip RMs for HNI, treasury, and NRI client conversations.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sun, 27 Dec, 2026, 12:28 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sun, 27 Dec, 2026, 12:28 am IST\n\n1) *Sales Hook:* Rate Pitch: \"Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More\" (NDTV Profit — Markets & Banking) — Gold prices jumped during the last trading session as the US dollar weakened, even as bullion remained on track for a third consecutive weekly decline amid persisten…\n\n2) *Competitor Counter:* If clients cite peer rates (\"Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More\"), anchor on total relationship value—digital banking ease, dedicated RM continuity, and bundled card/locker benefits.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Wealth & NRI Talking Point: \"How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster\" — equip RMs for HNI, treasury, and NRI client conversations.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
-      "id": "hdfc_note_2026-12-26_266fea",
+      "id": "hdfc_note_2026-12-27_266fea",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Sat, 26 Dec, 2026, 09:10 pm IST",
+      "updatedLabel": "Sun, 27 Dec, 2026, 12:28 am IST",
       "title": "Desk Note: Are SBI, ICICI and HDFC banks open or closed today on the fourth Sat…",
-      "reason": "Direct HDFC Bank update auto-synced (Sat, 26 Dec, 2026, 09:10 pm IST) — approve to circulate uniform guidance to PBs & Tellers.",
-      "body": "*Team Desk Note — HDFC Bank Update (2026-12-26)*\nTopic: Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\n\n• This follows a day when banks remained closed on 25 December for Christmas celebrations across the country.\n• Under the RBI's holiday rules, all scheduled and non-scheduled banks observe public holidays on the second and fourth Saturdays of every month.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
+      "reason": "Direct HDFC Bank update auto-synced (Sun, 27 Dec, 2026, 12:28 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "body": "*Team Desk Note — HDFC Bank Update (2026-12-27)*\nTopic: Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\n\n• This follows a day when banks remained closed on 25 December for Christmas celebrations across the country.\n• Under the RBI's holiday rules, all scheduled and non-scheduled banks observe public holidays on the second and fourth Saturdays of every month.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
-      "id": "rbi_alert_2026-12-26_266fea",
+      "id": "rbi_alert_2026-12-27_266fea",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Sat, 26 Dec, 2026, 09:10 pm IST",
+      "updatedLabel": "Sun, 27 Dec, 2026, 12:28 am IST",
       "title": "Compliance Alert: Are SBI, ICICI and HDFC banks open or closed today on the four…",
-      "reason": "Official RBI / regulatory directive auto-synced (Sat, 26 Dec, 2026, 09:10 pm IST) — review & approve to brief branch operations staff.",
-      "body": "*RBI Regulatory Watch (2026-12-26)*\nAre SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\n\n• This follows a day when banks remained closed on 25 December for Christmas celebrations across the country.\n• Under the RBI's holiday rules, all scheduled and non-scheduled banks observe public holidays on the second and fourth Saturdays of every month.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html"
+      "reason": "Official RBI / regulatory directive auto-synced (Sun, 27 Dec, 2026, 12:28 am IST) — review & approve to brief branch operations staff.",
+      "body": "*RBI Regulatory Watch (2026-12-27)*\nAre SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule\n\n• This follows a day when banks remained closed on 25 December for Christmas celebrations across the country.\n• Under the RBI's holiday rules, all scheduled and non-scheduled banks observe public holidays on the second and fourth Saturdays of every month.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html"
     }
   ],
   "sections": [
@@ -134,7 +134,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_10",
+          "id": "mint_money_11",
           "headline": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
           "keyPoints": [
             "This follows a day when banks remained closed on 25 December for Christmas celebrations across the country.",
@@ -162,6 +162,31 @@
         },
         {
           "id": "mint_money_5",
+          "headline": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
+          "keyPoints": [
+            "An RBI study finds customers still face refund delays, recovery calls and incorrect credit records even after repaying loans or closing accounts.",
+            "Paying off a loan, settling a credit card bill or completing a digital transaction does not always mean customers can put the matter behind them."
+          ],
+          "summary": "An RBI study finds customers still face refund delays, recovery calls and incorrect credit records even after repaying loans or closing accounts.",
+          "branchImpact": "Card volumes up 31.8% YoY on smaller tickets—push HDFC co-brand/UPI RuPay credit cards to active CASA holders.",
+          "section": "rbi_regulatory",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Livemint — Money & Personal Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
+          "publishedAt": "2026-12-26T15:38:59.000Z",
+          "publishedIst": "26 Dec, 09:08 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Net-New Banking/Policy Signal",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "mint_money_6",
           "headline": "Extra time to repay gold loans? Lenders approach RBI for 2-year extension as falling prices trigger margin calls",
           "keyPoints": [
             "Under the blueprint submitted to the regulator, cash-strapped borrowers would be able to buy more time on their loans by making a partial payment.",
@@ -186,32 +211,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_15",
-          "headline": "RBI Rejected It In 2023. Now CRED Gets Nod To Fully Own Its Lending Arm",
-          "keyPoints": [
-            "CRED has received RBI approval to acquire the remaining 74.78% stake in Newtap Finance.",
-            "The transaction will allow its parent company, Dreamplug Technologies, to take full control of the NBFC."
-          ],
-          "summary": "CRED has received RBI approval to acquire the remaining 74.78% stake in Newtap Finance.",
-          "branchImpact": "Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.",
-          "section": "rbi_regulatory",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "NDTV Profit — Markets & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/business/rbi-rejected-it-in-2023-now-cred-gets-nod-to-fully-own-its-lending-arm-12515625#publisher=newsstand",
-          "publishedAt": "2026-12-26T14:06:35.000Z",
-          "publishedIst": "26 Dec, 07:36 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_3",
+          "id": "bl_money_2",
           "headline": "Customers paid, loans repaid, but banks fail to close the loop: RBI study identifies recurring service gaps",
           "keyPoints": [
             "An analysis of 1,08,178 customer-won complaints in 2025-26 found five recurring service failures.",
@@ -236,7 +236,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_12",
+          "id": "mint_money_13",
           "headline": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
           "keyPoints": [
             "The central bank issued the Payment Systems – Miscellaneous Directions, 2026, on Thursday, with the new directions coming into effect immediately.",
@@ -255,7 +255,7 @@
           "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
           "publishedAt": "2026-12-25T17:17:53.000Z",
           "publishedIst": "25 Dec, 10:47 pm",
-          "withinStrict24h": true,
+          "withinStrict24h": false,
           "effectiveTag": null,
           "signalReason": "Net-New Banking/Policy Signal",
           "isExecutiveSignal": true
@@ -271,24 +271,24 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "ndtv_profit_16",
-          "headline": "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings",
+          "id": "ndtv_profit_15",
+          "headline": "Gold, Silver Rates Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More",
           "keyPoints": [
-            "Government-backed options, including SSY and PPF, have remained popular on account of their relatively low-risk nature and predictable returns."
+            "Gold prices jumped during the last trading session as the US dollar weakened, even as bullion remained on track for a third consecutive weekly decline amid persisten…"
           ],
-          "summary": "Government-backed options, including SSY and PPF, have remained popular on account of their relatively low-risk nature and predictable returns.",
-          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
+          "summary": "Gold prices jumped during the last trading session as the US dollar weakened, even as bullion remained on track for a third consecutive weekly decline amid persisten…",
+          "branchImpact": "Global central bank moves impact forex & FCNR/NRE deposit conversations with Tricity NRI families.",
           "section": "interest_rates",
           "bankCategories": [
-            "Semi-Govt"
+            "International"
           ],
           "insuranceType": null,
           "priority": "STANDARD",
           "source": "NDTV Profit — Markets & Banking",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.ndtvprofit.com/business/budget-2027-what-parents-want-on-sukanya-samriddhi-ppf-and-small-savings-12515302#publisher=newsstand",
-          "publishedAt": "2026-12-26T13:41:50.000Z",
-          "publishedIst": "26 Dec, 07:11 pm",
+          "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-on-dec-26-check-city-wise-18k-22k-24k-gold-prices-in-delhi-mumbai-hyderabad-chennai-bengaluru-kochi-more-12513564#publisher=newsstand",
+          "publishedAt": "2026-12-26T17:14:59.000Z",
+          "publishedIst": "26 Dec, 10:44 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -348,7 +348,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_2",
+          "id": "bl_money_1",
           "headline": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
           "keyPoints": [
             "The report said banks risk losing their direct connection with customers as AI platforms increasingly take over product discovery.",
@@ -373,7 +373,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_4",
+          "id": "bl_money_3",
           "headline": "To boost capital adequacy, Utkarsh Bank to sell bad loans, securitise LAP receivables",
           "keyPoints": [
             "USFB is planning to put on the block stressed assets, including Microfinance Institution (MFI) loans, aggregating ₹315.07 crore.",
@@ -398,7 +398,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_7",
+          "id": "mint_money_8",
           "headline": "BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions",
           "keyPoints": [
             "The Centre has told the Lok Sabha that it has no proposal to release withheld Dearness Allowance (DA) arrears or reduce the 15-year pension commutation period.",
@@ -423,7 +423,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_8",
+          "id": "mint_money_9",
           "headline": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
           "keyPoints": [
             "See how central government pensions of ₹25,000 to ₹75,000 could change, including the estimated revision of a ₹40,000 basic pension to ₹73,200.",
@@ -448,7 +448,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_9",
+          "id": "mint_money_10",
           "headline": "One Pensioner, One Portal: Centre's ₹83-crore plan to combine pension services — Features, rollout timeline and benefits",
           "keyPoints": [
             "The government has announced an ₹83-crore ‘One Pensioner, One Portal’ initiative to bring pension services onto a single digital platform.",
@@ -478,7 +478,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "mint_money_6",
+      "id": "mint_money_7",
       "headline": "Atal Krishak Samman Nidhi scheme launched in West Bengal: All about ₹4,000– ₹6,000 payout; Eligibility, how to apply",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/atal-krishak-samman-nidhi-scheme-launched-in-west-bengal-all-about-4-000-6-000-payout-eligibility-how-to-apply-11798287368844.html",
@@ -498,7 +498,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 9,
-      "ms": 901
+      "ms": 328
     },
     {
       "id": "bl_money",
@@ -508,17 +508,7 @@
       "httpStatus": 200,
       "fetched": 60,
       "verified24h": 3,
-      "ms": 696
-    },
-    {
-      "id": "ndtv_profit",
-      "name": "NDTV Profit — Markets & Banking",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 20,
-      "verified24h": 2,
-      "ms": 1083
+      "ms": 199
     },
     {
       "id": "rbi_press",
@@ -528,7 +518,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 1,
-      "ms": 147
+      "ms": 354
     },
     {
       "id": "mint_economy",
@@ -538,17 +528,17 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 1,
-      "ms": 902
+      "ms": 331
     },
     {
-      "id": "bs_banking",
-      "name": "Business Standard — Banking",
+      "id": "ndtv_profit",
+      "name": "NDTV Profit — Markets & Banking",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 35,
+      "fetched": 20,
       "verified24h": 1,
-      "ms": 1615
+      "ms": 558
     },
     {
       "id": "rbi_notifications",
@@ -558,47 +548,7 @@
       "httpStatus": 200,
       "fetched": 10,
       "verified24h": 0,
-      "ms": 313
-    },
-    {
-      "id": "et_banking",
-      "name": "Economic Times — Banking & Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 50,
-      "verified24h": 0,
-      "ms": 519
-    },
-    {
-      "id": "cnbc_econ",
-      "name": "CNBC-TV18 — Economy & RBI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 0,
-      "ms": 658
-    },
-    {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 828
-    },
-    {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 835
+      "ms": 218
     },
     {
       "id": "cnbc_pf",
@@ -608,17 +558,37 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 0,
-      "ms": 877
+      "ms": 243
     },
     {
-      "id": "cnbc_finance",
-      "name": "CNBC-TV18 — Finance & Banking",
+      "id": "et_banking",
+      "name": "Economic Times — Banking & Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 50,
+      "verified24h": 0,
+      "ms": 278
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 276
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
       "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 0,
-      "ms": 983
+      "ms": 447
     },
     {
       "id": "cnbc_global",
@@ -628,7 +598,7 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 982
+      "ms": 462
     },
     {
       "id": "mc_business",
@@ -638,17 +608,37 @@
       "httpStatus": 200,
       "fetched": 15,
       "verified24h": 0,
-      "ms": 1149
+      "ms": 494
     },
     {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
-      "tier": "Official Regulator",
+      "id": "bs_banking",
+      "name": "Business Standard — Banking",
+      "tier": "Tier-1 Financial Media",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 30,
+      "fetched": 35,
       "verified24h": 0,
-      "ms": 1291
+      "ms": 567
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC-TV18 — Finance & Banking",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 0,
+      "ms": 610
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 753
     },
     {
       "id": "bs_insurance",
@@ -658,7 +648,7 @@
       "httpStatus": 200,
       "fetched": 16,
       "verified24h": 0,
-      "ms": 1720
+      "ms": 1108
     },
     {
       "id": "pib_india",
@@ -666,9 +656,19 @@
       "tier": "Official Government",
       "status": "OK",
       "httpStatus": 200,
-      "fetched": 0,
+      "fetched": 20,
       "verified24h": 0,
-      "ms": 2945
+      "ms": 1286
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1551
     }
   ]
 }

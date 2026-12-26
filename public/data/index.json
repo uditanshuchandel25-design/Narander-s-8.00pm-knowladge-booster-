@@ -1,6 +1,15 @@
 {
-  "updatedAtUtc": "2026-12-26T15:40:23.000Z",
+  "updatedAtUtc": "2026-12-26T18:58:28.000Z",
   "editions": [
+    {
+      "editionDate": "2026-12-27",
+      "editionLabel": "Sun, 27 Dec, 2026, 12:28 am IST",
+      "totalItems": 12,
+      "highPriorityCount": 1,
+      "estimatedReadMinutes": 5,
+      "topHeadline": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
+      "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
+    },
     {
       "editionDate": "2026-12-26",
       "editionLabel": "Sat, 26 Dec, 2026, 09:10 pm IST",
