@@ -1,5 +1,14 @@
 [
   {
+    "id": "log_1798299624378_sexm",
+    "timestampUtc": "2026-12-26T15:40:24.378Z",
+    "timestampIst": "26 Dec, 09:10 pm IST",
+    "action": "EDITOR_AGENT_RUN",
+    "department": "Senior BM Signal Editor",
+    "status": "OK",
+    "detail": "Edition 2026-12-26: Kept 12 crisp net-new signals (~4 min read), suppressed 1 routine/basic explainers from 18/18 live feeds."
+  },
+  {
     "id": "log_1798231096163_jeta",
     "timestampUtc": "2026-12-25T20:38:16.163Z",
     "timestampIst": "26 Dec, 02:08 am IST",
@@ -709,14 +718,5 @@
     "department": "Senior BM Signal Editor",
     "status": "OK",
     "detail": "Edition 2026-12-08: Kept 29 crisp net-new signals (~7 min read), suppressed 7 routine/basic explainers from 15/18 live feeds."
-  },
-  {
-    "id": "log_1796595850041_dflx",
-    "timestampUtc": "2026-12-06T22:24:10.041Z",
-    "timestampIst": "07 Dec, 03:54 am IST",
-    "action": "EDITOR_AGENT_RUN",
-    "department": "Senior BM Signal Editor",
-    "status": "OK",
-    "detail": "Edition 2026-12-07: Kept 20 crisp net-new signals (~7 min read), suppressed 3 routine/basic explainers from 18/18 live feeds."
   }
 ]
