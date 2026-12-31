@@ -1,6 +1,15 @@
 {
-  "updatedAtUtc": "2026-12-31T17:08:52.000Z",
+  "updatedAtUtc": "2026-12-31T20:58:20.000Z",
   "editions": [
+    {
+      "editionDate": "2027-01-01",
+      "editionLabel": "Fri, 01 Jan, 2027, 02:28 am IST",
+      "totalItems": 24,
+      "highPriorityCount": 1,
+      "estimatedReadMinutes": 7,
+      "topHeadline": "Bank of India cheque book alert: Check if your old cheques will stop working from January 1",
+      "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
+    },
     {
       "editionDate": "2026-12-31",
       "editionLabel": "Thu, 31 Dec, 2026, 10:38 pm IST",
