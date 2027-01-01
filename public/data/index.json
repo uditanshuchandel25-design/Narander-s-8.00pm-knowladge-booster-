@@ -1,6 +1,15 @@
 {
-  "updatedAtUtc": "2027-01-01T17:20:11.000Z",
+  "updatedAtUtc": "2027-01-01T21:23:51.000Z",
   "editions": [
+    {
+      "editionDate": "2027-01-02",
+      "editionLabel": "Sat, 02 Jan, 2027, 02:53 am IST",
+      "totalItems": 28,
+      "highPriorityCount": 2,
+      "estimatedReadMinutes": 7,
+      "topHeadline": "RBI launches four digital initiatives to improve reporting, accessibility",
+      "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)"
+    },
     {
       "editionDate": "2027-01-01",
       "editionLabel": "Fri, 01 Jan, 2027, 10:50 pm IST",
