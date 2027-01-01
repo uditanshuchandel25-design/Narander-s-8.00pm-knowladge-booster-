@@ -1,8 +1,8 @@
 {
   "editionDate": "2027-01-02",
-  "editionLabel": "Sat, 02 Jan, 2027, 02:59 am IST",
+  "editionLabel": "Sat, 02 Jan, 2027, 03:13 am IST",
   "scheduledSlot": "8:00 PM IST Daily Brief",
-  "generatedAtUtc": "2027-01-01T21:29:26.000Z",
+  "generatedAtUtc": "2027-01-01T21:43:40.000Z",
   "profile": {
     "name": "Narendra",
     "role": "Branch Manager",
@@ -12,20 +12,20 @@
   "synthesisMode": "Senior BM Signal Editor Agent (Zero-Fluff · 18 Direct Official & Tier-1 Sources)",
   "editorAgent": {
     "agentName": "Senior BM Signal Editor",
-    "keptSignals": 29,
+    "keptSignals": 28,
     "suppressedNoise": 3,
     "timeSavedMinutes": 2,
     "skippedHttpFetches": 3
   },
   "stats": {
-    "totalItems": 29,
+    "totalItems": 28,
     "suppressedCount": 3,
     "estimatedReadMinutes": 7,
-    "feedsOnline": 18,
+    "feedsOnline": 17,
     "feedsTotal": 18,
     "highPriorityCount": 2,
     "rbiCount": 6,
-    "ratesCount": 5,
+    "ratesCount": 4,
     "hdfcCount": 2,
     "insuranceCount": 6,
     "pendingDraftsCount": 3
@@ -80,12 +80,12 @@
       ]
     },
     {
-      "text": "DA Hike: Assam Govt Raises Dearness Allowance To 63%, Arrears From July 2026",
-      "takeaway": "The revised rate will be paid along with the January 2027 salary and pension in February.",
-      "effectiveTag": "w.e.f. July 20",
+      "text": "Rs 1,498 Crore Invested Without Disclosures: How FPI QSF Closed SEBI Case For Rs 27.62 Lakh",
+      "takeaway": "Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures.",
+      "effectiveTag": null,
       "section": "finance_macro",
       "source": "NDTV Profit — Markets & Banking",
-      "url": "https://www.ndtvprofit.com/personal-finance/da-hike-assam-govt-raises-dearness-allowance-to-63-arrears-from-july-2026-12539829#publisher=newsstand",
+      "url": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand",
       "bankCategories": [
         "PSU/Govt"
       ]
@@ -103,27 +103,27 @@
       "id": "huddle_2027-01-02_fdae52",
       "department": "Branch Leadership · Huddle",
       "channel": "WhatsApp / Team Huddle",
-      "updatedLabel": "Sat, 02 Jan, 2027, 02:59 am IST",
+      "updatedLabel": "Sat, 02 Jan, 2027, 03:13 am IST",
       "title": "9:30 AM Panchkula Morning Huddle Brief",
-      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 02 Jan, 2027, 02:59 am IST) — awaiting your approval before sharing.",
-      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 02 Jan, 2027, 02:59 am IST\n\n1) *Sales Hook:* Rate Pitch: \"FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank\" (Livemint — Money & Personal Finance) — These banks are: IDFC First Bank, YES Bank, Bandhan Bank, DCB Bank, and RBL Bank.\n\n2) *Competitor Counter:* Peer Counter: \"New RBI online banking, SMS alert rules from January 1, 2027: Key changes for bank customers, UPI users, fraud victims\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"Irdai proposes tighter claims review, disclosure norms to curb mis-selling\" — The regulator has proposed committee-level review of claim repudiations, enhanced disclosures on mis-selling and policy persistency.\n\n— BM Desk · Verified Official & Tier-1 Sources"
+      "reason": "Auto-updated from verified 24h RBI, pricing, policy & insurance updates (Sat, 02 Jan, 2027, 03:13 am IST) — awaiting your approval before sharing.",
+      "body": "*HDFC Bank Panchkula — 9:30 AM Morning Huddle*\nEdition: Sat, 02 Jan, 2027, 03:13 am IST\n\n1) *Sales Hook:* Rate Pitch: \"FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank\" (Livemint — Money & Personal Finance) — These banks are: IDFC First Bank, YES Bank, Bandhan Bank, DCB Bank, and RBL Bank.\n\n2) *Competitor Counter:* Peer Counter: \"New RBI online banking, SMS alert rules from January 1, 2027: Key changes for bank customers, UPI users, fraud victims\" (Livemint — Money & Personal Finance) — Counter across Panchkula with HDFC Bank's faster digital sanction TAT, CMS/working-capital bundling, and Imperia/Preferred relationship depth.\n\n3) *Ops & Compliance Alert:* Compliance Check: \"Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list\" (Livemint — Money & Personal Finance) — verify KYC/documentation discipline at counters and track HDFC Bank's internal circular.\n\n4) *Insurance / TPP Focus:* Insurance Desk (IRDAI / All): \"Irdai proposes tighter claims review, disclosure norms to curb mis-selling\" — The regulator has proposed committee-level review of claim repudiations, enhanced disclosures on mis-selling and policy persistency.\n\n— BM Desk · Verified Official & Tier-1 Sources"
     },
     {
       "id": "hdfc_note_2027-01-02_927df7",
       "department": "Frontline Ops & Customer Desk",
       "channel": "Internal PB / RM Brief",
-      "updatedLabel": "Sat, 02 Jan, 2027, 02:59 am IST",
+      "updatedLabel": "Sat, 02 Jan, 2027, 03:13 am IST",
       "title": "Desk Note: Are SBI, HDFC, ICICI and PNB branches closed across India on New Yea…",
-      "reason": "Direct HDFC Bank update auto-synced (Sat, 02 Jan, 2027, 02:59 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
+      "reason": "Direct HDFC Bank update auto-synced (Sat, 02 Jan, 2027, 03:13 am IST) — approve to circulate uniform guidance to PBs & Tellers.",
       "body": "*Team Desk Note — HDFC Bank Update (2027-01-02)*\nTopic: Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list\n\n• Customers planning to visit their local bank branches for cash deposits, withdrawals, cheque clearances or other routine transactions should check the holiday schedu…\n• According to the Reserve Bank of India's (RBI) regional holiday calendar for January 2027, the New Year's Day holiday applies to select cities.\n\n*Action at Counters:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nSource: Livemint — Money & Personal Finance"
     },
     {
       "id": "rbi_alert_2027-01-02_927df7",
       "department": "Compliance & Audit Desk",
       "channel": "Branch Ops / RM Checklist",
-      "updatedLabel": "Sat, 02 Jan, 2027, 02:59 am IST",
+      "updatedLabel": "Sat, 02 Jan, 2027, 03:13 am IST",
       "title": "Compliance Alert: Are SBI, HDFC, ICICI and PNB branches closed across India on N…",
-      "reason": "Official RBI / regulatory directive auto-synced (Sat, 02 Jan, 2027, 02:59 am IST) — review & approve to brief branch operations staff.",
+      "reason": "Official RBI / regulatory directive auto-synced (Sat, 02 Jan, 2027, 03:13 am IST) — review & approve to brief branch operations staff.",
       "body": "*RBI Regulatory Watch (2027-01-02)*\nAre SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list\n\n• Customers planning to visit their local bank branches for cash deposits, withdrawals, cheque clearances or other routine transactions should check the holiday schedu…\n• According to the Reserve Bank of India's (RBI) regional holiday calendar for January 2027, the New Year's Day holiday applies to select cities.\n\n*Branch Ops Check:* Monitor corresponding HDFC Bank internal circular before modifying frontline counter SOPs.\nOfficial Link: https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html"
     }
   ],
@@ -136,7 +136,7 @@
       "description": "Circulars, KYC/AML, lending norms, audit/compliance directives, Ombudsman & regulatory penalties.",
       "items": [
         {
-          "id": "mint_money_49",
+          "id": "mint_money_74",
           "headline": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list",
           "keyPoints": [
             "Customers planning to visit their local bank branches for cash deposits, withdrawals, cheque clearances or other routine transactions should check the holiday schedu…",
@@ -163,7 +163,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_finance_32",
+          "id": "cnbc_finance_1",
           "headline": "RBI new rules from today: Cyber fraud compensation, recovery agents, SMS alerts and more",
           "keyPoints": [
             "The Reserve Bank of India has introduced several changes to banking regulations that come into effect from January 1.",
@@ -188,7 +188,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_61",
+          "id": "ndtv_profit_57",
           "headline": "Hunting For Unclaimed Money? RBI’s UDGAM 2.0 Opens Centralised Search Across 40 Banks",
           "keyPoints": [
             "RBI rolls out four digital initiatives, with UDGAM 2.0 enabling searches for unclaimed deposits across 40 banks through a single platform."
@@ -212,7 +212,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_67",
+          "id": "bs_finance_47",
           "headline": "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring",
           "keyPoints": [
             "The central bank has invited applications for four senior positions, including chief artificial intelligence officer, to strengthen technology."
@@ -236,7 +236,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_66",
+          "id": "ndtv_profit_62",
           "headline": "RBI Steps Up Cyber Defences After Wave Of Bank Cyberattacks; Seeks ED-Level CTO, Dedicated CISO, AI Chief",
           "keyPoints": [
             "The Reserve Bank of India has opened recruitment for four senior technology positions, including CTO, CISO."
@@ -260,13 +260,13 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_3",
+          "id": "cnbc_econ_14",
           "headline": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
           "keyPoints": [
-            "All the positions will be based in Mumbai.",
-            "The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector."
+            "A wave of sophisticated cyber incidents across India’s banking sector has prompted Mint Street to look outside its traditional ranks.",
+            "Offering market-linked pay, the central bank is recruiting four top private-sector tech leaders to guard its digital infrastructure."
           ],
-          "summary": "All the positions will be based in Mumbai.",
+          "summary": "A wave of sophisticated cyber incidents across India’s banking sector has prompted Mint Street to look outside its traditional ranks.",
           "branchImpact": "Tighten new CASA onboarding scrutiny, high-velocity account monitoring & RM KYC checks for suspected mule indicators immediately.",
           "section": "rbi_regulatory",
           "bankCategories": [
@@ -274,11 +274,11 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
+          "source": "CNBC-TV18 — Economy & RBI",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/article71881108.ece",
-          "publishedAt": "2027-01-01T16:09:37.000Z",
-          "publishedIst": "01 Jan, 09:39 pm",
+          "url": "https://www.cnbctv18.com/economy/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security-20064307.htm",
+          "publishedAt": "2027-01-01T15:21:09.000Z",
+          "publishedIst": "01 Jan, 08:51 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -295,7 +295,7 @@
       "description": "Repo/MCLR/RLLR revisions, FD/RD/Savings rates, Home/Auto/MSME loan rates & Govt Small Savings.",
       "items": [
         {
-          "id": "mint_money_47",
+          "id": "mint_money_73",
           "headline": "FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank",
           "keyPoints": [
             "These banks are: IDFC First Bank, YES Bank, Bandhan Bank, DCB Bank, and RBL Bank.",
@@ -322,7 +322,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_46",
+          "id": "mint_money_72",
           "headline": "Corporate FDs offer up to 8.95% interest in 2027, higher than bank FDs; check tenure-wise returns",
           "keyPoints": [
             "As 2027 begins, corporate FDs offer interest rates of up to 8.95%, compared with the highest bank FD rate of 8.25%.",
@@ -347,7 +347,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_4",
+          "id": "bl_money_29",
           "headline": "RBI floating rate bond coupon stays unchanged at 8.05%",
           "keyPoints": [
             "The coupon rate is set at a spread of (+) 35 bps over the prevailing NSC rate.",
@@ -372,38 +372,12 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_43",
-          "headline": "Small savings rates January-March 2027: PPF stays at 7.1%, SCSS and Sukanya Samriddhi offer 8.2% returns to investors!",
+          "id": "bs_finance_52",
+          "headline": "KVP interest rate retained at 7.5% for Jan-Mar 2027: Check returns",
           "keyPoints": [
-            "PPF will continue offering 7.1%, while SCSS and Sukanya Samriddhi will earn 8.2%.",
-            "The central government has retained interest rates on all small savings schemes for the January-March 2027 quarter."
+            "Investors can earn assured returns with a 115-month maturity period, but interest is taxable."
           ],
-          "summary": "PPF will continue offering 7.1%, while SCSS and Sukanya Samriddhi will earn 8.2%.",
-          "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
-          "section": "interest_rates",
-          "bankCategories": [
-            "Semi-Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/small-savings-rates-january-march-2027-ppf-stays-at-7-1-scss-and-sukanya-samriddhi-offer-8-2-returns-to-investors-11798785998557.html",
-          "publishedAt": "2027-01-01T07:03:08.000Z",
-          "publishedIst": "01 Jan, 12:33 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_48",
-          "headline": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
-          "keyPoints": [
-            "The central government has retained the interest rates on small savings schemes; this includes the Kisan Vikas Patra (KVP) for the January–March 2027 quarter.",
-            "It simply means that savers will continue to earn an annual interest rate of 7.5% on fresh KVP investments between January 1 and March 31, 2027."
-          ],
-          "summary": "The central government has retained the interest rates on small savings schemes; this includes the Kisan Vikas Patra (KVP) for the January–March 2027 quarter.",
+          "summary": "Investors can earn assured returns with a 115-month maturity period, but interest is taxable.",
           "branchImpact": "Counter with HDFC Bank's service TAT, Imperia/Preferred privileges, and bundled CASA+TPP relationship value.",
           "section": "interest_rates",
           "bankCategories": [
@@ -411,11 +385,11 @@
           ],
           "insuranceType": null,
           "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
+          "source": "Business Standard — Finance",
           "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/kvp-interest-rate-january-march-2027-government-keeps-7-5-unchanged-know-when-your-money-will-double-11798766460505.html",
-          "publishedAt": "2027-01-01T01:36:41.000Z",
-          "publishedIst": "01 Jan, 07:06 am",
+          "url": "https://www.business-standard.com/finance/personal-finance/kvp-interest-rate-retained-at-7-5-for-jan-mar-2027-check-returns-127010100493_1.html",
+          "publishedAt": "2027-01-01T10:00:52.000Z",
+          "publishedIst": "01 Jan, 03:30 pm",
           "withinStrict24h": true,
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
@@ -432,7 +406,7 @@
       "description": "AMB/AQB updates, service charges, credit/debit card changes, salary/govt/current account launches.",
       "items": [
         {
-          "id": "mint_money_39",
+          "id": "mint_money_66",
           "headline": "New RBI online banking, SMS alert rules from January 1, 2027: Key changes for bank customers, UPI users, fraud victims",
           "keyPoints": [
             "What has changed for SMS alerts?Banks are now required to send instant SMS alerts only for electronic banking transactions above ₹500.",
@@ -457,7 +431,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_5",
+          "id": "bl_money_30",
           "headline": "RBI launches four digital initiatives to ease compliance, improve access to financial information",
           "keyPoints": [
             "The initiatives include a unified reporting portal under the lead bank scheme, upgraded platform for searching unclaimed bank deposits.",
@@ -482,7 +456,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "mint_money_38",
+          "id": "mint_money_65",
           "headline": "New RBI Kisan Credit Card (KCC) rules from January 1, 2027: 6 year loan tenure, ₹2 lakh collateral-free credit & more",
           "keyPoints": [
             "The revised KCC framework expands the range of expenses that farmers can finance through the scheme.",
@@ -507,7 +481,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_54",
+          "id": "cnbc_pf_7",
           "headline": "Credit card cashback: When do rewards actually translate into savings",
           "keyPoints": [
             "Banks use cashback and rewards to drive spending, but experts warn unplanned purchases and unpaid credit card dues can eliminate financial benefits.",
@@ -532,7 +506,31 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_econ_29",
+          "id": "bs_finance_53",
+          "headline": "Sukanya Samriddhi Yojana interest rate stays at 8.2% for January-March 2027",
+          "keyPoints": [
+            "SSY interest rate remains unchanged for the 11th consecutive quarter; here are the investment limits, withdrawal rules and tax benefits for parents."
+          ],
+          "summary": "SSY interest rate remains unchanged for the 11th consecutive quarter; here are the investment limits, withdrawal rules and tax benefits for parents.",
+          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
+          "section": "bank_policies",
+          "bankCategories": [
+            "Semi-Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "Business Standard — Finance",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.business-standard.com/finance/personal-finance/sukanya-samriddhi-yojana-interest-rate-stays-at-8-2-for-january-march-2027-127010100394_1.html",
+          "publishedAt": "2027-01-01T07:57:48.000Z",
+          "publishedIst": "01 Jan, 01:27 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "cnbc_econ_20",
           "headline": "Budget 2027: Economists flag fiscal pressures, limited room for tax changes",
           "keyPoints": [
             "Nomura's Aurodeep Nandi expects India's real GDP growth to slow to 6.7% in FY28, while Elara's Garima Kapoor anticipates targeted tax relief for foreign portfolio in…",
@@ -555,31 +553,6 @@
           "effectiveTag": null,
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "mint_money_44",
-          "headline": "New Year 2027: 5 smart money habits young Indians should adopt in January to build long-term financial security",
-          "keyPoints": [
-            "Discover five smart money habits to adopt in January, including automatic savings, emergency funds, expense tracking, credit card discipline and early tax planning.",
-            "That is why, instead of making emotion-driven, ambitious resolutions, the focus should be on a few practical steps that can be followed consistently and with devotio…"
-          ],
-          "summary": "Discover five smart money habits to adopt in January, including automatic savings, emergency funds, expense tracking, credit card discipline and early tax planning.",
-          "branchImpact": "Benchmark against HDFC Bank's product suite to protect corporate salary, HNI, and current account mandates.",
-          "section": "bank_policies",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "Livemint — Money & Personal Finance",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.livemint.com/money/personal-finance/new-year-2027-5-smart-money-habits-young-indians-should-adopt-in-january-to-build-long-term-financial-security-11798780945948.html",
-          "publishedAt": "2027-01-01T05:41:18.000Z",
-          "publishedIst": "01 Jan, 11:11 am",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -592,7 +565,7 @@
       "description": "Life, Term Plans, Health Insurance & Non-Life/General updates from IRDAI, HDFC Life, HDFC ERGO, LIC & peers.",
       "items": [
         {
-          "id": "bs_finance_68",
+          "id": "bs_finance_48",
           "headline": "Irdai proposes tighter claims review, disclosure norms to curb mis-selling",
           "keyPoints": [
             "The regulator has proposed committee-level review of claim repudiations, enhanced disclosures on mis-selling and policy persistency."
@@ -616,7 +589,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_13",
+          "id": "bl_money_37",
           "headline": "IRDAI proposes standardisation of health insurance claims",
           "keyPoints": [
             "As per a consultation paper approved in the meeting of the authority held on December 29.",
@@ -641,7 +614,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_pf_55",
+          "id": "cnbc_pf_8",
           "headline": "From real-time claim tracking to Bima Bharosa revamp: IRDAI proposes new insurance reforms",
           "keyPoints": [
             "The Insurance Regulatory and Development Authority of India has proposed a series of policyholder-centric reforms covering insurance products.",
@@ -666,7 +639,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_21",
+          "id": "bl_money_44",
           "headline": "Health insurance fails to shield rural households from catastrophic medical expenses",
           "keyPoints": [
             "A study of 4,030 rural households across seven districts highlights the financial vulnerability of families despite widespread health insurance enrolment.",
@@ -691,7 +664,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "cnbc_finance_35",
+          "id": "cnbc_finance_5",
           "headline": "IRDAI imposes ₹4 crore penalty on Bajaj General over governance, accounting lapses",
           "keyPoints": [
             "The Insurance Regulatory and Development Authority of India has imposed a penalty of ₹4 crore on Bajaj General Insurance Company Ltd.",
@@ -716,7 +689,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_9",
+          "id": "bl_money_34",
           "headline": "Govt proposes linking third-party motor insurance premium rates to traffic violations",
           "keyPoints": [
             "Vehicle owners with no offences or contraventions recorded during the prescribed preceding period would qualify for a discount in the applicable base premium.",
@@ -751,12 +724,36 @@
       "description": "NPCI/UPI, SEBI/Mutual Funds, banking liquidity, foreign banks (HSBC/StanChart/DBS) & global central banks.",
       "items": [
         {
-          "id": "ndtv_profit_62",
+          "id": "ndtv_profit_56",
+          "headline": "Rs 1,498 Crore Invested Without Disclosures: How FPI QSF Closed SEBI Case For Rs 27.62 Lakh",
+          "keyPoints": [
+            "Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures."
+          ],
+          "summary": "Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures.",
+          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
+          "section": "finance_macro",
+          "bankCategories": [
+            "PSU/Govt"
+          ],
+          "insuranceType": null,
+          "priority": "STANDARD",
+          "source": "NDTV Profit — Markets & Banking",
+          "sourceTier": "Tier-1 Financial Media",
+          "url": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand",
+          "publishedAt": "2027-01-01T18:08:44.000Z",
+          "publishedIst": "01 Jan, 11:38 pm",
+          "withinStrict24h": true,
+          "effectiveTag": null,
+          "signalReason": "Verified Sector Intelligence",
+          "isExecutiveSignal": true
+        },
+        {
+          "id": "ndtv_profit_58",
           "headline": "DA Hike: Assam Govt Raises Dearness Allowance To 63%, Arrears From July 2026",
           "keyPoints": [
-            "The revised rate will be paid along with the January 2027 salary and pension in February."
+            "The revised rate will be paid along with the January 2027 salary and pension in February, according to the order."
           ],
-          "summary": "The revised rate will be paid along with the January 2027 salary and pension in February.",
+          "summary": "The revised rate will be paid along with the January 2027 salary and pension in February, according to the order.",
           "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
           "section": "finance_macro",
           "bankCategories": [
@@ -775,7 +772,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_63",
+          "id": "ndtv_profit_59",
           "headline": "Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO",
           "keyPoints": [
             "The company may also raise up to Rs 90 crore through a pre-IPO placement in consultation with its book-running lead managers."
@@ -799,7 +796,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "ndtv_profit_65",
+          "id": "ndtv_profit_61",
           "headline": "Union Bank Of India Officials Arrested In Rs 1-Crore Bribery Case: What CBI Raid Found",
           "keyPoints": [
             "CBI recovers Rs 10 lakh in coordinated trap operation across Chandigarh, Zirakpur and Panchkula."
@@ -823,7 +820,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bl_money_6",
+          "id": "bl_money_31",
           "headline": "Canara, PNB global business up 16.3% and 13.6% in Q3FY27",
           "keyPoints": [
             "Global business at ₹31.5 lakh crore and ₹32.5 lakh crore respectively; credit-deposit ratios edge higher amid steady deposit and advances growth.",
@@ -848,7 +845,7 @@
           "isExecutiveSignal": true
         },
         {
-          "id": "bs_finance_69",
+          "id": "bs_finance_49",
           "headline": "Govt plans to borrow ₹2.88 trillion via T-bills in fourth quarter of FY27",
           "keyPoints": [
             "The government will raise the amount through 12 weekly auctions from January 6 to March 24."
@@ -870,31 +867,6 @@
           "effectiveTag": "w.e.f. Jan 6",
           "signalReason": "Verified Sector Intelligence",
           "isExecutiveSignal": true
-        },
-        {
-          "id": "bl_money_11",
-          "headline": "Northern Arc Capital targets AUM growth of over 25%, bets on D2C lending",
-          "keyPoints": [
-            "Northern Arc Capital aims to increase the contribution of direct lending to over 70% of its balance sheet by FY27.",
-            "For Northern Arc, consumer finance, at ₹Rs.6,912 crores, is currently the largest portfolio, followed by MSME lending at ₹Rs.4,240 crore and rural finance at ₹Rs."
-          ],
-          "summary": "Northern Arc Capital aims to increase the contribution of direct lending to over 70% of its balance sheet by FY27.",
-          "branchImpact": "Keep RMs informed on system liquidity, mutual funds, and sovereign yields affecting bulk FD and wealth pitches.",
-          "section": "finance_macro",
-          "bankCategories": [
-            "PSU/Govt"
-          ],
-          "insuranceType": null,
-          "priority": "STANDARD",
-          "source": "The Hindu BusinessLine — Money & Banking",
-          "sourceTier": "Tier-1 Financial Media",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/northern-arc-capital-targets-aum-growth-of-over-25-bets-on-d2c-lending/article71879527.ece",
-          "publishedAt": "2027-01-01T13:32:47.000Z",
-          "publishedIst": "01 Jan, 07:02 pm",
-          "withinStrict24h": true,
-          "effectiveTag": null,
-          "signalReason": "Verified Sector Intelligence",
-          "isExecutiveSignal": true
         }
       ],
       "emptyNotice": null
@@ -902,7 +874,7 @@
   ],
   "suppressedItems": [
     {
-      "id": "ndtv_profit_64",
+      "id": "ndtv_profit_60",
       "headline": "YES Bank To Seek Shareholder Nod On Jan 23 For SMBC Board Control: What's On EGM Agenda?",
       "source": "NDTV Profit — Markets & Banking",
       "url": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand",
@@ -913,7 +885,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "mint_money_37",
+      "id": "mint_money_64",
       "headline": "Post Office FD interest rate 2027: 7.5% for 5 years with tax benefit; should you invest now? Check details",
       "source": "Livemint — Money & Personal Finance",
       "url": "https://www.livemint.com/money/personal-finance/post-office-fd-interest-rate-2027-7-5-for-5-years-with-tax-benefit-should-you-invest-now-check-details-11798806763704.html",
@@ -924,7 +896,7 @@
       "isExecutiveSignal": false
     },
     {
-      "id": "cnbc_pf_56",
+      "id": "cnbc_pf_9",
       "headline": "Salary credited but bank balance shows zero? Bank of Maharashtra explains January 1 glitch",
       "source": "CNBC-TV18 — Personal Finance & Insurance",
       "url": "https://www.cnbctv18.com/personal-finance/bank-of-maharashtra-says-systems-secure-cites-extended-eod-process-jan-1-delay-20064112.htm",
@@ -943,8 +915,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 60,
-      "verified24h": 22,
-      "ms": 779
+      "verified24h": 18,
+      "ms": 912
     },
     {
       "id": "mint_money",
@@ -953,8 +925,28 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 14,
-      "ms": 963
+      "verified24h": 12,
+      "ms": 1113
+    },
+    {
+      "id": "cnbc_econ",
+      "name": "CNBC-TV18 — Economy & RBI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 200,
+      "verified24h": 9,
+      "ms": 807
+    },
+    {
+      "id": "bs_finance",
+      "name": "Business Standard — Finance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 9,
+      "ms": 914
     },
     {
       "id": "cnbc_pf",
@@ -964,27 +956,7 @@
       "httpStatus": 200,
       "fetched": 200,
       "verified24h": 8,
-      "ms": 1035
-    },
-    {
-      "id": "bs_finance",
-      "name": "Business Standard — Finance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 8,
-      "ms": 1752
-    },
-    {
-      "id": "cnbc_econ",
-      "name": "CNBC-TV18 — Economy & RBI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 200,
-      "verified24h": 7,
-      "ms": 790
+      "ms": 620
     },
     {
       "id": "ndtv_profit",
@@ -993,8 +965,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 20,
-      "verified24h": 6,
-      "ms": 1287
+      "verified24h": 7,
+      "ms": 1083
     },
     {
       "id": "cnbc_finance",
@@ -1003,8 +975,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 200,
-      "verified24h": 4,
-      "ms": 921
+      "verified24h": 5,
+      "ms": 531
     },
     {
       "id": "bs_banking",
@@ -1013,8 +985,8 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 35,
-      "verified24h": 3,
-      "ms": 1006
+      "verified24h": 5,
+      "ms": 860
     },
     {
       "id": "et_banking",
@@ -1023,28 +995,18 @@
       "status": "OK",
       "httpStatus": 200,
       "fetched": 50,
-      "verified24h": 2,
-      "ms": 779
+      "verified24h": 1,
+      "ms": 813
     },
     {
-      "id": "sebi_official",
-      "name": "SEBI Official Releases",
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
       "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 30,
+      "status": "ERROR",
+      "error": "fetch failed",
+      "fetched": 0,
       "verified24h": 0,
-      "ms": 945
-    },
-    {
-      "id": "mc_business",
-      "name": "Moneycontrol — Business & BFSI",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 15,
-      "verified24h": 0,
-      "ms": 1045
+      "ms": 662
     },
     {
       "id": "mint_economy",
@@ -1054,17 +1016,7 @@
       "httpStatus": 200,
       "fetched": 35,
       "verified24h": 0,
-      "ms": 1063
-    },
-    {
-      "id": "mint_insurance",
-      "name": "Livemint — Insurance",
-      "tier": "Tier-1 Financial Media",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 35,
-      "verified24h": 0,
-      "ms": 1066
+      "ms": 945
     },
     {
       "id": "cnbc_global",
@@ -1074,7 +1026,27 @@
       "httpStatus": 200,
       "fetched": 30,
       "verified24h": 0,
-      "ms": 1318
+      "ms": 1153
+    },
+    {
+      "id": "mc_business",
+      "name": "Moneycontrol — Business & BFSI",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 15,
+      "verified24h": 0,
+      "ms": 1238
+    },
+    {
+      "id": "mint_insurance",
+      "name": "Livemint — Insurance",
+      "tier": "Tier-1 Financial Media",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 35,
+      "verified24h": 0,
+      "ms": 1324
     },
     {
       "id": "bs_insurance",
@@ -1084,7 +1056,17 @@
       "httpStatus": 200,
       "fetched": 16,
       "verified24h": 0,
-      "ms": 1632
+      "ms": 1711
+    },
+    {
+      "id": "sebi_official",
+      "name": "SEBI Official Releases",
+      "tier": "Official Regulator",
+      "status": "OK",
+      "httpStatus": 200,
+      "fetched": 30,
+      "verified24h": 0,
+      "ms": 1728
     },
     {
       "id": "pib_india",
@@ -1094,7 +1076,7 @@
       "httpStatus": 200,
       "fetched": 20,
       "verified24h": 0,
-      "ms": 3109
+      "ms": 2533
     },
     {
       "id": "rbi_notifications",
@@ -1104,17 +1086,7 @@
       "httpStatus": 200,
       "fetched": 0,
       "verified24h": 0,
-      "ms": 5063
-    },
-    {
-      "id": "rbi_press",
-      "name": "RBI Press Releases",
-      "tier": "Official Regulator",
-      "status": "OK",
-      "httpStatus": 200,
-      "fetched": 0,
-      "verified24h": 0,
-      "ms": 5364
+      "ms": 5873
     }
   ]
 }
